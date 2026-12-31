@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { creerMarkdown, Registre, slug } from "./lib/markdown.js";
+import { ImagesPartage, passage } from "./lib/partage.js";
 import { retroliens } from "./lib/retroliens.js";
 import { typo } from "./lib/typographie.js";
 
@@ -29,6 +30,23 @@ export default function (cfg) {
       cfg.addPassthroughCopy({
         [`node_modules/@fontsource-variable/${paquet}/files/${paquet}-${f}.woff2`]: `assets/polices/${paquet}-${f}.woff2`,
       });
+
+  const partage = new ImagesPartage();
+  cfg.on("eleventy.after", ({ directories }) => partage.ecrire(directories.output));
+  // Déclare l'image d'aperçu d'une page et renvoie son adresse. Réglages : src/_data/partage.json.
+  cfg.addFilter("imagePartage", (url, { reglages, ...donnees }) => {
+    const propre = (t) => typo((t ?? "").replace(/\[@[^\]]+\]/g, "").replace(/[*_`]/g, ""));
+    const r = reglages[url] ?? {};
+    const titre = propre(r.titre ?? donnees.titre);
+    return partage.declarer(url, {
+      ...donnees,
+      titre,
+      surligne: passage(titre, r.surligne && propre(r.surligne)),
+      chapo: propre(r.accroche ?? donnees.chapo),
+      entiere: Boolean(r.accroche),
+      periode: propre(donnees.periode),
+    });
+  });
 
   cfg.addGlobalData("retroliens", () => retroliens("./src"));
   cfg.addGlobalData("majISO", "2026-12-31");

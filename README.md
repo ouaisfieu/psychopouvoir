@@ -31,6 +31,14 @@ Sur GitHub, l’action « Contrôler les liens externes » fait le même contrô
 - `voir:` dans l'en-tête liste les pages à lire ensuite.
 - Glossaire, chronologie, idées reçues, droit et grille sont dans `src/_data/*.json`.
 
+### Images de partage
+
+Chaque page reçoit à la construction une image d'aperçu de 1200 × 630 pixels (`_site/partage/`), dessinée par `lib/partage.js` à partir de son titre et des premières phrases de son `chapo`. Rien à faire pour une nouvelle page. Pour ajuster, `src/_data/partage.json` accepte par adresse :
+
+- `surligne` : le passage du titre à surligner ;
+- `accroche` : une phrase à la place du début du `chapo`, utile quand celui-ci énonce une idée que la suite corrige (deux lignes au plus) ;
+- `titre` : un autre titre.
+
 ### Ajouter une source
 
 ```json

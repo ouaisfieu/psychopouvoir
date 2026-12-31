@@ -13,7 +13,18 @@
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="{{ site.titre }}">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+{% if not noindex %}{% set image = page.url | imagePartage({
+  reglages: partage, titre: title, chapo: chapo, pied: site.sousTitre, periode: periode,
+  rubrique: site.sections[section].titre if section and not estIndex,
+  preuve: { cle: preuve, nom: site.preuves[preuve].nom } if preuve
+}) -%}
+<meta property="og:image" content="{{ site.url }}{{ image }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ titrePage }}">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/polices/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
