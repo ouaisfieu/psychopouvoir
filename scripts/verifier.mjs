@@ -56,6 +56,22 @@ for (const [f, { html }] of pages) {
   }
 }
 
+// Images de partage : une par page publique, au format attendu, et aucun réglage orphelin.
+const SITE = JSON.parse(fs.readFileSync("src/_data/site.json", "utf8")).url + "/";
+for (const [f, { html }] of pages) {
+  if (html.includes('name="robots" content="noindex"')) continue;
+  const adresse = /<meta property="og:image" content="([^"]+)"/.exec(html)?.[1];
+  const image = adresse?.startsWith(SITE) && path.join(RACINE, adresse.slice(SITE.length));
+  if (!image || !fs.existsSync(image)) {
+    erreurs.push(`${f} : image de partage absente ${adresse ?? ""}`);
+    continue;
+  }
+  const png = fs.readFileSync(image);
+  if (png.readUInt32BE(16) !== 1200 || png.readUInt32BE(20) !== 630) erreurs.push(`${image} : il faut 1200 × 630 pixels`);
+}
+for (const url of Object.keys(JSON.parse(fs.readFileSync("src/_data/partage.json", "utf8"))))
+  if (!pages.has(path.join(RACINE, url, "index.html"))) erreurs.push(`partage.json : page inconnue ${url}`);
+
 console.log(`${pages.size} pages, ${liens} liens internes vérifiés, ${erreurs.length} erreur(s).`);
 for (const e of erreurs) console.error("- " + e);
 process.exit(erreurs.length ? 1 : 0);
