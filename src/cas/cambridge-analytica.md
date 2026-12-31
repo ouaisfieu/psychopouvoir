@@ -25,4 +25,8 @@ Bien que certaines analyses universitaires ou médiatiques attribuent un rôle d
 
 Leur verdict est mesuré : l'avantage persuasif du microciblage dépend étroitement du contexte[@a-case-for-regulating-political]. La préoccupation des régulateurs se déporte néanmoins vers le couplage entre ciblage par traits de personnalité et grands modèles de langage, capables de générer de manière automatisée des messages politiques adaptés à chaque profil (*PNAS Nexus*, 2023 ; *PMC*, 2024)[@evaluating-the-persuasive-influence-of].
 
-L'enquête de l'autorité britannique des données conclut elle aussi que les méthodes de l'entreprise étaient courantes et que son personnel doutait de ce que la direction en disait : voir [l'étude critique](/concept/critique/).
+L'enquête de l'autorité britannique des données conclut elle aussi que les méthodes de l'entreprise relevaient de procédés connus et d'outils du commerce, et que son personnel s'inquiétait de ce que la direction en disait. Elle n'a pas trouvé de rôle significatif dans le référendum sur le Brexit : les données Facebook en cause n'ont pas pu y servir[@ico-2020]. Voir [l'étude critique](/concept/critique/).
+
+## Les suites judiciaires
+
+L'affaire n'est pas close. Le 21 octobre 2026, un juge du Nouveau-Mexique a condamné Meta à 25 milliards de dollars de pénalité civile pour avoir trompé le public sur la protection de ses données, en comptant environ 43 millions d'infractions. Meta a annoncé un appel[@nm-cambridge-2026]. La sanction porte sur la tromperie, pas sur un effet électoral.

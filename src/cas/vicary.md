@@ -15,7 +15,7 @@ voir: [/angles-morts/behaviorisme/, /idees-recues/, /cas/neuromarketing/]
 ---
 ## Le récit
 
-En 1957, le consultant en marketing James Vicary annonce avoir testé 45 699 spectateurs dans un cinéma de Fort Lee, dans le New Jersey. Des messages projetés pendant 1/3000 de seconde auraient augmenté les ventes de pop-corn de 57,5 % et celles de Coca-Cola de 18,1 %.[@vicary-wp]
+En 1957, le consultant en marketing James Vicary annonce avoir testé 45 699 spectateurs dans un cinéma de Fort Lee, dans le New Jersey. Des messages projetés pendant une fraction de seconde auraient augmenté les ventes de pop-corn de 57,5 % et celles de Coca-Cola de 18,1 %. Il ne donne ni explication ni détail, et le directeur du cinéma niera plus tard qu'un tel test ait eu lieu chez lui.[@rogers-1992]
 
 ## L'aveu
 
@@ -27,4 +27,4 @@ La recherche a trouvé depuis des effets subliminaux réels en laboratoire, mais
 
 ## Pourquoi le mythe compte encore
 
-L'article 5 du règlement européen sur l'IA interdit les « techniques subliminales » qui altèrent substantiellement le comportement et causent un préjudice important.[@c-2025-5052-guideline-prohibited-practices] Le droit vise donc un pouvoir dont l'exemple fondateur est une fabrication. Il a raison de le faire par précaution, mais il est utile de savoir que le danger documenté est ailleurs : dans les interfaces visibles, que l'on voit sans pouvoir les régler.
+L'article 5 du règlement européen sur l'IA interdit les « techniques subliminales » qui altèrent substantiellement le comportement et causent un préjudice important.[@ai-act-service-desk-article-5-prohibited-ai] Le droit vise donc un pouvoir dont l'exemple fondateur est une fabrication. Il a raison de le faire par précaution, mais il est utile de savoir que le danger documenté est ailleurs : dans les interfaces visibles, que l'on voit sans pouvoir les régler.

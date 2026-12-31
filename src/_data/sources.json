@@ -397,7 +397,7 @@
  "microtargeting-voters-in-the-2016-u-s": {
   "title": "Microtargeting Voters in the 2016 U.S. Election Was Cambridge Analytica Really",
   "url": "https://www.independent.org/wp-content/uploads/tir/2025/03/tir_29_3_08_fink.pdf",
-  "type": "secondaire",
+  "type": "academique",
   "origin": [
    "d0"
   ]
@@ -1329,7 +1329,7 @@
  "china-s-minor-mode-blueprint-or-cautionary": {
   "title": "China's “Minor Mode”: Blueprint or Cautionary Tale? | May 9, 2025 |",
   "url": "https://itif.org/publications/2025/05/09/chinas-minors-mode-blueprint-or-cautionary-tale/",
-  "type": "secondaire",
+  "type": "academique",
   "origin": [
    "d1"
   ]
@@ -2074,7 +2074,7 @@
  },
  "plaine-commune-contributive-learning": {
   "title": "Plaine commune, contributive learning territory - Maël Montévil",
-  "url": "https://montevil.org/publications/chapters/2023-montevil-stiegler-memory-future/",
+  "url": "https://ens.hal.science/hal-03908038",
   "type": "academique",
   "origin": [
    "d2"
@@ -2083,7 +2083,7 @@
  "les-territoires-apprenants-contributifs": {
   "title": "Les Territoires apprenants contributifs - Solidarum",
   "url": "https://www.solidarum.org/sites/default/files/atoms/files/VS4_Stiegler_territoires-apprenants.pdf",
-  "type": "secondaire",
+  "type": "presse",
   "origin": [
    "d2",
    "d3"
@@ -3189,7 +3189,7 @@
  "the-creator-economy-could-approach-half-a": {
   "title": "The creator economy could approach half-a-trillion dollars by 2027",
   "url": "https://www.goldmansachs.com/insights/articles/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027",
-  "type": "secondaire",
+  "type": "primaire",
   "origin": [
    "d3"
   ]
@@ -3797,7 +3797,7 @@
  "territoire-apprenant-contributif": {
   "title": "Territoire Apprenant Contributif",
   "url": "https://tac93.fr/",
-  "type": "secondaire",
+  "type": "primaire",
   "origin": [
    "d3"
   ]
@@ -4326,6 +4326,1062 @@
   "title": "Teens, screens and mental health (OMS Europe, 25 septembre 2024)",
   "url": "https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health",
   "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "meta-2025": {
+  "title": "Résultats du quatrième trimestre et de l’exercice 2025 (Meta)",
+  "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "amazon-2025": {
+  "title": "Résultats du quatrième trimestre 2025 (Amazon)",
+  "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "alphabet-10k-2025": {
+  "title": "Rapport annuel 2025, formulaire 10-K (Alphabet, SEC)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "alphabet-t3-2026": {
+  "title": "Résultats du troisième trimestre 2026 (Alphabet)",
+  "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "meta-t3-2026": {
+  "title": "Résultats du troisième trimestre 2026 (Meta)",
+  "url": "https://s21.q4cdn.com/399680738/files/content_files/Meta-09-30-2026-Exhibit-99-1_FINAL.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "amazon-t3-2026": {
+  "title": "Résultats du troisième trimestre 2026 (Amazon)",
+  "url": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "warc-t3-2026": {
+  "title": "Global Ad Spend Outlook, T3 2026 (WARC)",
+  "url": "https://www.warc.com/en/article/global-ad-spend-outlook-q-3-2026",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "warc-dec-2025": {
+  "title": "Global ad market prospects upgraded (WARC, 11 décembre 2025)",
+  "url": "https://www.warc.com/en/press/press-releases/25-12-11_global-ad-market-prospects-upgraded-to-8-but-growth-concentrated-in-big-tech-platforms",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "thedesk-warc": {
+  "title": "WARC revises 2026 global ad spending forecast (The Desk, octobre 2026)",
+  "url": "https://thedesk.net/2026/10/warc-global-ad-spending-forecast-2026-revised/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "wpp-dec-2025": {
+  "title": "This Year Next Year, décembre 2025 (WPP Media)",
+  "url": "https://nordics.wppmedia.com/de/news/report-this-year-next-year-december-2025",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "wpp-juin-2026": {
+  "title": "This Year Next Year, prévision semestrielle, juin 2026 (WPP Media)",
+  "url": "https://www.wppmedia.com/de/news/report-this-year-next-year-midyear-2026",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "wpp-dec-2026": {
+  "title": "This Year Next Year, décembre 2026 (WPP Media)",
+  "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ppcland-wpp": {
+  "title": "WPP Media lifts 2026 growth to 11 % (PPC Land, décembre 2026)",
+  "url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "magna-2025": {
+  "title": "Advertising proves resilient amidst economic uncertainty (MAGNA et IPG Mediabrands, juin 2025)",
+  "url": "https://www.thedrum.com/profile/ipgmediabrands/article/advertising-proves-resilient-amidst-economic-uncertainty",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iab-pwc-2025": {
+  "title": "Internet Advertising Revenue Report, année 2025 (IAB et PwC)",
+  "url": "https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iab-europe-2025": {
+  "title": "AdEx Benchmark 2025, rapport complet (IAB Europe)",
+  "url": "https://www.adcgroup.it/static/upload/iab/0003/iab-europe-adex-benchmark-2025.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "emarketer-triopole": {
+  "title": "Meta to surpass Google in digital ad revenues (EMARKETER, 2026)",
+  "url": "https://emarketer.com/press-releases/meta-to-surpass-google-in-digital-ad-revenues-for-first-time-ever",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "openai-ads": {
+  "title": "Expanding access to AI with ChatGPT Ads (OpenAI, 2026)",
+  "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "statcounter": {
+  "title": "Search Engine Market Share Worldwide (Statcounter)",
+  "url": "https://gs.statcounter.com/search-engine-market-share",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "caixin-bytedance": {
+  "title": "ByteDance’s profit plunges 70 % on aggressive AI spending (Caixin, avril 2026)",
+  "url": "https://www.caixinglobal.com/2026-04-20/bytedances-profit-plunges-70-on-aggressive-ai-spending-102436070.html",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "bt-tiktok-comptes": {
+  "title": "TikTok’s European division posts its first profit (The Brussels Times, 2026)",
+  "url": "https://www.brusselstimes.com/2284315/tiktoks-european-division-posts-its-first-profit-but-lawsuits-are-costing-a-lot",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "digiday-tiktok": {
+  "title": "TikTok’s ad network bet: more reach, more budget (Digiday, 2026)",
+  "url": "https://digiday.com/marketing/tiktoks-ad-network-bet-more-reach-more-budget/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "google-adtech-2025": {
+  "title": "United States v. Google LLC, décision du 17 avril 2025 sur la publicité en ligne (E.D. Va.)",
+  "url": "https://www.justice.gov/atr/media/1412561/dl?inline",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iccl-rtb-2022": {
+  "title": "The Biggest Data Breach, rapport sur l’échelle des enchères en temps réel (ICCL, mai 2022)",
+  "url": "https://www.iccl.ie/wp-content/uploads/2022/05/Mass-data-breach-of-Europe-and-US-data-1.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ana-t2-2025": {
+  "title": "Programmatic Transparency Benchmark, T2 2025 (ANA)",
+  "url": "https://www.ana.net/content/show/id/pr-2025-08-programmatictrans",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ana-t1-2026": {
+  "title": "Programmatic Transparency Benchmark, T1 2026 (ANA)",
+  "url": "https://www.ana.net/content/show/id/pr-2026-05-programmatic",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ana-t2-2026": {
+  "title": "Programmatic Transparency Benchmark, T2 2026 (ANA et Fiducia)",
+  "url": "https://www.fiducia.eco/post/ana-programmatic-transparency-benchmark-q2-2026-working-media-efficiency-reaches-a-record-45",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iab-createurs-2025": {
+  "title": "Creator Economy Ad Spend and Strategy Report (IAB, novembre 2025)",
+  "url": "https://www.iab.com/news/creator-economy-ad-spend-to-reach-37-billion-in-2025-growing-4x-faster-than-total-media-industry-according-to-iab/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "youtube-ypp-2027": {
+  "title": "YouTube Partner Program updates for 2027 (YouTube)",
+  "url": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "linktree-2022": {
+  "title": "Creator Report 2022 (Linktree)",
+  "url": "https://linktr.ee/creator-report/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "bbc-poisson-rouge": {
+  "title": "Busting the attention span myth (Simon Maybin, BBC, 10 mars 2017)",
+  "url": "https://www.bbc.com/news/health-38896790",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "mark-chi-2016": {
+  "title": "Neurotics Can’t Focus, étude in situ sur la bascule entre écrans (Mark et al., CHI 2016)",
+  "url": "https://ics.uci.edu/~gmark/Home_page/Publications_files/CHI%2016%20Multitasking%20and%20Focus.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mark-chi-2012": {
+  "title": "« A Pace Not Dictated by Electrons » : travailler sans courriel (Mark, Voida et Cardello, CHI 2012)",
+  "url": "https://ics.uci.edu/~gmark/Home_page/Publications_files/CHI%202012.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mark-apa": {
+  "title": "Why our attention spans are shrinking, entretien avec Gloria Mark (American Psychological Association)",
+  "url": "https://www.apa.org/news/podcasts/speaking-of-psychology/attention-spans",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mark-gallup-2006": {
+  "title": "Too Many Interruptions at Work? Entretien avec Gloria Mark (Gallup, 2006)",
+  "url": "https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "simon-2023": {
+  "title": "Quantifying attention span across the lifespan (Simon et al., 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10621754/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "lorenz-spreen-2019": {
+  "title": "Accelerating dynamics of collective attention (Lorenz-Spreen et al., Nature Communications, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "bradbury-2016": {
+  "title": "Attention span during lectures: 8 seconds, 10 minutes, or more? (Bradbury, 2016)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28145268/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "gee-1994": {
+  "title": "Temporal discrimination learning of operant feeding in goldfish (Gee et al., 1994)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334363/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "meta-video-2016": {
+  "title": "Capturing Attention in Feed: The Science Behind Effective Video Creative (Facebook, 2016)",
+  "url": "https://www.facebook.com/business/news/insights/capturing-attention-feed-video-creative",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "videos-courtes-meta-2025": {
+  "title": "Feeds, feelings, and focus : méta-analyse sur les vidéos courtes (Psychological Bulletin, 2025, résumé)",
+  "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/bul0000498/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "videos-courtes-irm-2026": {
+  "title": "Vidéos courtes et contrôle cognitif, étude IRMf (Hong et al., NeuroImage, 2026)",
+  "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/SHORT_VIDEO_brain_effects.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "block-2026": {
+  "title": "Usage des médias sociaux et dépression déclarée, 183 300 adultes (npj Mental Health Research, 2026, communiqué)",
+  "url": "https://www.eurekalert.org/news-releases/1141645",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "x-dsa-2025": {
+  "title": "Amende de 120 M€ contre X, communiqué IP/25/2934 (Commission européenne, 5 décembre 2025)",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2934/IP_25_2934_EN.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "x-plan-2026": {
+  "title": "Plan d’action de X accepté (Commission européenne, 16 juillet 2026)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "temu-dsa-2026": {
+  "title": "Amende de 200 M€ contre Temu, communiqué IP/26/1178 (Commission européenne, 28 mai 2026)",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1178/IP_26_1178_EN.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "temu-plan-2026": {
+  "title": "Plan d’action de Temu accepté (Commission européenne, 26 octobre 2026)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "aliexpress-dsa-2026": {
+  "title": "Amende de 550 M€ contre AliExpress (Commission européenne, 20 juillet 2026)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-aliexpress-eu550-million-breaching-digital-services-act",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "aliexpress-plan-2026": {
+  "title": "Mesures correctrices d’AliExpress (Commission européenne, 16 décembre 2026)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "meta-dsa-2026": {
+  "title": "Constats préliminaires sur la conception addictive d’Instagram et Facebook, IP/26/1579 (Commission européenne, 10 juillet 2026)",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1579/IP_26_1579_EN.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "dsa-texte": {
+  "title": "Règlement (UE) 2022/2065 sur les services numériques (EUR-Lex)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/fra",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "coe-ue-2026": {
+  "title": "L’Union européenne ratifie la convention-cadre sur l’IA (Conseil de l’Europe, 15 mai 2026)",
+  "url": "https://www.coe.int/en/web/artificial-intelligence/-/european-union-ratifies-the-council-of-europe-framework-convention-on-artificial-intelligence",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "mlex-redevance": {
+  "title": "Redevance de surveillance du DSA : audience du 12 novembre 2026 devant la CJUE (MLex)",
+  "url": "https://www.mlex.com/mlex/articles/2548599",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "nm-meta-2026": {
+  "title": "New Mexico c. Meta : 567 M$ et cinq ans de réformes (Department of Justice du Nouveau-Mexique, août 2026)",
+  "url": "https://content.govdelivery.com/accounts/NMDOJ/bulletins/4240e42",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "nm-cambridge-2026": {
+  "title": "Meta ordered to pay New Mexico $25 billion (ABC News, octobre 2026)",
+  "url": "https://abcnews.com/Business/meta-ordered-pay-new-mexico-25-billion-violating/story?id=137454455",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "accord-etats-meta-2026": {
+  "title": "Accord de 17 Md$ avec Meta (procureur général de Californie, 26 août 2026)",
+  "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "kgm-post-trial": {
+  "title": "K.G.M. : rejet des demandes de Meta et Google (Social Media Victims Law Center, avocats de la plaignante)",
+  "url": "https://socialmediavictims.org/press-releases/court-denies-meta-and-googles-bid-to-overturn-historic-k-g-m-verdict/",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "districts-b340661": {
+  "title": "Arrêt B340661, districts scolaires c. plateformes (Cour d’appel de Californie, 5 novembre 2026)",
+  "url": "https://courts.ca.gov/opinion/published/2026-11-05/b340661",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "patterson-2025": {
+  "title": "Patterson v. Meta Platforms, 2025 NY Slip Op 04447 (Cour suprême de New York, division d’appel)",
+  "url": "https://nycourts.gov/reporter/3dseries/2025/2025_04447.htm",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ninth-circuit-2026": {
+  "title": "Social media addiction suits can proceed (Insurance Journal, 11 août 2026)",
+  "url": "https://amp.insurancejournal.com/news/national/2026/08/11/880935.htm",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "garcia-suivi": {
+  "title": "Garcia v. Character Technologies, suivi de l’affaire et pièces (Tech Policy Press)",
+  "url": "https://techpolicy.press/tracker/megan-garcia-v-character-technologies-et-al",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "garcia-registre": {
+  "title": "Garcia v. Character Technologies, registre des actes (CourtListener)",
+  "url": "https://www.courtlistener.com/docket/69300919/garcia-v-character-technologies-inc/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "characterai-faillite": {
+  "title": "Character Technologies, registre de la procédure de faillite (CourtListener)",
+  "url": "https://www.courtlistener.com/docket/74951888/character-technologies-inc/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "floride-openai-2026": {
+  "title": "Action de la Floride contre OpenAI (procureur général de Floride, juin 2026)",
+  "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "walters-openai-2025": {
+  "title": "Walters v. OpenAI, jugement sommaire du 19 mai 2025 (cabinet Loeb & Loeb)",
+  "url": "https://www.loeb.com/en/insights/publications/2025/05/walters-v-openai-llc",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "colorado-hb1058": {
+  "title": "HB24-1058, Protect Privacy of Biological Data (Assemblée du Colorado)",
+  "url": "https://leg.colorado.gov/bills/hb24-1058",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "californie-sb1223": {
+  "title": "SB 1223, communiqué du sénateur Josh Becker (Sénat de Californie, septembre 2024)",
+  "url": "https://sd13.senate.ca.gov/news/press-release/september-27-2024/governor-signs-senator-beckers-first-in-the-nation-legislation",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "fpf-tableau-neural": {
+  "title": "Neural Data State Tracker Chart (Future of Privacy Forum, août 2025)",
+  "url": "https://fpf.org/wp-content/uploads/2025/08/Neural-Data-State-Tracker-Chart.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "montana-sb163": {
+  "title": "Chapitre 345, SB 163 (législature du Montana, 2025)",
+  "url": "https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0345.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "vermont-act101": {
+  "title": "Act 101, résumé officiel (législature du Vermont, 2026)",
+  "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT101/ACT101%20Act%20Summary.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "vermont-act145": {
+  "title": "Act 145, résumé officiel (législature du Vermont, 2026)",
+  "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT145/ACT145%20Act%20Summary.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "chili-21383": {
+  "title": "Loi n° 21.383 modifiant la Constitution (Journal officiel du Chili, 25 octobre 2021)",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2021/10/25/43086-B/01/2031873.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "girardi-emotiv": {
+  "title": "Girardi c. Emotiv, rol n° 105.065-2023 (Pouvoir judiciaire du Chili)",
+  "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/96951",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "neurorights-2024": {
+  "title": "Safeguarding Brain Data (Neurorights Foundation, avril 2024)",
+  "url": "https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "mind-act": {
+  "title": "MIND Act, S. 2925 (Congrès des États-Unis, 29 septembre 2025)",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2925is/xhtml/BILLS-119s2925is.html",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "wuhan-bci": {
+  "title": "China sets first prices for brain-computer interface treatments (Sixth Tone)",
+  "url": "https://www.sixthtone.com/news/1017910",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "aatt-2025": {
+  "title": "Age Assurance Technology Trial, partie D : estimation de l’âge (gouvernement australien, 2025)",
+  "url": "https://www.infrastructure.gov.au/sites/default/files/documents/aatt_part_d_digital.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "drw-interface": {
+  "title": "Social Media Restrictions for Minors, transcription de l’échange avec Digital Rights Watch (interface)",
+  "url": "https://www.interface-eu.org/storage/files_for_mailings/interface_australia_social_media_ban_event.pdf",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "esafety-tiktok": {
+  "title": "Première contravention à TikTok (eSafety Commissioner)",
+  "url": "https://esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "bresil-eca": {
+  "title": "L’ECA Digital entre en vigueur (Sénat du Brésil, 17 mars 2026)",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "canada-c34": {
+  "title": "Loi sur la sécurité des médias sociaux, projet C-34 (gouvernement du Canada)",
+  "url": "https://www.canada.ca/en/canadian-heritage/services/safe-social-media-act.html",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ue-app-age": {
+  "title": "Application européenne de vérification de l’âge (Commission européenne)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-makes-available-age-verification-blueprint",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "fwb-decret-telephone": {
+  "title": "Décret interdisant l’usage récréatif du téléphone à l’école (Fédération Wallonie-Bruxelles, Gallilex)",
+  "url": "https://gallilex.cfwb.be/sites/default/files/textes-normatifs/2025-04/53356_0002.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "cdc-db513": {
+  "title": "Daily Screen Time Among Teenagers (CDC, NCHS Data Brief 513)",
+  "url": "https://www.cdc.gov/nchs/products/databriefs/db513.htm",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "pew-2025": {
+  "title": "Teens, Social Media and Mental Health (Pew Research Center, avril 2025)",
+  "url": "https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iowa-2023": {
+  "title": "Limiting social media to 30 minutes a day (Iowa State University, juin 2023)",
+  "url": "https://news.iastate.edu/news/2023/06/14/limiting-social-media/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "penn-2018": {
+  "title": "Social media use increases depression and loneliness (Université de Pennsylvanie, 2018)",
+  "url": "https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "odgers-2024": {
+  "title": "The great rewiring: is social media really behind an epidemic of teenage mental illness? (Candice Odgers, Nature, 2024)",
+  "url": "https://www.nature.com/articles/d41586-024-00902-2",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "barnes-bmj-2026": {
+  "title": "Interdiction australienne et usage des réseaux par les jeunes (Barnes et al., BMJ, 2026)",
+  "url": "https://gsa.uk.com/wp-content/uploads/2026/06/bmj-2026-363695.full_.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "barzilay-2025": {
+  "title": "Smartphone ownership in childhood and health risks (Children’s Hospital of Philadelphia, sur Pediatrics, 2025)",
+  "url": "https://www.chop.edu/news/childrens-hospital-philadelphia-study-links-smartphone-ownership-childhood-increased-risk",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "nber-telephone-ecole": {
+  "title": "Effets des interdictions du téléphone à l’école (NBER, document de travail 35132, 2026)",
+  "url": "https://www.nber.org/papers/w35132",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mertens-2022": {
+  "title": "The effectiveness of nudging: a meta-analysis (Mertens et al., PNAS, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8740589",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "dellavigna-linos": {
+  "title": "RCTs to Scale: Comprehensive Evidence from Two Nudge Units (DellaVigna et Linos, Econometrica, 2022)",
+  "url": "https://www.nber.org/papers/w27594",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "chater-loewenstein": {
+  "title": "The i-frame and the s-frame (Chater et Loewenstein, Behavioral and Brain Sciences, texte intégral)",
+  "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A799C9C57F388A712BE5A8D34D5229A1/S0140525X22002023a.pdf/the-i-frame-and-the-s-frame-how-focusing-on-individual-level-solutions-has-led-behavioral-public-policy-astray.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "holbling-2025": {
+  "title": "Méta-analyse sur la persuasion par les grands modèles de langage (Hölbling et al., 2025)",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12705996/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-amazon": {
+  "title": "Accord de 2,5 Md$ avec Amazon (Federal Trade Commission, septembre 2025)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-epic": {
+  "title": "Accord de plus de 500 M$ avec Epic Games (Federal Trade Commission, décembre 2022)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "doj-adobe": {
+  "title": "Accord de 150 M$ avec Adobe (Département de la Justice des États-Unis, 13 mars 2026)",
+  "url": "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-vonage": {
+  "title": "Accord de 100 M$ avec Vonage (Federal Trade Commission, novembre 2022)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2022/11/ftc-action-against-vonage-results-100-million-customers-trapped-illegal-dark-patterns-junk-fees-when-trying-cancel-service",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-pch": {
+  "title": "Action contre Publishers Clearing House (Federal Trade Commission, juin 2023)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2023/06/ftc-takes-action-against-publishers-clearing-house-misleading-consumers-about-sweepstakes-entries",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-abcmouse": {
+  "title": "Age of Learning, Inc. (ABCmouse), dossier 172-3186 (Federal Trade Commission)",
+  "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3186-age-learning-inc-abcmouse",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-credit-karma": {
+  "title": "Action contre Credit Karma (Federal Trade Commission, septembre 2022)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-takes-action-stop-credit-karma-tricking-consumers-allegedly-false-pre-approved-credit-offers",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "x-compte-pub": {
+  "title": "X désactive le compte publicitaire de la Commission (Business & Human Rights Centre, décembre 2025)",
+  "url": "https://www.business-humanrights.org/en/latest-news/eu-x-deactivates-european-commissions-ad-account-after-120m-dsa-fine",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "cjh-loot-boxes-2018": {
+  "title": "Research Report on Loot Boxes (Commission belge des jeux de hasard, avril 2018)",
+  "url": "https://www.skadden.com/-/media/files/publications/2019/08/video-gaming-egaming-law-update/fn12_onderzoeksrapportlootboxenengelspublicatie.pdf?la=en",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "rtbf-loot-boxes": {
+  "title": "La Belgique considère que les loot boxes sont des jeux de hasard (RTBF, avril 2018)",
+  "url": "https://www.rtbf.be/article/la-belgique-considere-que-les-loot-boxes-dans-les-jeux-video-sont-des-jeux-de-hasard-9901428",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "cjue-c-47-25": {
+  "title": "Affaire C-47/25, Apple Distribution International, questions du tribunal de l’entreprise d’Anvers (Journal officiel de l’UE, avril 2025)",
+  "url": "https://eur-lex.europa.eu/eli/C/2025/2359/oj/eng",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "directive-2024-2831": {
+  "title": "Directive (UE) 2024/2831 sur le travail via une plateforme (EUR-Lex)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/2831/oj/fra",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "commission-plateformes-2021": {
+  "title": "Travail de plateforme : questions et réponses (Commission européenne, décembre 2021)",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_21_6606/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "activitypub-w3c": {
+  "title": "ActivityPub, recommandation du W3C",
+  "url": "https://www.w3.org/TR/activitypub/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "atproto-spec": {
+  "title": "AT Protocol, spécification (Bluesky)",
+  "url": "https://atproto.com/specs/atp",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "kleppmann-2024": {
+  "title": "Bluesky and the AT Protocol: Usable Decentralized Social Media (Kleppmann et al., 2024)",
+  "url": "https://arxiv.org/abs/2402.03239",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mastodon-migration": {
+  "title": "Déplacer ou quitter un compte (documentation de Mastodon)",
+  "url": "https://docs.joinmastodon.org/user/moving/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "iri-rapport-2024": {
+  "title": "Rapport d’activités 2024 (IRI, Centre Pompidou)",
+  "url": "https://www.iri.centrepompidou.fr/wp-content/uploads/2013/09/Rapport-activites-2024-v4-FINAL.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "bernays-propaganda": {
+  "title": "Propaganda (Edward Bernays, 1928, texte intégral, Project Gutenberg)",
+  "url": "https://www.gutenberg.org/ebooks/78634",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "murphree-2015": {
+  "title": "Edward Bernays’s 1929 “Torches of Freedom” March: Myths and Historical Significance (Vanessa Murphree, 2015)",
+  "url": "https://aquila.usm.edu/fac_pubs/18673",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "aha-bernays": {
+  "title": "Creating Circumstances: Edward Bernays, Psychoanalysis, and American Consumer Culture (American Historical Association, 2017)",
+  "url": "https://www.historians.org/perspectives-article/creating-circumstances-edward-bernays-psychoanalysis-and-the-making-of-american-consumer-culture-march-2017/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "wooster-guatemala": {
+  "title": "United Fruit Company in Guatemala, essai documentaire (College of Wooster)",
+  "url": "https://ufcguatemala.voices.wooster.edu/contextual-essay/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "ico-2020": {
+  "title": "Lettre finale sur Cambridge Analytica (Information Commissioner’s Office, 2 octobre 2020)",
+  "url": "https://cy.ico.org.uk/media2/migrated/2618383/20201002_ico-o-ed-l-rtl-0181_to-julian-knight-mp.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "le-lay-an": {
+  "title": "Question écrite n° 29613 citant les propos de Patrick Le Lay (Assemblée nationale)",
+  "url": "https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE29613.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "schull-2012": {
+  "title": "Addiction by Design (Natasha Dow Schüll, Princeton University Press)",
+  "url": "https://press.princeton.edu/books/paperback/9780691278285/addiction-by-design",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "fogg-2002": {
+  "title": "Persuasive Technology (B. J. Fogg, Morgan Kaufmann)",
+  "url": "https://shop.elsevier.com/books/persuasive-technology/fogg/978-1-55860-643-2",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "eyal-hooked": {
+  "title": "Hooked (Nir Eyal, Penguin)",
+  "url": "https://www.penguin.co.uk/books/278201/hooked/9780241184837",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "haugen-senat": {
+  "title": "Audition de Frances Haugen, « Protecting Kids Online » (Sénat des États-Unis, 5 octobre 2021)",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "oeil-omnibus-ia": {
+  "title": "Digital Omnibus sur l’IA, résumé du texte adopté (Parlement européen, Observatoire législatif, 2026)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "agcm-amazon": {
+  "title": "Amende de 10 M€ contre Amazon pour l’« achat récurrent » présélectionné, PS12585 (AGCM, Italie, avril 2024)",
+  "url": "https://en.agcm.it/en/media/press-releases/2024/4/PS12585",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "petit-2021": {
+  "title": "L’écologie de Bernard Stiegler (Victor Petit, Cahiers Costech, n° 4, 2021)",
+  "url": "https://costech.utc.fr/CahiersCostech/CosTECH_Petit_juin_2021.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "rogers-1992": {
+  "title": "How a Publicity Blitz Created the Myth of Subliminal Advertising (Stuart Rogers, 1992)",
+  "url": "https://www.gwern.net/doc/statistics/bias/1992-rogers.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "xu-kostka-2022": {
+  "title": "Information Control and Public Support for Social Credit Systems in China (Xu, Kostka et Cao, The Journal of Politics, 2022)",
+  "url": "https://refubium.fu-berlin.de/handle/fub188/36359?show=full",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "daum-vols": {
+  "title": "Who did China ban from flying? (Jeremy Daum, China Law Translate)",
+  "url": "https://www.chinalawtranslate.com/en/who-did-china-ban-from-flying/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "van-voren-2010": {
+  "title": "Political Abuse of Psychiatry: An Historical Overview (Robert van Voren, Schizophrenia Bulletin, 2010)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2800147",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "smythe-1977": {
+  "title": "Communications: Blindspot of Western Marxism (Dallas Smythe, Canadian Journal of Political and Social Theory, 1977)",
+  "url": "https://journals.uvic.ca/index.php/ctheory/article/view/13715",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "pegi-2026": {
+  "title": "PEGI ratings will be age-restricted if games contain loot boxes (Engadget, 2026)",
+  "url": "https://www.engadget.com/gaming/pegi-ratings-for-game-releases-in-europe-will-be-age-restricted-if-they-contain-loot-boxes-184325819.html",
+  "type": "presse",
   "origin": [
    "r"
   ]

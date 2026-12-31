@@ -35,4 +35,4 @@ La liberté d'interpréter demeure. Mais elle ne suffit plus à échapper au dis
 
 ## Ce que cela change pour l'enquête
 
-Avant de conclure qu'un public est captif, il faut **le lui demander**. C'est ce que Gratton reproche à Stiegler de ne pas avoir fait avec la jeunesse.[@gratton-2010] Et quand on demande, on entend autre chose : 45 % des adolescents américains disent y passer trop de temps, et 44 % ont essayé de réduire.[@social-media-addiction-statistics-2026]
+Avant de conclure qu'un public est captif, il faut **le lui demander**. C'est ce que Gratton reproche à Stiegler de ne pas avoir fait avec la jeunesse.[@gratton-2010] Et quand on demande, on entend autre chose : 45 % des adolescents américains disent y passer trop de temps, et 44 % ont essayé de réduire.[@pew-2025]

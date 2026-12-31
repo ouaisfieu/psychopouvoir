@@ -22,13 +22,13 @@ Chaque appel de note renvoie à une liste en bas de page, puis à la [bibliograp
 
 | Catégorie | Ce qu'elle contient | Prudence |
 | --- | --- | --- |
-| **Primaire** | Institutions, lois, tribunaux, ONG pour leurs propres enquêtes, entreprises pour leurs annonces | Dit ce que l'auteur affirme, pas toujours ce qui est vrai |
+| **Primaire** | Institutions, lois, tribunaux, ONG et instituts pour leurs propres enquêtes, entreprises pour leurs annonces et leurs comptes | Dit ce que l'auteur affirme, pas toujours ce qui est vrai |
 | **Académique** | Revues, universités, prépublications | Une prépublication n'est pas relue par les pairs |
 | **Presse** | Journaux, magazines, agences | Bonne pour les faits, moins pour les causes |
 | **Référence** | Encyclopédies, éditeurs, catalogues | Point d'entrée |
 | **Secondaire** | Cabinets, blogs, sites commerciaux, compilations | À recouper, surtout pour les chiffres |
 
-Environ un tiers des sources des dossiers initiaux sont secondaires. C'est particulièrement vrai des statistiques publicitaires et des chiffres d'usage. Nous les signalons au lieu de les masquer.
+Parmi les sources citées dans les pages, **environ 13 % sont secondaires**, contre 31 % à la première publication. En décembre 2026, nous avons [remonté aux documents d'origine](#retour-aux-sources) : comptes des entreprises, rapports des instituts, lois, arrêts, articles scientifiques. Les sources secondaires qui restent sont signalées comme telles, surtout pour les chiffres d'usage des réseaux, le marché mondial du programmatique et quelques procès très récents. Celles que nous avons remplacées figurent encore dans la bibliographie, avec la mention « Consultée ».
 
 ### Niveaux de preuve des études de cas
 
@@ -45,15 +45,13 @@ Ces étiquettes sont notre jugement, pas celui des auteurs cités. - Les jugemen
 | Sujet | Version A | Version B | Notre lecture |
 | --- | --- | --- | --- |
 | Amende maximale en Australie | 99 M A$[@tracking-efforts-to-restrict-or-ban-teens] | 109,2 M A$, soit 300 000 unités de pénalité[@social-media-age-restrictions-esafety] | La seconde source est le régulateur |
-| Loi constitutionnelle chilienne | 14 octobre 2021[@neurorights-and-neural-data-the-unesco] | 25 octobre 2021[@even-chile-s-neurorights-leave-inferred] | Promulgation et publication, probablement |
-| Loi californienne SB 1223 | 28 septembre 2024[@neural-data-privacy-laws-state-eu-and-ai] | 29 septembre 2024[@california-extends-privacy-law-to-cover] | Écart d'un jour non résolu |
-| Loi brésilienne *ECA Digital* | avril 2026[@australia-s-social-media-ban-is-now-in] | en vigueur le 17 mars 2026[@from-australia-to-europe-countries-move-to] | Entrée en vigueur, puis mesures d'application |
-| Ordonnance *Garcia* | 20 mai 2025[@character-ai-lawsuit-settlements-rulings] | 21 mai 2025[@character-ai-lawsuits-2026-what-happened] | Datée du 20 ou du 21 selon les recueils |
-| Marché publicitaire 2026 | environ 1 000 Md$ (dentsu)[@global-ad-spend-set-to-surpass-1-trillion] | 1 343 Md$ (WARC)[@digital-ad-spend-statistics-2026-global-us] | Périmètres différents, pas une erreur |
-| Exposition RTB, États-Unis contre Europe | +57 % (résumé de l'ICCL)[@the-biggest-data-breach-enrique-dans] | +98,7 % (calcul à partir des mêmes données) | L'ICCL n'explicite pas son dénominateur |
+| Loi californienne SB 1223 | 28 septembre 2024[@neural-data-privacy-laws-state-eu-and-ai] | 29 septembre 2024[@california-extends-privacy-law-to-cover] | Le communiqué de l'auteur de la loi est daté du 27[@californie-sb1223] ; écart non résolu |
+| Ordonnance *Garcia* | 20 mai 2025[@character-ai-lawsuit-settlements-rulings] | 21 mai 2025[@garcia-suivi] | Le registre du tribunal porte le 21 |
+| Marché publicitaire 2026 | environ 1 000 Md$ (dentsu)[@global-ad-spend-set-to-surpass-1-trillion] | 1 340 Md$ (WARC)[@warc-t3-2026] | Périmètres différents, pas une erreur |
+| Réseaux sociaux, publicité 2026 | 394,6 Md$ (WARC)[@warc-t3-2026] | 453,9 Md$ (WPP Media)[@wpp-dec-2026] | Définitions différentes de la catégorie |
 | Lancement de Plaine Commune | 2016[@rapport-d-activites-2017-2018-territoire] | 2017[@les-territoires-apprenants-contributifs] | Préparation, puis lancement du programme |
 | Lycée et Conseil constitutionnel | interdiction « validée »[@bruxelles-autorise-la-france-a-interdire] | non examinée[@lcp-censure] | Le Conseil n'était saisi que de l'article 1er |
-| Bénéfice 2025 de ByteDance | 42 à 50 Md$ | baisse de plus de 70 %[@tiktok-revenue-70-statistics-for-2026] | Comptes non audités : indécidable |
+| Bénéfice 2025 de ByteDance | environ 50 Md$, annoncés avant la clôture[@bytedance-poised-for-50-billion-profit-in] | baisse de plus de 70 %[@caixin-bytedance] | La baisse vient surtout de charges comptables non opérationnelles ; pas de comptes publics |
 
 ## Corrections apportées aux dossiers
 
@@ -64,6 +62,24 @@ Ces étiquettes sont notre jugement, pas celui des auteurs cités. - Les jugemen
 - L'issue de la vente de Character.AI a été [ajoutée](/matieres/contentieux-americains/).
 - Une [critique académique directe de Stiegler](/concept/stiegler/), jusque-là absente, a été ajoutée.
 
+### Ce que le retour aux sources a corrigé (décembre 2026) [#retour-aux-sources]
+
+Nous avons remplacé les synthèses commerciales par les documents d'origine chaque fois que nous les avons trouvés. Plusieurs chiffres ou formulations n'y ont pas résisté :
+
+- **Nouveau-Mexique c. Meta** : une condamnation à 25 milliards de dollars, le 21 octobre 2026, manquait. Elle concerne [Cambridge Analytica](/cas/cambridge-analytica/).[@nm-cambridge-2026]
+- **Travail de plateforme** : la présomption de salariat par « deux indicateurs sur cinq » figurait dans l'accord de 2023, pas dans la [directive adoptée](/cas/uber-deliveroo/).[@directive-2024-2831]
+- **Adobe** : l'accord de 150 millions date de mars 2026 et a été conclu par le Département de la Justice, pas par la FTC en 2025.[@doj-adobe]
+- **X et la Commission** : X a supprimé son compte publicitaire. Rien n'indique qu'il l'ait exclue de la plateforme, comme nous l'écrivions.[@x-compte-pub]
+- **Enchères en temps réel** : l'écart de « 57 % » et la mention de victimes d'agressions sexuelles ne figurent pas dans le rapport de l'ICCL. Ils ont été retirés.[@iccl-rtb-2022]
+- **Recherche en ligne en Europe** : elle pèse 42,8 % du marché, et non 35,2 %.[@iab-europe-2025]
+- **Brésil** : l'*ECA Digital* est une loi de septembre 2025, en vigueur le 17 mars 2026, et non une loi d'avril 2026.[@bresil-eca]
+- **Estimation de l'âge en Australie** : les 8,5 % sont des refus à tort à 16 ans, pas des faux positifs.[@aatt-2025]
+- **Étude du *BMJ* sur l'Australie** : elle mesure l'effet de la loi sur l'usage, avec de petits échantillons. Elle ne dit rien d'un « seuil d'âge ».[@barnes-bmj-2026]
+- **KIDS Act** : les délais accélérés sont de 30 et 90 jours, sans la mention « ouvrables ».[@the-kids-act-explained-shaping-europe-s]
+- **Redevances du DSA** : l'audience a eu lieu le 12 novembre 2026, pas en décembre.[@mlex-redevance]
+- **Loi chilienne** : promulguée le 14 octobre 2021, publiée le 25. Les deux dates étaient justes.[@chili-21383]
+- **Coffres à butin** : le tribunal d'Anvers n'a pas levé l'immunité d'Apple, il a posé la question à la Cour de justice de l'Union européenne.[@cjue-c-47-25]
+
 ## Ce qui reste à vérifier [#points-ouverts]
 
 - Le passage de Han critiquant Stiegler a été vérifié dans la traduction anglaise (Verso, 2017) et non dans l'original allemand ; la formulation exacte en allemand n'est pas confirmée ici.
@@ -71,17 +87,18 @@ Ces étiquettes sont notre jugement, pas celui des auteurs cités. - Les jugemen
 Les dossiers dressaient eux-mêmes la liste de leurs zones grises. La voici, avec l'état actuel des points résolus ci-dessus :
 
 1. **Textes primaires philosophiques et critiques directes** : intégrer les définitions textuelles intégrales de Stiegler (*Prendre soin*, *La Télécratie contre la démocratie*), restituer sa discussion précise du biopouvoir foucaldien et inclure les critiques académiques directes visant Stiegler et Byung-Chul Han.
-1. **Données financières consolidées et primaires** : obtenir via licences professionnelles (WARC, eMarketer, IAB) le total mondial vérifiable du programmatique, le taux de fraude mondial post-filtrage, ainsi que des comptes financiers audités de ByteDance permettant de trancher la contradiction entre *Hindustan Times* et *Caixin* sur le bénéfice net 2025[@tiktok-revenue-70-statistics-for-2026].
-1. **Réplications scientifiques longitudinales** : dépouiller les vagues de suivi ABCD au-delà de quatre ans[@digital-media-genetics-and-risk-for-adhd], les réplications IRMf élargies sur les vidéos courtes[@short-form-content-and-attention-span-what], l'étude primaire relative à la coupure d'internet mobile de deux semaines[@how-to-improve-attention-span-10-fixes-that] et les évaluations pluriannuelles de l'interdiction australienne et des restrictions scolaires[@the-anxious-generation-summary-critics-and].
-1. **Terrain contributif et suites contentieuses/législatives 2027–2028** : réaliser ou recueillir une évaluation indépendante de *Plaine Commune Territoire apprenant contributif*[@rapport-d-activites-2022-iri] ; suivre le plan d'action TikTok (mai 2027), la décision finale Meta sous le DSA, les appels *K.G.M. v. Meta* et *Nouveau-Mexique c. Meta*, l'issue de la vente aux enchères de Character.AI prévue le 1er décembre 2026, les procès OpenAI/Gemini, la transposition effective post-2 décembre 2026 de la Directive 2024/2831 et l'adoption finale (y compris la question d'une porte d'approbation *ex ante* évoquée en communication d'accompagnement[@eu-kids-act-what-s-changing-and-how-to]) de l'*EU KIDS Act* et du *Digital Fairness Act*[@social-media-addiction-trial-verdicts-and].
-1. **Vérifications textuelles européennes et internationales** : contrôler dans le texte consolidé EUR-Lex le contenu exact des deux interdictions *AI Act* évoquées au 2 décembre 2026[@eu-ai-act-article-5-ai-practices-you-re], ainsi que le statut formel post-plénière du projet de lignes directrices du Conseil de l'Europe de juin 2026[@draft-guidelines-on-data-protection-in-the].
-1. **Audit de cohérence statistique ICCL** : vérifier auprès de l'ICCL le dénominateur exact qui permettrait de concilier la mention de « +57 % » dans la synthèse du rapport 2022 avec les ratios arithmétiques directs de +98,7 % (747 contre 376 diffusions quotidiennes) et de +50,7 % (107 T contre 71 T)[@the-biggest-data-breach-enrique-dans].
+1. **Données financières consolidées et primaires** : obtenir via licences professionnelles (WARC, eMarketer, IAB) le total mondial vérifiable du programmatique, le taux de fraude mondial post-filtrage, ainsi que des comptes financiers consolidés et audités de ByteDance.
+1. **Réplications scientifiques longitudinales** : dépouiller les vagues de suivi ABCD au-delà de quatre ans[@digital-media-genetics-and-risk-for-adhd], les réplications IRMf élargies sur les vidéos courtes[@videos-courtes-irm-2026] et les évaluations pluriannuelles de l'interdiction australienne et des restrictions scolaires[@barnes-bmj-2026; @nber-telephone-ecole].
+1. **Terrain contributif et suites contentieuses/législatives 2027–2028** : réaliser ou recueillir une évaluation indépendante de *Plaine Commune Territoire apprenant contributif*[@rapport-d-activites-2022-iri] ; suivre le plan d'action TikTok (mai 2027), la décision finale Meta sous le DSA, les appels *K.G.M. v. Meta* et *Nouveau-Mexique c. Meta*, les procès OpenAI/Gemini, la transposition effective post-2 décembre 2026 de la Directive 2024/2831 et l'adoption finale (y compris la question d'une porte d'approbation *ex ante* évoquée en communication d'accompagnement[@eu-kids-act-what-s-changing-and-how-to]) de l'*EU KIDS Act* et du *Digital Fairness Act*[@social-media-addiction-trial-verdicts-and].
+1. **Vérifications textuelles européennes et internationales** : contrôler dans le texte consolidé EUR-Lex la rédaction exacte des deux interdictions *AI Act* applicables au 2 décembre 2026, connues ici par le résumé officiel du Parlement européen[@oeil-omnibus-ia], ainsi que le statut formel post-plénière du projet de lignes directrices du Conseil de l'Europe de juin 2026[@draft-guidelines-on-data-protection-in-the].
 
 Nous y ajoutons :
 
 - l'état de la transposition belge de la directive sur le travail de plateforme ;
 - le contenu de la thèse sur les 5e bureaux, dont nous n'avons lu que la notice ;
-- le rapport 2025 de la Commission des jeux de hasard, cité ici d'après un site affilié ;
+- le rapport 2025 de la Commission des jeux de hasard, cité ici d'après un site affilié aux opérateurs, faute d'avoir trouvé l'original en ligne ;
+- la répartition de l'amende de TikTok entre évaluation et atténuation des risques (317 M€ et 1,59 Md€), connue par des analyses spécialisées ;
+- les chiffres d'usage mondiaux de DataReportal, eux-mêmes compilés à partir de données commerciales non publiques ;
 - les sources en arabe, en chinois, en russe, en portugais et en birman, presque absentes.
 
 ## Si vous voulez en faire un livre

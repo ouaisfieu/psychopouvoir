@@ -13,7 +13,7 @@ voir: [/matieres/design-persuasif/, /cas/loot-boxes/, /cas/tiktok/, /angles-mort
 
 ## Pourquoi c'est un précédent
 
-Le design des machines à sous a été étudié en détail par l'anthropologue Natasha Dow Schüll, et la Commission européenne reprend la comparaison contre TikTok.[@darkbadge-bibliotheque-de-design-critique; @commission-fines-tiktok-1-91-billion-for] Or les jeux d'argent sont régulés depuis longtemps : âge minimum, licences, plafonds, publicité, **auto-exclusion**. C'est une boîte à outils déjà testée.
+Le design des machines à sous a été étudié en détail par l'anthropologue Natasha Dow Schüll, et la Commission européenne reprend la comparaison contre TikTok.[@schull-2012; @commission-fines-tiktok-1-91-billion-for] Or les jeux d'argent sont régulés depuis longtemps : âge minimum, licences, plafonds, publicité, **auto-exclusion**. C'est une boîte à outils déjà testée.
 
 ## La loi belge
 
