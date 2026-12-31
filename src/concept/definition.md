@@ -2,55 +2,55 @@
 title: "Définir le psychopouvoir"
 nav: Définition
 ordre: 1
-chapo: "Un pouvoir dont l'objet principal est la psyché : l'attention, la mémoire, les affects, les motivations. Deux définitions coexistent sous le même mot, et il faut les séparer avant toute chose."
+chapo: "Un pouvoir dont l'objet principal est la psyché : l'attention, la mémoire, les affects, les motivations. Deux définitions coexistent sous le même mot, et elles n'ont ni la même victime ni le même remède."
 voir: [/concept/genealogie/, /concept/comparaison/, /concept/critique/, /idees-recues/]
 ---
 ::: essentiel
-- Le psychopouvoir agit moins par interdiction que par sollicitation, avec des techniques qui travaillent les automatismes et les émotions, et il est surtout porté par des acteurs économiques.
+- Le psychopouvoir agit moins par interdiction que par sollicitation. Il est surtout porté par des acteurs économiques.
 - Chez Bernard Stiegler, il **détruit** l'attention et le désir. Chez Byung-Chul Han, il les **exploite**.
-- Le concept éclaire un vrai déplacement des cibles du pouvoir. Il devient trompeur dès qu'on en fait le successeur du biopouvoir ou qu'on croit sur parole la publicité des plateformes.
+- Le mot désigne un problème plus qu'une théorie. Il éclaire un vrai déplacement des cibles du pouvoir, et il trompe dès qu'on en fait le successeur du biopouvoir.
 :::
 
-Le psychopouvoir désigne une forme de pouvoir qui ne vise plus d'abord les corps (discipline) ni la vie des populations (biopouvoir), mais l'attention, le désir et la vie psychique, au moyen de techniques industrielles de captation ; le mot a été théorisé par Bernard Stiegler autour de 2006-2008, puis popularisé sous le nom de « psychopolitique » par Byung-Chul Han en 2014. C'est un concept heuristiquement fécond mais empiriquement surdimensionné : il éclaire un vrai déplacement des cibles du pouvoir, à condition de ne pas le présenter comme le successeur du biopouvoir, de ne pas reprendre à son compte le discours publicitaire des plateformes sur leur propre efficacité, et de le tester sur des pratiques et des effets mesurables.
+## Une définition de travail
 
-## Le noyau commun
+::: note
+**Psychopouvoir** : ensemble des dispositifs, surtout industriels, qui orientent des conduites en agissant sur l'attention, la mémoire, les affects ou l'image de soi, et dont ceux qui les subissent ne peuvent pas modifier les réglages.
+:::
 
-Au sens où il circule aujourd'hui, le psychopouvoir (en allemand *Psychomacht* ou *Psychopolitik*, en anglais *psychopower* ou *psychopolitics*) désigne un pouvoir dont l'objet principal est la psyché : l'attention, la mémoire, les affects, les motivations, la manière dont un sujet se rapporte à lui-même. On peut ramener les usages à trois traits communs : il agit moins par interdiction que par sollicitation ; il s'appuie sur des techniques (médias, interfaces, données, algorithmes) qui travaillent au niveau des automatismes et des émotions ; il est porté au premier chef par des acteurs économiques (marketing, industries culturelles, plateformes) plutôt que par l'État.[@brazil-from-biopolitics-to-psychopolitics]
+La première moitié de la phrase résume les usages courants. Le pouvoir en question sollicite plus qu'il n'interdit, il s'appuie sur des techniques (médias, interfaces, données) et il est porté par le marché plus que par l'État.[@brazil-from-biopolitics-to-psychopolitics]
+
+La seconde moitié est notre ajout, et elle est décisive. Sans elle, la définition couvre tout : un bon professeur, un roman et une chanson agissent aussi sur l'attention et les affects. Ce qui distingue le psychopouvoir de l'influence ordinaire n'est pas qu'il touche les esprits. C'est l'**asymétrie de réglage** : d'un côté ceux qui mesurent et ajustent, de l'autre ceux qui sont mesurés.
 
 ## Deux définitions à ne pas confondre
 
-Derrière ce noyau, deux définitions principales coexistent, et il faut les distinguer d'emblée :
+**Stiegler** parle de captation. Le glossaire d'Ars Industrialis, rédigé par Victor Petit, décrit une organisation mondiale rendue possible par la radio, la télévision, puis le numérique. Elle ne traite plus seulement la population comme une machine à produire, elle fabrique des motivations pour en faire une « machine de consommation ».[@vocabulaire-dars-industrialis] Le résultat est une perte : attention défaite, désir réduit à la pulsion, « bêtise systémique ».[@betise-vocabulaire-dars-industrialis]
 
-- **Stiegler** : le psychopouvoir est la captation industrielle de l'attention. Le glossaire d'Ars Industrialis rédigé par Victor Petit (publié en appendice de *Pharmacologie du Front national*, Flammarion, 2013) le décrit comme une organisation systémique, aujourd'hui mondialisée, rendue possible par les psychotechnologies apparues avec la radio (années 1920), la télévision (années 1950), puis le numérique.[@vocabulaire-dars-industrialis] Le même glossaire résume le déplacement : il ne s'agit plus seulement de contrôler la population comme machine de production (biopouvoir), mais de fabriquer des motivations comme « machine de consommation ».[@vocabulaire-dars-industrialis]
-- **Han** : la psychopolitique est la technique de pouvoir propre au néolibéralisme, qui découvre la psyché comme force productive.[@psychopolitique-le-neoliberalisme-et-les] Le sujet se vit comme un « projet » libre, mais cette liberté se révèle, selon Han, une forme plus efficace d'assujettissement, puisque les contraintes extérieures se muent en contraintes intérieures de performance et d'optimisation. L'éditeur allemand résume la thèse : le néolibéralisme serait un système très efficace pour exploiter la liberté elle-même.[@psychopolitik-neoliberalismus-und-die-neuen]
+**Han** parle d'exploitation. Le néolibéralisme a découvert la psyché comme force productive.[@psychopolitique-le-neoliberalisme-et-les] Le sujet se vit comme un projet libre, et cette liberté devient la contrainte : « l'auto-optimisation revient à une auto-exploitation totale ».[@byung-chul-han-psychopolitics-chapitres-5] Le résultat est un trop-plein : performance, fatigue, dépression.
 
-La différence est importante : chez Stiegler, le pouvoir détruit l'attention et le désir (il produit de la « bêtise systémique », de la régression pulsionnelle)[@betise-vocabulaire-dars-industrialis] ; chez Han, il les mobilise et les exploite (il produit de l'auto-exploitation, de la fatigue et de la dépression). L'un pense d'abord en termes de consommation et de médias, l'autre en termes de travail sur soi et de données.
+| | Stiegler | Han |
+| --- | --- | --- |
+| **Figure type** | Le téléspectateur, puis l'internaute | Le cadre surmené |
+| **Ce qui est atteint** | La capacité de désirer dans la durée | La capacité de s'arrêter |
+| **Le moment** | La consommation | Le travail sur soi |
+| **Le remède** | Reprendre la main sur les supports | Se retirer |
 
-## Une définition élargie
+Les deux diagnostics peuvent être vrais de la même personne à deux heures de la journée. Ils ne peuvent pas être fusionnés en une phrase, car leurs remèdes s'opposent. [La comparaison](/concept/comparaison/) les confronte.
 
-Le psychopouvoir désigne l'ensemble des dispositifs techniques, économiques, médiatiques, organisationnels et stratégiques qui gouvernent les conduites humaines en agissant sur l'attention, la mémoire, l'affectivité, les processus décisionnels et la formation de la subjectivité individuelle et collective[@bernard-stiegler-philomonaco]. Forgé et popularisé dans le champ philosophique francophone par Bernard Stiegler à la fin des années 2000 — notamment dans *Économie de l'hypermatériel et psychopouvoir* (2008) et *Prendre soin. 1.
+## Trois questions que la définition laisse ouvertes
 
-De la jeunesse et des générations* (2008) —, le terme s'est ensuite diffusé de façon polysémique en psychologie et en analyse des médias[@bernard-stiegler-philomonaco], tandis que des disciplines voisines — stratégie militaire (*guerre cognitive*), droit du numérique (*design* addictif, *dark patterns*) et neuroéthique — investissent sous d'autres noms les mêmes mécanismes d'influence et de captation mentale[@nato-s-concept-of-cognitive-warfare]. Cet ouvrage de référence rassemble, à jour au 31 décembre 2026, l'architecture conceptuelle, économique, empirique, géopolitique, juridique et technique indispensable à une somme complète sur le phénomène.
+**Faut-il une intention ?** Non. Un système qui optimise le temps passé peut produire de la colère sans que personne ne l'ait voulu. C'est ce qui sépare le psychopouvoir de la manipulation, qui suppose un auteur et un acte précis. Mais l'absence d'intention n'efface pas la responsabilité : quelqu'un a choisi la mesure à optimiser.
 
-Le psychopouvoir désigne la capture, la modulation et l'industrialisation de l'attention, des désirs, de la mémoire et des anticipations humaines par des dispositifs techniques, médiatiques et économiques[@l-epoque-du-psychopouvoir-entre-la-honte-et]. Popularisé dans le champ philosophique francophone par Bernard Stiegler dans le prolongement du biopouvoir de Michel Foucault et des sociétés de contrôle de Gilles Deleuze, ce concept ne renvoie pas à une hypothétique hypnose de masse exercée par un chef d'orchestre omniscient, mais à l'agencement concret de supports matériels et algorithmiques — presse, télévision, flux infinis, notations cachées, modèles de langage — qui reconfigurent les comportements individuels et collectifs[@petit-2021].
+**Faut-il que cela marche ?** C'est la question la plus embarrassante. Beaucoup de techniques rangées sous ce mot ont des effets faibles, contestés ou nuls, comme le montre [l'étude critique](/concept/critique/). On peut répondre qu'un pouvoir se reconnaît à sa prise sur l'environnement de tous, pas seulement à son succès sur chacun. Le risque est alors de rendre le concept impossible à démentir. [L'usage rigoureux](/concept/usage-rigoureux/) propose un moyen d'en sortir.
 
-L'aborder par quinze cas d'étude permet de passer de la théorie abstraite à l'anatomie empirique des mécanismes : qui conçoit la captation, quelle vulnérabilité cognitive ou affective est exploitée, quel modèle économique la finance, et quels effets réels — mesurés ou exagérés — en découlent.
+**Vise-t-il vraiment la psyché ?** Pas toujours. Un fil de recommandation n'a pas besoin de savoir ce que vous éprouvez, il lui suffit de prévoir votre geste. Foucault avait entrevu ce pouvoir sans intériorité dès 1979. La page [Foucault et Deleuze](/concept/foucault-deleuze/) en tire une distinction entre deux psychopouvoirs.
 
-## Où se place-t-il parmi les régimes de pouvoir ?
+## Ce que le psychopouvoir n'est pas
 
-| Régime de pouvoir | Cible principale | Support technique / rétention tertiaire dominant | Mécanisme opératoire clé |
+| Régime | Prise principale | Question posée | Exemple |
 | --- | --- | --- | --- |
-| Biopouvoir (Foucault)[@du-psychopouvoir-au-neuropouvoir] | Populations et dimensions vitales | Dispositifs collectifs analysés à l'ère pré-numérique | Régulation des populations dans le sillage de laquelle naît le psychopouvoir |
-| Sociétés de contrôle (Deleuze)[@sign-l-gouvernementalite-algorithmique-et] | Trajectoires et accès en réseau | Systèmes de contrôle continu | Modulation permanente et surveillance diffuse |
-| Psychopouvoir industriel et médiatique (Bernays, TF1)[@du-psychopouvoir-au-neuropouvoir] | Désirs symboliques et attention de masse | Presse, radio, télévision commerciale | Propagande par tiers crédibles, synchronisation temporelle |
-| Psychopouvoir algorithmique et génératif[@petit-2021] | Micro-comportements, affects, attachement, mémoire | Flux de recommandation, interfaces captologiques, LLM | Récompenses variables, personnalisation, flagornerie |
+| Discipline | Le corps de chacun | Est-il à sa place, à l'heure, conforme ? | L'usine, la caserne |
+| Biopouvoir | La vie d'une population | Combien naissent, tombent malades, meurent ? | La vaccination |
+| Contrôle | Les accès et les trajectoires | Peut-il passer, à quel prix, avec quel score ? | Le crédit, le badge |
+| Psychopouvoir | L'attention, les affects, l'image de soi | Que va-t-il regarder, vouloir, croire de lui-même ? | [La télévision commerciale](/cas/le-lay-tf1/), [TikTok](/cas/tiktok/) |
 
-Ce tableau aide à s'orienter, mais il ne décrit pas une succession d'époques. Discipline, biopouvoir et contrôle continuent d'opérer, souvent sur les mêmes personnes et au même moment : c'est l'un des points les mieux établis de [l'étude critique](/concept/critique/).
-
-## Trois idées à garder en tête
-
-- **Définition** : chez Stiegler, le psychopouvoir est l'organisation industrielle de la captation de l'attention par les « psychotechnologies » (radio, télévision, numérique), au service d'une économie de la consommation qui court-circuite le désir et la transmission entre générations ; chez Han, la « psychopolitique » néolibérale exploite la liberté elle-même, par l'auto-optimisation, l'émotion et le Big Data, plutôt que par la contrainte.
-- **Généalogie** : le mot n'a pas d'inventeur unique. Il apparaît presque simultanément vers 2005-2006 dans des traditions indépendantes (Stiegler en France, Alexandra Rau en Allemagne dans le sillage de la gouvernementalité, Sloterdijk avec une « psychopolitique » de la colère), après un usage antérieur très différent chez Peter Sedgwick (1982, politique de la maladie mentale), et Foucault avait déjà analysé dès 1973-1974 une « fonction-Psy » disciplinaire.
-- **Verdict critique** : la thèse forte de la « succession » (le psychopouvoir remplacerait le biopouvoir) repose sur une lecture réductrice de Foucault et sur des preuves empiriques fragiles (microciblage psychographique, nudges, effets des écrans) ; la version faible et rigoureuse du concept, un pouvoir qui investit l'attention et la subjectivité en complément de la discipline et du biopouvoir, reste utile et trouve désormais un écho juridique (DSA, AI Act, projet de Digital Fairness Act).
-
-Du coup de publicité des *Torches de la liberté* d'Edward Bernays (1929)[@murphree-2015] à l'amende record de 1,91 milliard d'euros infligée à TikTok par la Commission européenne le 17 décembre 2026[@commission-fines-tiktok-1-91-billion-for], en passant par la formule brute de Patrick Le Lay sur le « temps de cerveau humain disponible » (2004), les révélations des *Facebook Files*, l'opération d'ingérence russe *Doppelgänger* (2022–2025), les *dark patterns* faisant l'objet de huit accords totalisant 3,31 milliards de dollars avec les autorités américaines entre 2020 et 2026[@dark-pattern-fines-2026-3-31b-across-8-ftc], le management algorithmique des plateformes de livraison, l'affaire *Character.AI* (2024–2026) et le retrait d'urgence d'une mise à jour de GPT-4o pour flagornerie (avril 2025), le psychopouvoir suit une trajectoire nette : il glisse de la persuasion narrative ponctuelle vers l'ingénierie automatisée, personnalisée et relationnelle des environnements de choix.
+Ces régimes ne se succèdent pas. Un livreur est noté par son application (contrôle), chronométré (discipline), exposé au risque routier que nul n'assure (biopouvoir) et relancé par des primes conçues comme un jeu (psychopouvoir), **au même moment**. Demander « quelle est notre époque ? » fait perdre cette superposition. Demander « qui est gouverné comment ? » la fait voir.

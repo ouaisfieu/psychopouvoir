@@ -5385,5 +5385,533 @@
   "origin": [
    "r"
   ]
+ },
+ "stiegler-bouc-emissaire": {
+  "title": "Biopower, psychopower and the logic of the scapegoat (Bernard Stiegler, Ars Industrialis)",
+  "url": "https://arsindustrialis.org/node/2924",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "foucault-sujet-pouvoir": {
+  "title": "The Subject and Power (Michel Foucault, 1982)",
+  "url": "https://theanarchistlibrary.org/library/michel-foucault-the-subject-and-power.lt.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "foucault-28-mars-1979": {
+  "title": "Leçon du 28 mars 1979, Naissance de la biopolitique (Michel Foucault, notice et notes de la trad. anglaise, Palgrave Macmillan, 2008)",
+  "url": "https://link.springer.com/chapter/10.1057/9780230594180_11",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "newheiser-2016": {
+  "title": "Foucault, Gary Becker and the Critique of Neoliberalism (David Newheiser, Theory, Culture & Society, 33/5)",
+  "url": "https://philarchive.org/archive/NEWFGB",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "schuilenburg-2015": {
+  "title": "From Biopolitics to Mindpolitics (Marc Schuilenburg et Rik Peeters, Open, 2015)",
+  "url": "https://onlineopen.org/from-biopolitics-to-mindpolitics",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "deleuze-postscriptum": {
+  "title": "Postscript on the Societies of Control (Gilles Deleuze, October, n° 59, 1992)",
+  "url": "https://cs.gettysburg.edu/~duncjo01/assets/writings/library/society_of_control.html",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "lampe-2020": {
+  "title": "Stiegler, Foucault, and Epictetus: The Therapeutics of Reading and Writing (Kurt Lampe, Symposium, 24/2, 2020)",
+  "url": "https://core.ac.uk/download/333648018.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "mom-stiegler-2011": {
+  "title": "Recension de Taking Care of Youth and the Generations (Masters of Media, université d’Amsterdam, 2011)",
+  "url": "https://mastersofmedia.hum.uva.nl/2011/09/book-reviewtaking-care-of-youth-and-the-generations-by-bernard-stiegler",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "mcbee-2021": {
+  "title": "Une nouvelle analyse ne trouve pas de lien entre télévision précoce et troubles de l’attention (McBee, Brand et Dixon, Psychological Science, 2021 ; Association for Psychological Science)",
+  "url": "https://www.psychologicalscience.org/news/releases/2021-april-tv-attention.html",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "durante-2019": {
+  "title": "The Political Legacy of Entertainment TV (Durante, Pinotti et Tesei, American Economic Review, 109/7, 2019)",
+  "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:109:y:2019:i:7:p:2497-2530",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "durante-aea": {
+  "title": "The political legacy of entertainment TV (American Economic Association, entretien avec Ruben Durante)",
+  "url": "https://www.aeaweb.org/research/political-legacy-entertainment-tv-italy-berlusconi",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "shapiro-2021": {
+  "title": "TV Advertising Is Usually Not Worth It (Shapiro, Hitsch et Tuchman, 288 marques ; Kellogg Insight)",
+  "url": "https://insight.kellogg.northwestern.edu/article/tv-advertising-is-usually-not-worth-it",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "le-lay-culture-generale": {
+  "title": "Patrick Le Lay, « le temps de cerveau humain disponible » (La Culture générale)",
+  "url": "https://www.laculturegenerale.com/patrick-le-lay-le-temps-de-cerveau-humain-disponible/",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "simon-1971": {
+  "title": "Designing Organizations for an Information-Rich World (Herbert A. Simon, 1971, avec les réponses de Karl Deutsch et Martin Shubik)",
+  "url": "https://gwern.net/doc/design/1971-simon.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "smythe-1978": {
+  "title": "Rejoinder to Graham Murdock (Dallas Smythe, Canadian Journal of Political and Social Theory, 2/2, 1978)",
+  "url": "https://journals.uvic.ca/index.php/ctheory/article/view/13745/4517",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "skinner-1971": {
+  "title": "Beyond Freedom and Dignity, extraits (B. F. Skinner, 1971)",
+  "url": "https://faculty.salisbury.edu/~mllewis/Utopia/SkinnerBFaD.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "breland-1961": {
+  "title": "The Misbehavior of Organisms (Keller et Marian Breland, American Psychologist, 1961)",
+  "url": "https://psychclassics.yorku.ca/Breland/misbehavior.htm",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "lindstrom-2021": {
+  "title": "A computational reward learning account of social media engagement (Lindström et al., Nature Communications, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7910435",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "instagram-habitude-2025": {
+  "title": "Overestimates of social media addiction are common but costly (Scientific Reports, 27 novembre 2025, communiqué)",
+  "url": "https://www.eurekalert.org/news-releases/1107211",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "spi-b-22-mars-2020": {
+  "title": "Options for increasing adherence to social distancing measures (SPI-B, 22 mars 2020)",
+  "url": "https://www.gov.uk/government/publications/options-for-increasing-adherence-to-social-distancing-measures-22-march-2020/options-for-increasing-adherence-to-social-distancing-measures-22-march-2020",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "harvey-2020": {
+  "title": "Behavioral Fatigue: Real Phenomenon, Naïve Construct, or Policy Contrivance? (Nigel Harvey, Frontiers in Psychology, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7674166",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "covid-inquiry-m2": {
+  "title": "Rapport du module 2 de l’enquête publique britannique sur le Covid-19, volume I, §§ 4.184-4.219 (reproduction)",
+  "url": "https://reportsthatmatter.org/reports/uk-covid-inquiry-module-2/decision-making-leading-to-the-lockdown-decision",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "dai-2021": {
+  "title": "Behavioural nudges increase COVID-19 vaccinations (Dai et al., Nature, 2021)",
+  "url": "https://link.springer.com/10.1038/s41586-021-03843-2",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "saccardo-2024": {
+  "title": "Essais de terrain sur les rappels de vaccination et leur transposition (UCLA Health, Nature Human Behaviour)",
+  "url": "https://www.nature.com/articles/s41562-023-01813-4.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "zurich-resume-2025": {
+  "title": "Can AI Change Your View? Résumé étendu de l’expérience de Zurich (2025, archivé par Retraction Watch)",
+  "url": "https://retractionwatch.com/wp-content/uploads/2025/04/ExtendedAbstract-Zurich-AI-Reddit.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "retraction-watch-reddit": {
+  "title": "Experiment using AI-generated posts on Reddit draws fire for ethics concerns (Retraction Watch, 28 avril 2025)",
+  "url": "https://retractionwatch.com/2025/04/28/experiment-using-ai-generated-posts-on-reddit-draws-fire-for-ethics-concerns",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "kosmyna-arxiv": {
+  "title": "Your Brain on ChatGPT, prépublication et versions (Kosmyna et al., arXiv 2506.08872)",
+  "url": "https://arxiv.org/abs/2506.08872",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "stankovic-2026": {
+  "title": "Comment on: Your Brain on ChatGPT (Stanković, Hirche, Kollatzsch et Doetsch, arXiv 2601.00856)",
+  "url": "https://arxiv.org/pdf/2601.00856",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "bastani-wharton": {
+  "title": "Without Guardrails, Generative AI Can Harm Education (étude de Bastani et al., Knowledge at Wharton)",
+  "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "nsa-mkultra-2024": {
+  "title": "CIA Behavior Control Experiments Focus of New Scholarly Collection (National Security Archive, 23 décembre 2024)",
+  "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "nsa-mkultra-2026": {
+  "title": "MKULTRA: Declassification Task Force Should Focus on Real Secrets (National Security Archive, 29 juin 2026)",
+  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2026-06-29/mkultra-declassification-task-force-should-focus-real-secrets",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "educaloi-mkultra": {
+  "title": "Une action collective pour les victimes du programme MK Ultra (Éducaloi, 29 janvier 2026)",
+  "url": "https://educaloi.qc.ca/actualites-juridiques/une-action-collective-pour-les-victimes-du-programme-mk-ultra/",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "kubark-1963": {
+  "title": "KUBARK Counterintelligence Interrogation (CIA, 1963, National Security Archive)",
+  "url": "https://nsarchive2.gwu.edu/torture_archive/docs/Document%2010.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ssci-2014": {
+  "title": "Rapport du Sénat américain sur la détention et l’interrogatoire par la CIA, constats et conclusions (2014)",
+  "url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-press-findings-and-conclusions.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "maier-seligman-2016": {
+  "title": "Learned Helplessness at Fifty: Insights from Neuroscience (Maier et Seligman, Psychological Review, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "hig-2016": {
+  "title": "Interrogation: A Review of the Science (High-Value Detainee Interrogation Group, FBI, septembre 2016)",
+  "url": "https://www.fbi.gov/file-repository/hig-report-interrogation-a-review-of-the-science-september-2016.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "fink-2018": {
+  "title": "Dangerous Speech, Anti-Muslim Violence, and Facebook in Myanmar (Christina Fink, Journal of International Affairs, 2018)",
+  "url": "https://jia.sipa.columbia.edu/news/dangerous-speech-anti-muslim-violence-and-facebook-myanmar",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "facebook-myanmar-2018": {
+  "title": "An Independent Assessment of the Human Rights Impact of Facebook in Myanmar (Facebook, novembre 2018)",
+  "url": "https://about.fb.com/news/2018/11/myanmar-hria/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "doe-meta-2026": {
+  "title": "Doe v. Meta Platforms, requête à la Cour suprême des États-Unis, n° 26-773 (16 décembre 2026)",
+  "url": "https://www.supremecourt.gov/DocketPDF/26/26-773/437812/20261216141115431_26-__%20Doe%20v.%20Meta%20_Petition.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "facebook-langues-2021": {
+  "title": "Facebook et les contenus abusifs dans le monde : les langues sans détection (Reuters, repris par Global News, octobre 2021)",
+  "url": "https://globalnews.ca/news/8322545/facebook-papers-abusive-content-languages-global/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "verwijmeren-2013": {
+  "title": "Warning: You are being primed! (Verwijmeren et al., université d’Amsterdam)",
+  "url": "https://dare.uva.nl/id/1bed634a-f586-4e12-b7f3-856a70a0ee19",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "xiao-2023": {
+  "title": "Breaking Ban: Belgium’s Ineffective Gambling Law Regulation of Video Game Loot Boxes (Leon Y. Xiao, Collabra: Psychology, 2023)",
+  "url": "https://pure.itu.dk/en/publications/breaking-ban-belgiums-ineffective-gambling-law-regulation-of-vide/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "spicer-2021": {
+  "title": "Loot boxes, problem gambling and problem video gaming: A systematic review and meta-synthesis (Spicer et al.)",
+  "url": "https://www.open-access.bcu.ac.uk/14466/1/Spicer_Loot_Boxes_Problem_Gambling_2021.pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "kim-2023": {
+  "title": "Revue des formes hybrides de jeu et de hasard (Kim et al., Journal of Behavioral Addictions, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10316162",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "ogh-loot-boxes": {
+  "title": "Austrian Supreme Court: FIFA Loot Boxes Not Gambling (arrêt 6 Ob 228/24h du 18 décembre 2025, Esports Legal News)",
+  "url": "https://esportslegal.news/2026/01/28/austrian-supreme-court-loot-boxes/",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "cjue-c-47-25-questions": {
+  "title": "Case C-47/25: is a loot box a bet, and is the App Store a host? (EU Law Radar, 28 septembre 2026)",
+  "url": "https://eulawradar.com/case-c-4725-apple-distribution-international-is-a-loot-box-a-bet-and-is-the-app-store-a-host/",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "schull-mit": {
+  "title": "Understanding gambling addiction (Natasha Dow Schüll, MIT News, 2012)",
+  "url": "https://news.mit.edu/2012/understanding-gambling-addiction-0904.html",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "lancet-jeux-2024": {
+  "title": "Commission du Lancet Public Health sur les jeux d’argent, communiqué (24 octobre 2024)",
+  "url": "https://www.eurekalert.org/news-releases/1062543",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "newall-2022": {
+  "title": "Impact of the « when the fun stops, stop » gambling message (Newall et al., université de Warwick, 2022)",
+  "url": "https://wrap.warwick.ac.uk/id/eprint/160944",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "cc-45-2026": {
+  "title": "Arrêt n° 45/2026 du 16 avril 2026 (Cour constitutionnelle de Belgique)",
+  "url": "https://fr.const-court.be/public/f/2026/2026-045f.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "aronsson-2017": {
+  "title": "A systematic review including meta-analysis of work environment and burnout symptoms (Aronsson et al., BMC Public Health, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5356239",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "fleming-2024": {
+  "title": "Employee well-being outcomes from individual-level mental health interventions (William J. Fleming, Industrial Relations Journal, 2024)",
+  "url": "https://econpapers.repec.org/RePEc:bla:indrel:v:55:y:2024:i:2:p:162-182",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "cohen-aeon": {
+  "title": "Essai critique sur Byung-Chul Han (Josh Cohen, Aeon)",
+  "url": "https://aeon.co/essays/thought-tinkering-the-korean-german-philosopher-byung-chul-han",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "dhar-baylis": {
+  "title": "Study: Quebec ban on fast-food ads reduced consumption of junk food (Dhar et Baylis, Journal of Marketing Research ; université de l’Illinois)",
+  "url": "https://news.illinois.edu/study-quebec-ban-on-fast-food-ads-reduced-consumption-of-junk-food/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "spence-2025": {
+  "title": "Content Moderator Mental Health and Associations with Coping Styles (Spence et DeMarco, Behavioral Sciences, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12024403/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "kenya-meta-2026": {
+  "title": "Jurisdiction over Meta Inc in Kenyan courts: three ongoing lawsuits (ConflictOfLaws.net, 2026)",
+  "url": "https://conflictoflaws.net/2026/jurisdiction-over-meta-inc-in-kenyan-courts-three-ongoing-lawsuits/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "time-openai-kenya": {
+  "title": "OpenAI Used Kenyan Workers on Less Than $2 Per Hour (Billy Perrigo, TIME, 18 janvier 2023)",
+  "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "hall-1980": {
+  "title": "Encoding/Decoding (Stuart Hall)",
+  "url": "https://ia600601.us.archive.org/10/items/StuartHallEncodingDecoding/StuartHall-Encoding-Decoding.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "nationwide-wp": {
+  "title": "The Nationwide Project (enquête de David Morley, notice)",
+  "url": "https://en.wikipedia.org/wiki/The_Nationwide_Project",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "mozilla-boutons": {
+  "title": "YouTube’s dislike button and other user controls largely fail to stop unwanted recommendations (Mozilla, 2022)",
+  "url": "https://www.mozillafoundation.org/en/blog/mozilla-investigation-youtubes-dislike-button-other-user-controls-largely-fail-to-stop-unwanted-recommendations/",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "ventura-2025": {
+  "title": "Misinformation Beyond Traditional Feeds: Evidence from a WhatsApp Deactivation Experiment in Brazil (Ventura et al., The Journal of Politics, 2025)",
+  "url": "https://csmapnyu.org/research/academic-research/misinformation-beyond-traditional-feeds-evidence-from-a-whatsapp-deactivation-experiment-in-brazil",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "ghai-2022": {
+  "title": "Social media and adolescent well-being in the Global South (Ghai et al., Current Opinion in Psychology, 2022)",
+  "url": "https://eprints.lse.ac.uk/114974/",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "couldry-mejias-2019": {
+  "title": "Data Colonialism: Rethinking Big Data’s Relation to the Contemporary Subject (Couldry et Mejias, 2019)",
+  "url": "https://www.uio.no/studier/emner/matnat/ifi/IN5370/h24/readings/couldry---mejias-(2019).pdf",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "perosh-2026": {
+  "title": "Algorithmic management and psychosocial risks at work (Bowdler et al., Scandinavian Journal of Work, Environment & Health, 2026)",
+  "url": "https://www.sjweh.fi/article/4270",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "jrc-aimwork": {
+  "title": "Digital monitoring, algorithmic management and the platformisation of work in Europe (Centre commun de recherche, enquête AIM-WORK)",
+  "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC143072",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "binns-2025": {
+  "title": "Audit participatif de l’algorithme de paie d’Uber (Binns et al., université d’Oxford, arXiv 2506.15278)",
+  "url": "https://arxiv.org/abs/2506.15278v1",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
  }
 }
