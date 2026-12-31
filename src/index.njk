@@ -1,0 +1,49 @@
+---
+layout: layouts/base.njk
+title: Accueil
+chapo: "Qu'est-ce que le psychopouvoir ? Le concept, ses critiques, ses preuves : attention, plateformes, IA, propagande, psychiatrie, neurodonnées et droit."
+---
+{% import "macros.njk" as m %}
+<div class="accueil">
+<section class="hero">
+  <h1>Qui gouverne <span class="surligne">votre attention</span> ?</h1>
+  <p class="chapo">{{ "Le **psychopouvoir** désigne les techniques qui agissent sur l'attention, la mémoire, le désir et les croyances, et les intérêts qu'elles servent. Le mot est utile. Il est aussi contesté, parfois exagéré. Ce site montre les deux, sources à l'appui." | mdi | safe }}</p>
+  <p class="actions"><a class="bouton" href="/concept/definition/">Comprendre en six minutes</a> <a href="/grille/">Examiner un service avec la grille</a></p>
+</section>
+
+<section aria-labelledby="t-chiffres">
+  <h2 id="t-chiffres" class="vh">Quatre repères</h2>
+  <ul class="chiffres">
+    {% for c in chiffres %}<li><a href="{{ c.lien }}"><strong>{{ c.valeur | typo }}</strong></a> <span>{{ c.texte | mdi | safe }}</span></li>{% endfor %}
+  </ul>
+</section>
+
+<section aria-labelledby="t-parties">
+  <h2 id="t-parties">Quatre portes d’entrée</h2>
+  <div class="portes">
+    {% for cle in ["concept", "matieres", "cas", "angles-morts"] %}
+    {% set idx = collections.all | trouver(site.sections[cle].url) %}
+    <div class="porte">
+      <h3><a href="{{ site.sections[cle].url }}">{{ idx.data.title }}</a> <span class="compte">{{ collections[cle].length }}</span></h3>
+      <p>{{ idx.data.chapo | typo }}</p>
+      <ul>{% for p in collections[cle] %}<li><a href="{{ p.url }}">{{ p.data.nav | typo }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section aria-labelledby="t-idees">
+  <h2 id="t-idees">Vous avez sûrement lu que…</h2>
+  <ul class="idees-apercu">
+    {% for i in [0, 6, 7] %}{% set x = idees[i] %}<li><p class="enonce">{{ x.enonce | mdi | safe }}</p><p>{{ m.badge(site.verdicts, x.statut) }} {{ x.texte | mdi | safe }}</p></li>{% endfor %}
+  </ul>
+  <p><a href="/idees-recues/">Voir les {{ idees.length }} idées reçues</a></p>
+</section>
+
+<section aria-labelledby="t-outils">
+  <h2 id="t-outils">Outils</h2>
+  <ul class="outils">{% for o in site.outils %}<li><a href="{{ o.url }}">{{ o.titre }}</a><span>{{ o.texte | typo }}</span></li>{% endfor %}</ul>
+</section>
+<div class="texte">{% include "sources-page.njk" %}</div>
+{% include "fin.njk" %}
+</div>

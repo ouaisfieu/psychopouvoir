@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+---
+{% import "macros.njk" as m %}
+{% set toc = content | sommaire %}
+<article class="page{% if large %} page-large{% endif %}">
+  <header class="page-tete">
+    {% if section %}<p class="fil" data-pagefind-ignore><a href="{{ site.sections[section].url }}">{{ site.sections[section].titre }}</a></p>{% endif %}
+    <h1>{{ title | mdi | safe }}</h1>
+    {% if chapo %}<p class="chapo">{{ chapo | mdi | safe }}</p>{% endif %}
+    <p class="meta" data-pagefind-ignore>{% if not sansSommaire %}{{ content | minutes }} min de lecture{% endif %}{% set n = (page | sourcesDe).length %}{% if n %}{% if not sansSommaire %} · {% endif %}<a href="#sources-titre">{{ n }} source{{ "s" if n > 1 }}</a>{% endif %}</p>
+  </header>
+  {% if preuve %}
+  <dl class="fiche">
+    <div><dt>Période</dt><dd>{{ periode | typo }}</dd></div>
+    <div><dt>Acteur</dt><dd>{{ acteur | typo }}</dd></div>
+    <div><dt>Mécanisme</dt><dd>{{ mecanisme | typo }}</dd></div>
+    <div><dt>Cible</dt><dd>{{ cible | typo }}</dd></div>
+    <div><dt>Modèle</dt><dd>{{ modele | typo }}</dd></div>
+    <div><dt>Effet</dt><dd>{{ effet | typo }}</dd></div>
+    <div><dt>Preuve de l’effet</dt><dd>{{ m.badge(site.preuves, preuve) }} <small>{{ site.preuves[preuve].aide }}. <a href="/methode/#niveaux-de-preuve-des-etudes-de-cas">Nos critères</a></small></dd></div>
+  </dl>
+  {% endif %}
+  {% if toc.length > 2 and not sansSommaire %}
+  <nav class="sommaire" aria-label="Sur cette page" data-pagefind-ignore>
+    <details open><summary>Sur cette page</summary>
+    <ol>{% for t in toc %}<li><a href="#{{ t.id }}">{{ t.texte | safe }}</a></li>{% endfor %}</ol></details>
+  </nav>
+  {% endif %}
+  <div class="texte">
+{{ content | safe }}
+  {% include "sources-page.njk" %}
+  {% if voir %}
+  <nav class="voir" aria-label="Pages liées" data-pagefind-ignore>
+    <h2>À lire ensuite</h2>
+    <ul>{% for u in voir %}{% set p = collections.all | trouver(u) %}<li><a href="{{ u }}">{{ (p.data.title or p.data.nav) | sansMd | typo }}</a>{% if p.data.chapo %}<span>{{ p.data.chapo | sansMd | typo }}</span>{% endif %}</li>{% endfor %}</ul>
+  </nav>
+  {% endif %}
+  {% if collections[section] and not estIndex %}{% set v = collections[section] | voisins(page.url) %}
+  <nav class="voisins" aria-label="Page précédente et suivante" data-pagefind-ignore>
+    {% if v.avant %}<a href="{{ v.avant.url }}"><small>Précédent</small>{{ v.avant.data.nav | typo }}</a>{% endif %}
+    {% if v.apres %}<a class="apres" href="{{ v.apres.url }}"><small>Suivant</small>{{ v.apres.data.nav | typo }}</a>{% endif %}
+  </nav>{% endif %}
+  {% include "fin.njk" %}
+  </div>
+</article>

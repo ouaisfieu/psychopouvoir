@@ -1,0 +1,17 @@
+{
+  "objet": [
+    { "q": "Quelqu'un d'autre que vous paie-t-il pour votre attention ?", "aide": "Un annonceur, un commanditaire politique, un investisseur. Cherchez qui signe le chèque.", "lien": "/matieres/economie-publicitaire/" },
+    { "q": "Les points d'arrêt ont-ils été supprimés ?", "aide": "Lecture automatique, défilement infini, résiliation difficile, réponse qui relance toujours la conversation.", "lien": "/matieres/design-persuasif/" },
+    { "q": "Le système est-il réglé sur un signal de court terme ?", "aide": "Clic, colère, pouce levé, durée. Ce qui est mesuré finit par piloter la sortie.", "lien": "/cas/facebook-files/" },
+    { "q": "L'effet est-il prouvé, et vient-il bien de l'outil ?", "aide": "Distinguez ce que l'outil induit, ce que les gens demandaient déjà et ce que la presse amplifie. Répondez « oui » si la preuve est solide.", "lien": "/concept/critique/", "inverse": true },
+    { "q": "Des procédés ou des probabilités sont-ils cachés ?", "aide": "Preuve sociale fabriquée, tirage aléatoire déguisé, publicité non signalée, commanditaire masqué.", "lien": "/cas/loot-boxes/" },
+    { "q": "La défense repose-t-elle surtout sur votre volonté ?", "aide": "« Utilisez avec modération » au lieu d'un réglage par défaut ou d'une obligation du concepteur.", "lien": "/matieres/soin-et-communs/" }
+  ],
+  "raisonnement": [
+    { "q": "J'ai dit quel mécanisme précis est en jeu." },
+    { "q": "J'ai séparé l'intention, la conception et l'effet mesuré." },
+    { "q": "J'ai dit qui est concerné : âge, classe, genre, pays, emploi." },
+    { "q": "Je n'ai pas repris telles quelles les promesses de l'industrie." },
+    { "q": "Je n'ai pas oublié la contrainte, la loi, l'argent et les corps." }
+  ]
+}

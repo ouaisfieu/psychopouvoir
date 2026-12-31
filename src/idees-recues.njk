@@ -1,0 +1,15 @@
+---
+layout: layouts/page.njk
+title: Idées reçues
+nav: Idées reçues
+chapo: "Le sujet attire les chiffres trop beaux. En voici vingt-deux, avec ce que disent les études."
+section: ressources
+permalink: /idees-recues/
+sansSommaire: true
+voir: [/concept/critique/, /matieres/attention-et-cognition/, /methode/]
+---
+{% import "macros.njk" as m %}
+<form class="filtres" data-filtre="#liste-idees" hidden><label>Chercher <input type="search" name="q"></label><label>Verdict <select name="statut"><option value="">Tous</option>{% for cle, v in site.verdicts %}<option value="{{ cle }}">{{ v.nom }}</option>{% endfor %}</select></label><output></output></form>
+<ol class="idees" id="liste-idees">
+{% for i in idees %}<li data-item data-statut="{{ i.statut }}"><h2 class="enonce">{{ i.enonce | mdi | safe }}</h2><p>{{ m.badge(site.verdicts, i.statut) }} {{ i.texte | mdi | safe }}</p>{% if i.nuance %}<p>{{ i.nuance | mdi | safe }}</p>{% endif %}<p><a class="suite" href="{{ i.lien }}">{{ (collections.all | trouver(i.lien)).data.nav | typo }}</a></p></li>
+{% endfor %}</ol>

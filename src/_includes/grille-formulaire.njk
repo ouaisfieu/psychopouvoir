@@ -1,0 +1,11 @@
+<form class="grille" id="grille">
+<p><label for="objet">Ce que j’examine</label> <input id="objet" type="text" name="objet" autocomplete="off" placeholder="Une application, une campagne, un assistant"></p>
+<h2 id="l-objet">1. L’objet</h2>
+{% for x in grille.objet %}<fieldset data-inverse="{{ 1 if x.inverse else 0 }}"><legend>{{ x.q | typo }}</legend><p>{{ x.aide | typo }} <a href="{{ x.lien }}">Voir</a></p><div class="choix">{% for v in ["Oui", "En partie", "Non", "Je ne sais pas"] %}<label><input type="radio" name="{{ x.lien | slug }}" value="{{ v }}"> {{ v }}</label>{% endfor %}</div></fieldset>
+{% endfor %}<h2 id="mon-raisonnement">2. Mon raisonnement</h2>
+<fieldset class="coches"><legend>Avant d’écrire « psychopouvoir », je vérifie que</legend>{% for x in grille.raisonnement %}<label><input type="checkbox" name="r{{ loop.index0 }}" value="{{ x.q | typo }}"> {{ x.q | typo }}</label>{% endfor %}</fieldset>
+<h2 id="mon-bilan">3. Mon bilan</h2>
+<div id="bilan" role="status"><p>Répondez aux questions pour obtenir un bilan. Sans JavaScript, imprimez la page et cochez au crayon.</p></div>
+<p class="actions" id="grille-actions" hidden><button class="bouton" type="button" data-action="copier">Copier le bilan</button> <button type="reset" class="bouton bouton-creux">Tout effacer</button></p>
+<p class="meta">Rien n’est enregistré ni envoyé. Fermer la page efface vos réponses.</p>
+</form>

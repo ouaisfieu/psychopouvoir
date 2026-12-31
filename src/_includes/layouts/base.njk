@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr" data-base="{{ '/' | url }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set titrePage = (title | sansMd | typo) + " · " + site.titre if title and page.url != "/" else site.titre + " · " + site.sousTitre -%}
+<title>{{ titrePage }}</title>
+<meta name="description" content="{{ (chapo or site.sousTitre) | sansMd | typo }}">
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
+<meta property="og:title" content="{{ titrePage }}">
+<meta property="og:description" content="{{ (chapo or site.sousTitre) | sansMd | typo }}">
+<meta property="og:type" content="{{ 'website' if page.url == '/' else 'article' }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="{{ site.titre }}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/polices/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
+<script type="module" src="/assets/site.js"></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete" data-pagefind-ignore>
+  <a class="marque" href="/"><span class="surligne">Psycho</span>pouvoir</a>
+  <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      {%- for cle in site.nav %}{% set s = site.sections[cle] %}
+      {%- set courant = section == cle or (cle == "outils" and section == "ressources") %}
+      <li><a href="{{ s.url }}"{% if page.url == s.url %} aria-current="page"{% elif courant %} aria-current="true"{% endif %}>{{ s.titre }}</a></li>
+      {%- endfor %}
+      <li><a href="/recherche/"{% if page.url == "/recherche/" %} aria-current="page"{% endif %}>Rechercher</a></li>
+    </ul>
+    <button class="theme-bouton" type="button" hidden>Thème sombre</button>
+  </nav>
+</header>
+<main id="contenu"{% if not noindex %} data-pagefind-body{% endif %}>
+{{ content | safe }}
+</main>
+<footer class="pied" data-pagefind-ignore>
+  <div>
+    <p><strong>{{ site.titre }}</strong><br>{{ site.sousTitre }}.<br>État des lieux au {{ maj | typo }}.</p>
+    <p>Aucun cookie, aucun traceur, aucun défilement infini. Rédaction assistée par IA, <a href="/methode/">méthode et limites</a>.</p>
+  </div>
+  <nav aria-label="Outils">
+    <ul>{% for o in site.outils %}<li><a href="{{ o.url }}">{{ o.titre }}</a></li>{% endfor %}</ul>
+  </nav>
+  <div>
+    <p>Textes sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license">CC BY-SA 4.0</a>, code sous licence MIT. <a href="{{ site.depot }}">Dépôt GitHub</a>.</p>
+    <p>Site frère : <a href="{{ site.noopolitique }}">Noopolitique</a>, sur la politique des esprits à l’échelle des États.</p>
+  </div>
+</footer>
+</body>
+</html>

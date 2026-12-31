@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+title: Rechercher
+chapo: "Recherche plein texte dans tout le site."
+permalink: /recherche/
+noindex: true
+---
+<article class="page">
+  <header class="page-tete"><h1>Rechercher</h1><p class="chapo">La recherche s’exécute dans votre navigateur. Rien n’est envoyé.</p></header>
+  <div class="texte">
+  <form class="recherche" role="search" id="recherche"><label for="q">Mot ou expression</label><div><input id="q" type="search" name="q" autocomplete="off"><button class="bouton">Chercher</button></div></form>
+  <noscript><p>La recherche a besoin de JavaScript. Le <a href="/glossaire/">glossaire</a> et la <a href="/bibliographie/">bibliographie</a> fonctionnent sans.</p></noscript>
+  <p id="etat" role="status"></p>
+  <ol class="resultats" id="resultats"></ol>
+  <button class="bouton" id="plus" type="button" hidden>Afficher dix résultats de plus</button>
+  </div>
+</article>

@@ -1,0 +1,43 @@
+# Psychopouvoir
+
+Atlas critique et sourcé du gouvernement des esprits : le concept, dix-huit matières transversales, vingt-trois études de cas, dix-sept angles morts et des outils (grille d'analyse, glossaire, chronologie, idées reçues, suivi du droit, bibliographie).
+
+Site publié : <https://ouaisfieu.github.io/psychopouvoir/>
+
+## Mettre en ligne
+
+Dans **Settings → Pages**, choisir **Source : GitHub Actions**. Chaque envoi sur `main` construit, vérifie et publie le site.
+
+## Travailler en local
+
+```sh
+npm ci
+npm run dev        # http://localhost:8080/psychopouvoir/ (sans la recherche)
+npm run build      # site complet dans _site/, index de recherche compris
+npm run verifier   # liens internes, ancres, sources, balisage
+```
+
+Node 20 ou plus récent. Générateur : [Eleventy](https://www.11ty.dev/). Recherche : [Pagefind](https://pagefind.app/).
+
+## Écrire
+
+- Les pages sont en Markdown dans `src/concept`, `src/matieres`, `src/cas` et `src/angles-morts`.
+- **Citer** : `[@cle]` ou `[@cle1; @cle2]`. Les clés sont dans `src/_data/sources.json`. Une clé inconnue arrête la construction. Les listes en bas de page et la bibliographie se remplissent seules.
+- **Encadrés** : `::: essentiel`, `::: nuance`, `::: note`, `::: aide`, `::: belgique`, fermés par `:::`.
+- **Ancre fixe** : `## Titre [#ancre]`.
+- `voir:` dans l'en-tête liste les pages à lire ensuite.
+- Glossaire, chronologie, idées reçues, droit et grille sont dans `src/_data/*.json`.
+
+### Ajouter une source
+
+```json
+"cle-courte": { "title": "Titre", "url": "https://…", "type": "academique", "origin": ["r"] }
+```
+
+`type` : `primaire`, `academique`, `presse`, `reference` ou `secondaire`. `origin` : `d0` à `d3` pour les dossiers de départ, `r` pour la recherche complémentaire.
+
+## Licences
+
+Textes et données : [CC BY-SA 4.0](LICENSE). Code (`lib/`, `scripts/`, `eleventy.config.js`, gabarits, `src/assets/`) : [MIT](LICENSE-CODE). Polices Literata et Schibsted Grotesk : SIL OFL 1.1.
+
+Rédaction assistée par IA : voir la page [Méthode](https://ouaisfieu.github.io/psychopouvoir/methode/).

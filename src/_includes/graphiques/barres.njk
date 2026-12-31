@@ -1,0 +1,10 @@
+{#- Barres horizontales dans un vrai tableau : la figure est lisible sans couleur et sans CSS. -#}
+{% macro barres(titre, note, colonne, unite, lignes, max) %}
+<figure class="graphe">
+  <figcaption><strong>{{ titre | typo }}</strong><span>{{ note | typo }}</span></figcaption>
+  <table>
+    <thead class="vh"><tr><th scope="col">{{ colonne }}</th><th scope="col">{{ unite }}</th></tr></thead>
+    <tbody>{% for l in lignes %}<tr{% if l.pale %} class="pale"{% endif %}><th scope="row">{{ l.nom | typo }}{% if l.detail %}<small>{{ l.detail | typo }}</small>{% endif %}</th><td><span class="piste"><span class="barre" style="width:{{ (l.v / max * 100) | round(2) }}%"></span><span class="valeur">{{ l.t | typo }}</span></span></td></tr>{% endfor %}</tbody>
+  </table>
+</figure>
+{% endmacro %}

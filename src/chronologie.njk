@@ -1,0 +1,14 @@
+---
+layout: layouts/page.njk
+title: Chronologie
+nav: Chronologie
+chapo: "Un siècle et demi de techniques, d'idées, d'affaires et de lois. Les entrées après décembre 2026 sont des échéances, pas des faits."
+section: ressources
+permalink: /chronologie/
+sansSommaire: true
+voir: [/concept/genealogie/, /droit/]
+---
+<form class="filtres" data-filtre="#liste-chrono" hidden><label>Chercher <input type="search" name="q"></label><label>Thème <select name="theme"><option value="">Tous</option>{% for cle, t in site.themes %}<option value="{{ cle }}">{{ t }}</option>{% endfor %}</select></label><output></output></form>
+<ol class="chrono" id="liste-chrono">
+{% for e in chronologie %}<li data-item data-theme="{{ e.theme }}"{% if e.theme == "avenir" %} class="avenir"{% endif %}><p class="date">{{ e.date | typo }} <span>{{ site.themes[e.theme] }}</span></p><h2>{{ e.titre | mdi | safe }}</h2><p>{{ e.texte | mdi | safe }}{% if e.lien %} <a class="suite" href="{{ e.lien }}">{{ (collections.all | trouver(e.lien)).data.nav | typo }}</a>{% endif %}</p></li>
+{% endfor %}</ol>
