@@ -37,8 +37,27 @@ La résistance et les remèdes. Stiegler est un réformiste radical et un milita
 
 Han, à l'inverse, propose des « contre-modèles » existentiels[@byung-chul-han-psychopolitik-2] : l'« idiotisme », c'est-à-dire le refus de communiquer et de se conformer, le désœuvrement, la contemplation. Un recenseur du *taz* (Tim Caspar Boehme, 2014) notait déjà que la « dé-psychologisation » du sujet proposée par Han était joliment formulée mais restait obscure.[@byung-chul-han-psychopolitik] Interprétation : Stiegler propose une politique, Han une éthique du retrait ; la première se discute, la seconde s'admire ou se rejette, mais se prête mal à l'action collective.
 
-## La psychopolitique de Han vue par ses lecteurs
+## Mettre les deux thèses à l'épreuve du même cas
 
-Comme le synthétise la littérature récente s'appuyant sur Byung-Chul Han (2014, 2015) et sur Dardot et Laval (2016), la psychopolitique décrit le déplacement d'un pouvoir moral et disciplinaire corporel — la biopolitique opérant dans les espaces clos de confinement (Église, famille, prison, usine) — vers un pouvoir d'autosurveillance mentale déployé dans des systèmes ouverts et des espaces de flux (réseaux sociaux, objectifs abstraits de performance, emploi temporaire, applications et plateformes numériques)[@psychopolitics-the-new-urban-culture-of].
+Prenons une créatrice de vidéos qui publie chaque soir après son travail.
 
-Cette rationalité centrée sur la subjectivation de la performance et de la concurrence promet davantage d'indépendance, mais resserre en pratique les liens d'assujettissement en nivelant sujets et objets sur l'échelle universelle du prix et de la valeur marchande[@psychopolitics-the-new-urban-culture-of]. Elle engendre ce que Han appelle l'« enfer du même » ou l'« enfer des égaux » (*hell of the equal*) — une catégorie dont le commentaire critique rappelle qu'elle ne doit ni occulter les inégalités matérielles persistantes ni délégitimer les actions démocratiques visant l'équité économique et politique[@psychopolitics-the-new-urban-culture-of].
+- **Stiegler** demanderait ce qu'elle *sait faire* et à qui ce savoir appartient. Elle a appris à filmer, à monter, à raconter : c'est une amatrice, au sens noble. Mais les règles qui décident de son audience lui sont cachées. Elle perd en savoir sur son milieu ce qu'elle gagne en technique.
+- **Han** demanderait ce qu'elle *se fait*. Personne ne l'oblige à publier. Elle compte ses vues, se reproche ses soirées de repos et appelle cela sa liberté.
+
+Les deux voient juste, et chacun manque ce que voit l'autre. Han ne remarque pas qu'elle a **appris** quelque chose. Stiegler ne remarque pas qu'elle est **fatiguée**. Aucun des deux ne demande combien elle gagne, ni qui fixe le tarif. Cette troisième question, celle des enquêtes sur le [travail](/matieres/travail-et-management/) et sur les [créateurs](/matieres/economie-des-createurs/), est souvent la première à poser.
+
+## Lequel choisir ?
+
+Le critère n'est pas la vérité globale de chaque système, mais ce qu'il permet de faire.
+
+**Sur la preuve**, les deux sont fragiles, différemment. Stiegler s'appuie sur des études précises, dont une au moins [ne résiste pas à la réanalyse](/concept/stiegler/). On peut donc le corriger. Han n'en cite presque pas, on ne peut que l'approuver ou non.
+
+**Sur l'originalité**, l'idée la plus célèbre de Han, un pouvoir qui n'éveille aucune révolte parce qu'il plaît, est formulée dès 1971 par [B. F. Skinner](/angles-morts/behaviorisme/), qui y voyait un danger.[@skinner-1971] L'apport de Han est ailleurs : avoir montré que ce pouvoir peut se passer d'un contrôleur extérieur.
+
+**Sur l'action**, l'avantage revient à Stiegler. Un support se reprogramme, une école se finance. L'« idiot » de Han, qui se tait et se retire, suppose d'en avoir les moyens. La livreuse notée par son application ne peut pas se taire.
+
+Nous retenons donc de Han une **description** de l'expérience et de Stiegler une **politique**, en refusant à tous deux leur philosophie de l'histoire.
+
+## L'« enfer de l'égal » et les inégalités
+
+Han parle d'un « enfer de l'égal » : le marché ramène sujets et objets à une même échelle de prix et de performance. Un commentaire critique lui oppose deux réserves. Cette égalité de façade ne doit pas faire oublier les inégalités matérielles, qui persistent. Et le mot ne doit pas jeter le soupçon sur ceux qui se battent pour l'égalité réelle, économique et politique.[@psychopolitics-the-new-urban-culture-of]

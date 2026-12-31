@@ -2,43 +2,80 @@
 title: "Foucault, Deleuze et la thèse de la succession"
 nav: Foucault et Deleuze
 ordre: 3
-chapo: "Stiegler et Han présentent le psychopouvoir comme ce qui vient après le biopouvoir. Les spécialistes de Foucault contestent presque tous cette lecture."
+chapo: "Le psychopouvoir viendrait après le biopouvoir. Les textes de Foucault et de Deleuze racontent autre chose : deux lignées distinctes, l'une qui entre dans les âmes, l'autre qui s'en passe."
 voir: [/concept/critique/, /angles-morts/psychiatrie/, /concept/notions-voisines/]
 ---
 ::: essentiel
-- La thèse de la succession repose sur une lecture réductrice de Foucault, ramené aux corps et aux populations du XIXe siècle.
-- Un « psycho-pouvoir » est déjà à l'œuvre dans *Le Pouvoir psychiatrique* : il précède le biopouvoir au lieu de le suivre.
-- La position tenable est de voir dans le psychopouvoir une **spécification** de la gouvernementalité à des techniques nouvelles.
+- Un pouvoir qui veut « connaître l'intérieur des esprits » est ce que Foucault appelle le pouvoir **pastoral**. Il précède de loin la télévision.
+- Un pouvoir qui agit sur l'environnement **sans passer par l'intériorité** est ce qu'il décrit en mars 1979. Il annonce le nudge et l'algorithme.
+- Le mot « psychopouvoir » confond ces deux lignées. Les distinguer est plus utile que de chercher ce qui « vient après » le biopouvoir.
 :::
 
-## Ce que disent Stiegler et Han
+## La thèse de la succession
 
-Stiegler et Han présentent tous deux le psychopouvoir comme un successeur du biopouvoir.[@foucault-and-the-birth-of-psychopolitics] Pour Stiegler, la « mobilisation totale » de la seconde moitié du XXe siècle ne vise plus à utiliser la population pour produire, mais à la constituer en marchés pour la consommation ; sa science n'est plus la cybernétique, comme le croyait Heidegger, mais le marketing.[@prendre-soin-de-la-jeunesse-et-des]
+Stiegler et Han s'accordent sur un point : Foucault aurait décrit un monde qui n'est plus le nôtre.[@foucault-and-the-birth-of-psychopolitics]
 
-Pour Han, le pouvoir disciplinaire et biopolitique reste rivé au corps et à la population ; il n'a pas accès aux pensées et aux besoins intérieurs. Han va jusqu'à suggérer que Foucault lui-même aurait perçu l'insuffisance de ces catégories face au néolibéralisme,[@brazil-from-biopolitics-to-psychopolitics] et reproche au dernier Foucault son « souci de soi », qu'il interprète comme la technique de domination la plus efficace : celle d'individus qui se soumettent en se croyant libres.[@han-lector-de-foucault-beltran-jimenez]
+Pour **Stiegler**, le biopouvoir s'exerce sur des corps qui produisent. Le capitalisme de consommation a besoin d'autre chose, un psychopouvoir qui contrôle les pulsions et les désirs.[@stiegler-bouc-emissaire; @lampe-2020] Il reproche à Foucault d'avoir sous-estimé le marketing, négligé l'école publique et ignoré l'ambiguïté des techniques, à la fois remède et poison.[@stiegler-bouc-emissaire]
 
-Le second point d'appui commun est Deleuze. Le « Post-scriptum sur les sociétés de contrôle » (1990) décrivait déjà le passage des milieux d'enfermement à des contrôles continus, à modulation, opérant en milieu ouvert. Ars Industrialis inscrit explicitement le psychopouvoir à la suite du biopouvoir de Foucault et des « technologies de contrôle » de Deleuze[@vocabulaire-dars-industrialis] ; Lazzarato, de son côté, fait de la noopolitique la troisième strate des sociétés de contrôle.[@revolutions-of-capitalism-translated-by]
+Pour **Han**, Foucault est face à un « dilemme ». Il s'est tourné vers le néolibéralisme à la fin des années 1970, mais avec les outils de la société disciplinaire : la population, la biopolitique. Il n'aurait pas vu que « la discipline physique a cédé la place à l'optimisation mentale ». Quant aux techniques de soi de ses derniers livres, le régime néolibéral les aurait entièrement récupérées.[@byung-chul-han-psychopolitics-chapitres-5]
 
-## Ce que disent les critiques
+L'argument est fort si Foucault s'est arrêté aux corps. Il faut donc ouvrir les textes.
 
-La littérature spécialisée est assez unanime pour juger la thèse de la succession fragile.
+## Première lignée : le pouvoir qui entre dans les âmes
 
-- **Sergei Prozorov** (« Foucault and the birth of psychopolitics », *Security Dialogue*, vol. 52, n° 5, 2021) montre qu'un « psycho-pouvoir » est déjà présent dans *Le Pouvoir psychiatrique* (1973-1974), donc *avant* l'élaboration explicite de la biopolitique. Loin de succéder au biopouvoir, ce pouvoir psy le précède et l'alimente : c'est sa transformation qui a constitué la sexualité comme domaine médical, l'un des corrélats du biopouvoir dans *La Volonté de savoir*.[@foucault-and-the-birth-of-psychopolitics] Il juge la lecture qu'ont Stiegler et Han d'une biopolitique cantonnée à la société industrielle du XIXe siècle « trop restrictive, sinon caricaturale ». Il note surtout que le « pouvoir intelligent » de Han, qui procède par injonction à la liberté, ne fait que prolonger la critique foucaldienne de l'« hypothèse répressive », tout en surestimant la douceur de ce pouvoir et son efficacité.[@foucault-and-the-birth-of-psychopolitics]
-- **Caroline Alphin et François Debrix** (« Biopolitics in the "Psychic Realm" », *Philosophy & Social Criticism*, vol. 49, n° 4, 2023, p. 477-491) proposent de lire la psychopolitique de Han en continuité avec la biopolitique plutôt qu'en rupture, ce qui permettrait de mieux théoriser la performance, l'optimisation ou l'altérité.[@biopolitics-in-the-psychic-realm-han; @caroline-alphin-francois-debrix-biopolitics]
-- **Beltrán Jiménez Villar** (Universidad de Granada), dans « Han, lector de Foucault » (*Eidos. Revista de Filosofía*, n° 33, 2020, p. 294-318), reproche à Han trois imprécisions : il ne comprend pas le caractère incitatif (et non seulement répressif) de la biopolitique, il oublie l'importance de la perspective dans le panoptique, et il méconnaît l'impossibilité, chez Foucault, de sortir purement et simplement des relations de pouvoir.
+Dans « Le sujet et le pouvoir » (1982), Foucault définit le pouvoir comme une action sur des actions. La violence agit sur un corps, elle force et elle brise. Le pouvoir consiste à orienter des conduites possibles et ne s'exerce que sur des sujets libres, « en tant qu'ils sont libres ».[@foucault-sujet-pouvoir]
 
-## Ce que contient vraiment le cours de 1973-1974
+Cette définition rend déjà fragile l'idée d'un pouvoir nouveau qui exploiterait la liberté. Pour Foucault, **tout** pouvoir passe par elle.
 
-Le cours *Le Pouvoir psychiatrique* se tient au Collège de France du 7 novembre 1973 au 6 février 1974. Foucault y soutient que la psychiatrie n'est pas née d'un savoir nouveau sur la folie, mais des systèmes disciplinaires et des techniques de pouvoir employés entre Pinel et Charcot.[@cdf-pouvoir-psy] La leçon du 28 novembre, celle de la « fonction-Psy », n'a pas été enregistrée : le texte publié repose donc sur d'autres traces que la bande sonore.[@cdf-pouvoir-psy]
+Il décrit ensuite une forme ancienne, le pouvoir pastoral, issu du christianisme et repris par l'État moderne. Ce pouvoir vise le salut de chacun et « ne peut s'exercer sans connaître l'intérieur des esprits ».[@foucault-sujet-pouvoir] Il fait parler, il fait avouer, il accompagne toute une vie.
 
-Prozorov en tire deux conséquences que les usages courants du concept négligent. D'une part, ce pouvoir rencontre des résistances dès l'origine : les hystériques de la Salpêtrière le mettent en échec par une « contre-manœuvre », en lui fournissant tous les symptômes qu'il réclame. D'autre part, il est au plus faible quand il échoue à se convertir en savoir.[@foucault-and-the-birth-of-psychopolitics] La page [Hystérie et genre](/angles-morts/genre/) développe cet épisode.
+Entre le confesseur et le coach, le cours de 1973-1974 sur *Le Pouvoir psychiatrique* place un maillon : la « fonction-Psy », née à l'asile puis diffusée dans l'école, la famille et l'armée.[@faire-regner-la-discipline] Sergei Prozorov en a tiré l'objection la plus solide. Le psychopouvoir ne suit pas le biopouvoir, **il le précède et l'alimente** : c'est en faisant parler les hystériques que la médecine a pris pied dans la sexualité, l'un des grands objets du biopouvoir.[@foucault-and-the-birth-of-psychopolitics]
 
-## Alors, remplacer, prolonger ou compléter ?
+Prozorov ajoute un trait que l'on oublie. Ce pouvoir est faible. Le psychiatre de l'asile n'a pas de lésion à montrer, il doit provoquer une crise pour que son autorité passe pour un savoir. Les hystériques l'ont compris. En fournissant à volonté les symptômes attendus, elles ont retourné le rapport de force.[@foucault-and-the-birth-of-psychopolitics] La page [Hystérie et genre](/angles-morts/genre/) reprend cet épisode.
 
-Foucault avait déjà pensé l'essentiel de ce que le psychopouvoir prétend découvrir : la productivité du pouvoir, sa capacité à susciter plutôt qu'à interdire, le rôle des savoirs psy dans la normalisation, et, dans *Naissance de la biopolitique* (1978-1979), le néolibéralisme comme gouvernement de sujets « entrepreneurs d'eux-mêmes ». Ce qu'il n'avait évidemment pas pensé, ce sont les industries de programmes à l'échelle planétaire, la mesure continue des comportements et l'automatisation de la sollicitation. Le psychopouvoir n'est donc ni un remplaçant ni une simple redite : c'est, au mieux, une spécification de la gouvernementalité foucaldienne à un ensemble de techniques nouvelles. Les auteurs qui l'utilisent de manière rigoureuse (Rau, et dans une large mesure Rose) le font précisément dans ce cadre.
+## Seconde lignée : le pouvoir qui se passe des âmes
 
-## Et les sociétés de contrôle ?
+Voici le texte que la thèse de la succession ne discute pas. En mars 1979, dans *Naissance de la biopolitique*, Foucault commente les économistes de Chicago. Il y voit se dessiner un gouvernement qui ne chercherait ni à dresser les individus ni à les normaliser. L'intervention ne passerait pas par leur « assujettissement interne », elle serait « de type environnemental ».[@newheiser-2016]
 
-Dans la philosophie politique contemporaine, le psychopouvoir prolonge deux diagnostics antérieurs. Là où Michel Foucault analysait le biopouvoir et où Gilles Deleuze (*Post-scriptum sur les sociétés de contrôle*, 1990) décrivait le passage à des régimes de contrôle, Bernard Stiegler (1952–2020) — rejoint dans des perspectives voisines par la noopolitique de Maurizio Lazzarato et la psychopolitique de Byung-Chul Han — montre que le capitalisme de consommation a déplacé son cœur stratégique vers l'appareil psychique lui-même[@du-psychopouvoir-au-neuropouvoir].
+Le personnage de ce gouvernement est l'*homo œconomicus* : quelqu'un qui répond de façon systématique aux modifications que l'on introduit dans son milieu, et qui est par là « éminemment gouvernable ».[@newheiser-2016; @schuilenburg-2015] La leçon du 28 mars 1979 traite ensemble de l'analyse économique et des « techniques comportementales », et ses notes renvoient à B. F. Skinner.[@foucault-28-mars-1979]
 
-Dans *Prendre soin*, Stiegler opère un déplacement analytique par rapport aux théories classiques de la gouvernance des populations : il y caractérise le psychopouvoir comme une configuration où il s'agit moins d'« utiliser la population »[@prendre-soin-livre-fnac-be] que de capter et de canaliser les appareils psychiques eux-mêmes. Bien que le concept dialogue implicitement avec la notion classique de biopouvoir, la documentation de référence consultée ne reproduit pas intégralement la phrase exacte de *Prendre soin* développant ce contraste ; l'analyse s'en tient donc ici au noyau opératoire tel qu'il ressort du corpus éditorial stieglerien[@prendre-soin-1-de-bernard-stiegler-editions]. L'enjeu n'est plus seulement démographique ni productif : les industries de données et de médias visent directement l'orientation des désirs, la rétention attentionnelle et la « dictature des audiences »[@tous-les-livres-de-bernard-stiegler-booknode].
+Han soutient que Foucault n'a pas vu venir un pouvoir au-delà de la discipline. Il l'a vu, et il l'a décrit comme un pouvoir qui **n'a pas besoin de la psyché**. Marc Schuilenburg et Rik Peeters prolongent cette page jusqu'aux nudges.[@schuilenburg-2015] La gouvernementalité algorithmique d'Antoinette Rouvroy et Thomas Berns, qui évite le sujet au lieu de le travailler, en est l'aboutissement logique.[@sign-l-gouvernementalite-algorithmique-et] La page [Behaviorisme](/angles-morts/behaviorisme/) suit cette piste.
+
+## Deleuze : la modulation, le marketing, la dette
+
+Le « Post-scriptum sur les sociétés de contrôle » (1990) sert de caution commune. Ce texte bref avance quatre idées précises.
+
+- **La modulation.** L'enfermement est un moule. Le contrôle est « comme un moulage auto-déformant » qui change sans cesse.[@deleuze-postscriptum] Un prix ou un classement qui varie à chaque instant en donne l'image.
+- **Le « dividuel ».** Le contrôle ne connaît plus des individus face à une masse, mais des données divisibles.[@deleuze-postscriptum] On vise un score, pas quelqu'un.
+- **L'entreprise.** Elle remplace l'usine, elle est « une âme, un gaz », et elle met les salariés en concurrence. Le marketing devient l'instrument du contrôle social.[@deleuze-postscriptum]
+- **La dette.** « L'homme n'est plus l'homme enfermé, mais l'homme endetté. »[@deleuze-postscriptum]
+
+Deleuze appartient donc aux deux lignées. Le salarié motivé et concurrentiel relève de la première, le dividuel de la seconde.
+
+Il pose surtout une limite que ses héritiers effacent. Le capitalisme garde pour constante la misère des trois quarts de l'humanité, « trop pauvres pour la dette, trop nombreux pour l'enfermement ».[@deleuze-postscriptum] Le contrôle n'est pas l'époque du monde entier. La page [Suds](/angles-morts/suds/) part de là.
+
+## Ce que répondent les lecteurs de Foucault
+
+- **Prozorov** juge « trop restrictive » une lecture qui cantonne la biopolitique au XIXe siècle industriel. Le « pouvoir intelligent » de Han répète selon lui la critique foucaldienne de l'hypothèse répressive.[@foucault-and-the-birth-of-psychopolitics]
+- **Caroline Alphin et François Debrix** proposent de lire la psychopolitique en continuité avec la biopolitique, qui s'étend au domaine psychique.[@biopolitics-in-the-psychic-realm-han]
+- **Beltrán Jiménez Villar** reproche à Han d'oublier que la biopolitique incite autant qu'elle réprime, et que l'on ne sort pas purement et simplement des relations de pouvoir.[@han-lector-de-foucault-beltran-jimenez]
+- **Peter Gratton** note que Stiegler ignore précisément les cours de 1978-1979.[@gratton-2010]
+
+La défense possible est historique. Foucault n'a connu ni la publicité en temps réel ni la recommandation, et Stiegler a raison de dire qu'il s'est peu soucié du marketing. Mais un objet nouveau n'est pas encore un pouvoir nouveau.
+
+## Notre proposition : deux psychopouvoirs
+
+| | Lignée pastorale | Lignée environnementale |
+| --- | --- | --- |
+| **Prise** | L'intériorité : aveu, désir, motivation, image de soi | Le milieu : options, prix, rythmes, ordre d'affichage |
+| **Savoir utilisé** | Psychanalyse, psychologie, études de motivation | Économie, behaviorisme, statistiques |
+| **Ce qu'il veut de vous** | Que vous vous racontiez | Que vous réagissiez |
+| **Figures** | Confesseur, psychiatre, coach, [agent conversationnel](/matieres/ia-persuasive/) | Casino, [nudge](/matieres/sciences-comportementales/), fil de recommandation |
+| **Théoriciens** | Rau, Rose, Han, en partie Stiegler | Foucault en 1979, Rouvroy et Berns, Zuboff |
+| **Résistance typique** | Simuler, se taire, se raconter autrement | Changer les règles, brouiller les données |
+
+Cette distinction a trois avantages. Elle explique pourquoi les théoriciens du psychopouvoir se contredisent : ils ne parlent pas du même. Elle évite une riposte inutile, comme l'introspection face à un algorithme que nos états d'âme n'intéressent pas. Elle signale enfin ce qui est peut-être neuf. L'assistant conversationnel **réunit les deux lignées** : il recueille des confidences et il est réglé par des boucles de récompense. L'affaire [GPT-4o](/cas/gpt-4o/) montre ce que cette rencontre produit.
+
+::: nuance
+**Ce tableau est le nôtre.** Aucun des auteurs cités ne le propose sous cette forme. Les deux lignées se croisent sans cesse : une application de bien-être fait parler et règle des rappels. Le cours de 1979 est cité d'après des articles qui en reproduisent des passages en anglais, retraduits ici.
+:::

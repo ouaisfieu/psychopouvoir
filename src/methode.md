@@ -28,7 +28,7 @@ Chaque appel de note renvoie à une liste en bas de page, puis à la [bibliograp
 | **Référence** | Encyclopédies, éditeurs, catalogues | Point d'entrée |
 | **Secondaire** | Cabinets, blogs, sites commerciaux, compilations | À recouper, surtout pour les chiffres |
 
-Parmi les sources citées dans les pages, **environ 13 % sont secondaires**, contre 31 % à la première publication. En décembre 2026, nous avons [remonté aux documents d'origine](#retour-aux-sources) : comptes des entreprises, rapports des instituts, lois, arrêts, articles scientifiques. Les sources secondaires qui restent sont signalées comme telles, surtout pour les chiffres d'usage des réseaux, le marché mondial du programmatique et quelques procès très récents. Celles que nous avons remplacées figurent encore dans la bibliographie, avec la mention « Consultée ».
+Parmi les sources citées dans les pages, **environ 12 % sont secondaires**, contre 31 % à la première publication. En décembre 2026, nous avons [remonté aux documents d'origine](#retour-aux-sources) : comptes des entreprises, rapports des instituts, lois, arrêts, articles scientifiques. Les sources secondaires qui restent sont signalées comme telles, surtout pour les chiffres d'usage des réseaux, le marché mondial du programmatique et quelques procès très récents. Celles que nous avons remplacées figurent encore dans la bibliographie, avec la mention « Consultée ».
 
 ### Niveaux de preuve des études de cas
 
@@ -38,7 +38,7 @@ Parmi les sources citées dans les pages, **environ 13 % sont secondaires**, con
 - **Allégué** : l'élément central provient d'une plainte ou d'un procès non jugé au fond.
 - **Réfuté** : l'effet annoncé n'a pas été observé.
 
-Ces étiquettes sont notre jugement, pas celui des auteurs cités. - Les jugements de synthèse (valeur heuristique, conditions d'usage rigoureux, lecture du droit européen) relèvent de l'interprétation du présent rapport et non des auteurs étudiés.
+Ces étiquettes sont notre jugement, pas celui des auteurs cités. Les jugements de synthèse (valeur heuristique, conditions d'usage rigoureux, lecture du droit européen) relèvent de notre interprétation et non des auteurs étudiés.
 
 ## Où nos sources se contredisent [#divergences]
 
@@ -80,13 +80,25 @@ Nous avons remplacé les synthèses commerciales par les documents d'origine cha
 - **Loi chilienne** : promulguée le 14 octobre 2021, publiée le 25. Les deux dates étaient justes.[@chili-21383]
 - **Coffres à butin** : le tribunal d'Anvers n'a pas levé l'immunité d'Apple, il a posé la question à la Cour de justice de l'Union européenne.[@cjue-c-47-25]
 
+### La relecture de fond (décembre 2026) [#relecture-de-fond]
+
+Dans sa première version, le site restait superficiel : beaucoup de pages résumaient des thèses sans les discuter. Nous en avons repris vingt-sept, en remontant autant que possible aux textes et aux études dont elles parlaient. Ce travail a aussi changé des conclusions :
+
+- **Stiegler** : l'étude sur la télévision et l'attention qu'il invoque ne résiste pas à une réanalyse des mêmes données.[@mcbee-2021]
+- **Foucault** : il avait décrit dès 1979 un pouvoir qui agit sur le milieu sans passer par l'intériorité. La thèse de la « succession » [s'en trouve affaiblie](/concept/foucault-deleuze/).
+- **MK-Ultra** : le programme a duré onze ans et non vingt.
+- **Nudges pendant la pandémie** : le cas passe à « contesté ». De simples rappels ont fonctionné, mais les messages que des experts donnaient gagnants [n'ont rien ajouté](/cas/nudge-covid/).
+- **Impuissance apprise** : ses auteurs ont inversé leur propre théorie en 2016, ce que notre page sur [l'interrogatoire](/angles-morts/interrogatoire/) ignorait.
+
+Les passages présentés comme « notre analyse » ou « notre interprétation » n'engagent que ce site. Certaines pages n'ont pas encore reçu ce traitement, notamment [Guatemala](/cas/guatemala/), [Coloniser les esprits](/angles-morts/coloniser-les-esprits/), [Hystérie et genre](/angles-morts/genre/), [Emprise](/angles-morts/emprise/) et la plupart des [matières transversales](/matieres/).
+
 ## Ce qui reste à vérifier [#points-ouverts]
 
 - Le passage de Han critiquant Stiegler a été vérifié dans la traduction anglaise (Verso, 2017) et non dans l'original allemand ; la formulation exacte en allemand n'est pas confirmée ici.
 
 Les dossiers dressaient eux-mêmes la liste de leurs zones grises. La voici, avec l'état actuel des points résolus ci-dessus :
 
-1. **Textes primaires philosophiques et critiques directes** : intégrer les définitions textuelles intégrales de Stiegler (*Prendre soin*, *La Télécratie contre la démocratie*), restituer sa discussion précise du biopouvoir foucaldien et inclure les critiques académiques directes visant Stiegler et Byung-Chul Han.
+1. **Textes primaires philosophiques et critiques directes** (en partie résolu : articles et cours de Stiegler, Foucault, Deleuze et Han consultés, livres de Stiegler encore cités par des recensions) : intégrer les définitions textuelles intégrales de Stiegler (*Prendre soin*, *La Télécratie contre la démocratie*), restituer sa discussion précise du biopouvoir foucaldien et inclure les critiques académiques directes visant Stiegler et Byung-Chul Han.
 1. **Données financières consolidées et primaires** : obtenir via licences professionnelles (WARC, eMarketer, IAB) le total mondial vérifiable du programmatique, le taux de fraude mondial post-filtrage, ainsi que des comptes financiers consolidés et audités de ByteDance.
 1. **Réplications scientifiques longitudinales** : dépouiller les vagues de suivi ABCD au-delà de quatre ans[@digital-media-genetics-and-risk-for-adhd], les réplications IRMf élargies sur les vidéos courtes[@videos-courtes-irm-2026] et les évaluations pluriannuelles de l'interdiction australienne et des restrictions scolaires[@barnes-bmj-2026; @nber-telephone-ecole].
 1. **Terrain contributif et suites contentieuses/législatives 2027–2028** : réaliser ou recueillir une évaluation indépendante de *Plaine Commune Territoire apprenant contributif*[@rapport-d-activites-2022-iri] ; suivre le plan d'action TikTok (mai 2027), la décision finale Meta sous le DSA, les appels *K.G.M. v. Meta* et *Nouveau-Mexique c. Meta*, les procès OpenAI/Gemini, la transposition effective post-2 décembre 2026 de la Directive 2024/2831 et l'adoption finale (y compris la question d'une porte d'approbation *ex ante* évoquée en communication d'accompagnement[@eu-kids-act-what-s-changing-and-how-to]) de l'*EU KIDS Act* et du *Digital Fairness Act*[@social-media-addiction-trial-verdicts-and].

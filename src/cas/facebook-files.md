@@ -19,23 +19,27 @@ Avec les *Facebook Files*, enquête du *Wall Street Journal* fondée sur des mil
 
 Un échange entre deux chercheurs UX de Meta, cité dans le *World Happiness Report 2026*, résume cette contrainte structurelle : « Les directives venues d'en haut orientent tout pour faire en sorte que les gens reviennent sans cesse […] la majorité n'est que défilement machinal et publicité. »[@social-media-is-harming-adolescents-at-a] Sur Instagram, des recherches internes de Meta relevaient qu'une adolescente sur trois déclarait que la plateforme aggravait ses problèmes d'image corporelle (tandis que 22 % estimaient qu'elle les améliorait) et notaient un constat qualitatif spontané et constant des jeunes attribuant à Instagram la hausse de l'anxiété et de la dépression[@social-media-is-harming-adolescents-at-a-2] ; deux semaines après ces articles, l'entreprise suspendait indéfiniment le projet *Instagram Kids*[@facebook-files-internal-harm-revealed]. En juillet 2026, la Commission européenne a également conclu à titre préliminaire qu'Instagram et Facebook enfreignent le DSA en raison de fonctionnalités addictives[@tiktok-hit-with-record-1-91bn-dsa-fine-over].
 
-## Deux controverses
+## Ce qu'un document interne peut prouver
 
-Pourtant, dès qu'il s'agit de mesurer la causalité à l'échelle de la population entière, Meta se trouve au cœur de deux controverses scientifiques majeures qui interdisent tout jugement simpliste :
+On a lu ces fichiers comme un aveu : Facebook *savait* qu'Instagram abîme les adolescentes. La phrase mêle trois affirmations, qui n'ont pas le même appui.
 
-### La santé mentale des adolescents
+| Question | Ce que montrent les fichiers | Force |
+| --- | --- | --- |
+| **L'entreprise a-t-elle été avertie ?** | Oui, par ses propres équipes, à plusieurs reprises | Forte |
+| **A-t-elle dit au public ce qu'elle savait ?** | Le contraste entre l'interne et le discours officiel est au cœur des procès | Forte, à juger |
+| **Le produit cause-t-il le mal ?** | Des jeunes le disent | Faible, à elle seule |
 
-La première porte sur la santé mentale des adolescents. D'un côté, le psychologue social Jonathan Haidt (*The Anxious Generation*, 2024), prolongeant Jean Twenge (*iGen*, 2017), soutient que le basculement rapide d'une enfance fondée sur le jeu vers une enfance fondée sur le smartphone explique la hausse synchrone de l'anxiété et de la dépression juvéniles[@the-anxious-generation].
+Le chiffre le plus cité illustre la difficulté. « Une adolescente sur trois » déclare qu'Instagram aggrave son rapport à son corps, et 22 % disent le contraire.[@social-media-is-harming-adolescents-at-a-2] Ce sont des perceptions, sans groupe de comparaison. Elles constituent un **signal**, celui qui devrait déclencher une étude sérieuse, pas le résultat de cette étude. La controverse scientifique elle-même, avec ses accusateurs et ses sceptiques, est exposée dans [Santé mentale des adolescents](/matieres/sante-mentale-adolescents/). Les expériences sur la politique le sont dans [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/).
 
-Dans le chapitre 3 du *World Happiness Report 2026* — où les auteurs annoncent explicitement plaider « à charge » (*making the case for the prosecution*) tout en invitant le lecteur à consulter leurs critiques —, ils croisent sept lignes de preuves (dont une enquête *More in Common* de 2025 où 62 % des 16–24 ans et 66 % des jeunes femmes jugent que les réseaux sociaux font plus de mal que de bien aux moins de 16 ans, et où 55 % estiment que la vie serait meilleure si ces plateformes étaient interdites aux moins de 16 ans) et soulignent que l'adolescence constitue une « période sensible » du développement cérébral[@social-media-is-harming-adolescents-at-a].
+Faut-il en conclure que les fichiers ne pèsent rien ? Au contraire. On attend d'un fabricant de médicaments ou de voitures, averti d'un risque, qu'il cherche à savoir puis qu'il prévienne. **La faute ne dépend pas de la preuve finale du dommage**, mais de ce que l'on a fait du doute. C'est aussi la logique du règlement européen, qui exige d'évaluer les risques avant de démontrer le mal.
 
-De l'autre côté, la psychologue Candice Odgers (recension critique dans *Nature*) ainsi qu'Amy Orben et Andrew Przybylski (étude de 2019 ; Orben et al., 2022) contestent l'ampleur de cette causalité : de vastes études longitudinales et méta-analyses relèvent des associations nulles, faibles ou mitigées, indiquent souvent une causalité inverse (les jeunes déjà en difficulté utilisent davantage ou différemment les réseaux), mettent en avant des causes plus lourdes (pauvreté, violences, discriminations, manque de psychologues scolaires) et rappellent les cycles récurrents de « panique technologique » (radio, bandes dessinées, télévision, jeux vidéo)[@odgers-2024].
+## XCheck, la pièce négligée
 
-Le désaccord oppose donc moins les partisans et les adversaires d'une réforme des plateformes — que même Odgers juge nécessaire — que les défenseurs et les sceptiques des interdictions légales fondées sur l'âge[@odgers-2024].
+Le débat s'est concentré sur les adolescentes. La révélation la plus éclairante pour le psychopouvoir est peut-être l'autre : plusieurs millions de comptes échappaient aux règles ordinaires. On présente volontiers la modération comme un automatisme neutre. XCheck montre une **hiérarchie** dans l'automatisme, où la notoriété protège. Un pouvoir réputé sans visage savait très bien reconnaître les visages importants.
 
-### La polarisation
-
-Les expériences menées avec Meta en 2020, leurs résultats et la faille découverte en 2024 sont exposés dans [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/).
+::: nuance
+**Ce qui nous échappe.** Les documents ont été choisis par une lanceuse d'alerte, puis par des journalistes. Ils disent ce que des équipes ont écrit, pas toujours ce que la direction a décidé. Et leur publication a pu avoir un effet pervers : une entreprise qui étudie ses propres dommages fabrique les preuves de son procès. Sans obligation légale d'enquêter, la prudence conseille de ne plus chercher.
+:::
 
 ::: aide
 **Besoin de parler ?** En Belgique : 0800 32 123 (prévention du suicide, jour et nuit), 107 (Télé-Accueil), 103 (enfants et jeunes), 1813 (en néerlandais).[@findahelpline-be] En France : 3114. En cas de danger immédiat : 112.
