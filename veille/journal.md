@@ -2,6 +2,16 @@
 
 Le passage le plus récent est en tête.
 
+## 31 décembre 2026 (contre-vérification du fond)
+
+Toutes les pages ont été relues contre leurs sources, les plus sensibles d'abord. Le détail des corrections figure dans la page [Méthode](https://ouaisfieu.github.io/psychopouvoir/methode/#contre-verification).
+
+**À retenir pour la veille**
+
+- Le tableau mondial des lois sur l'âge reposait sur un article d'avril 2026, sous un titre annonçant « 31 décembre ». Un sujet « age-monde » est ajouté à la liste.
+- Quand une source est ancienne, vérifier le statut du texte et pas seulement que le lien répond.
+- La Commission européenne a demandé le 29 octobre un report de douze mois des lois nationales sur l'âge : la France et la Grèce suivent un autre calendrier, la Belgique est concernée.
+
 ## 31 décembre 2026 (premier passage, pour tester la méthode)
 
 **Corrigé sur le site**

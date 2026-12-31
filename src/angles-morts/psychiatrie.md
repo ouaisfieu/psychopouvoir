@@ -20,15 +20,15 @@ Sedgwick reste aussi un garde-fou. Il critiquait l'antipsychiatrie parce qu'à f
 
 ## Peut-on distinguer le fou du sain ?
 
-En 1973, David Rosenhan publie dans *Science* l'une des expériences les plus citées de la psychologie. Huit personnes en bonne santé se présentent à l'hôpital en disant entendre des voix. Toutes sont internées. L'article conclut que la psychiatrie ne sait pas reconnaître la raison.
+En 1973, David Rosenhan publie dans *Science* l'une des expériences les plus citées de la psychologie. L'article raconte que huit personnes en bonne santé se présentent à l'hôpital en disant entendre des voix, et que toutes sont internées. Il conclut que la psychiatrie ne sait pas reconnaître la raison.
 
-En 2019, la journaliste Susannah Cahalan a cherché les huit. Elle n'en a retrouvé qu'un. Le brouillon de Rosenhan et les archives ne concordent pas : l'article lui attribue sept jours dans un hôpital de 8 000 patients, les dossiers en indiquent huit dans un hôpital de 1 500. Cahalan ne peut pas prouver la fraude. Elle a tout de même intitulé son livre *The Great Pretender*.[@rosenhan-nature]
+En 2019, la journaliste Susannah Cahalan a cherché les autres participants. Elle n'en a retrouvé que **deux**. Le second, Harry Lando, avait été écarté de l'article : il gardait un bon souvenir de son séjour.[@rosenhan-scull-2023] Le brouillon de Rosenhan et les archives ne concordent pas : l'article lui attribue sept jours dans un hôpital de 8 000 patients, les dossiers en indiquent huit dans un hôpital de 1 500.[@rosenhan-nature] Le dossier médical de Rosenhan lui-même le montre décrivant des symptômes bien plus graves que ce qu'il a publié, dont des idées suicidaires. Cahalan ne prétend pas prouver la fraude. Le sociologue Andrew Scull, qui a repris le dossier en 2023, l'affirme : il parle d'une fraude scientifique réussie.[@rosenhan-scull-2023]
 
 L'affaire est embarrassante pour les deux camps. La critique de la psychiatrie a tenu pour sa meilleure preuve un récit qu'elle n'a pas vérifié, **parce qu'il lui donnait raison**. Cela ne réhabilite pas les diagnostics de l'époque. Cela rappelle que dénoncer un pouvoir ne dispense pas de la rigueur qu'on lui reproche de ne pas avoir.
 
 ## Quand la dissidence devient un symptôme : l'URSS
 
-La « schizophrénie torpide », élaborée par l'école du psychiatre Andreï Snejnevski, permettait de diagnostiquer des personnes sans hallucination ni délire. Le « délire de réformisme » pouvait en être un signe.[@van-voren-2010] Des opposants comme Vladimir Boukovski et Natalia Gorbanevskaïa ont été internés à ce titre.[@graber-2019]
+La « schizophrénie torpide », élaborée par l'école du psychiatre Andreï Snejnevski, permettait de diagnostiquer des personnes dont les symptômes étaient très légers, ou passaient inaperçus de leur entourage. Le « délire de réforme » pouvait en être un signe.[@van-voren-2010] Des opposants comme Vladimir Boukovski et Natalia Gorbanevskaïa ont été internés à ce titre.[@graber-2019]
 
 L'ampleur exacte est discutée. Une commission de 1994-1995 a retrouvé environ 2 000 cas dans cinq hôpitaux-prisons de Russie ; le psychiatre Robert van Voren parle de milliers d'internements politiques.[@van-voren-2010] D'autres estimations montent à 20 000. L'Association mondiale de psychiatrie a condamné ces pratiques à plusieurs reprises à partir de 1977. En 1988 et 1989, un à deux millions de personnes ont été retirées des registres psychiatriques.[@urss-psychiatrie-wp]
 
@@ -38,7 +38,7 @@ Human Rights Watch documentait dès 2002 l'usage politique de la psychiatrie chi
 
 ## Quand la norme change : l'homosexualité et le DSM
 
-En décembre 1973, le conseil de l'Association américaine de psychiatrie retire l'homosexualité de sa classification. Une partie de la profession exige un référendum : 58 % des quelque 10 000 votants confirment la décision. Des catégories de remplacement subsistent jusqu'en 1987, et l'OMS n'achève le mouvement qu'en 1990.[@drescher-2015]
+En décembre 1973, le conseil de l'Association américaine de psychiatrie retire l'homosexualité de sa classification. Une partie de la profession exige un référendum : 58 % des quelque 10 000 votants confirment la décision. Des catégories de remplacement subsistent jusqu'en 1987. L'OMS retire l'homosexualité de sa propre classification en 1990,[@drescher-2015] mais y garde une « orientation sexuelle egodystonique », c'est-à-dire mal vécue. Un groupe d'experts en a recommandé la suppression en 2014, pour la version suivante.[@cochran-2014]
 
 L'épisode montre deux choses à la fois. Une classification médicale peut porter une norme sociale. Et une mobilisation peut la défaire.
 
@@ -58,11 +58,11 @@ Cette dernière formule mérite l'attention de qui étudie le psychopouvoir. Un 
 
 L'Angleterre a mis à l'épreuve un dispositif voisin, l'obligation de soins hors de l'hôpital. L'essai OCTET a réparti au hasard 333 patients atteints de psychose. Un groupe passait en moyenne six mois sous contrainte, l'autre un peu plus d'une semaine. Un an plus tard, **36 % avaient été réhospitalisés dans chacun des deux**. Son responsable, Tom Burns, demande un réexamen urgent de leur usage.[@octet-2013]
 
-Un essai ne clôt pas le débat, et la formule belge n'est pas identique. Mais il déplace la charge de la preuve. Une restriction de liberté ne peut pas se justifier par l'intuition qu'elle doit bien servir à quelque chose. La réforme belge gagnerait à prévoir **dès maintenant** la mesure de ses effets.
+Un essai ne clôt pas le débat, et la formule belge n'est pas identique. Mais il déplace la charge de la preuve. Une restriction de liberté ne peut pas se justifier par l'intuition qu'elle doit bien servir à quelque chose. La loi belge prévoit une évaluation, confiée aux ministres de la Justice et de la Santé, au cours de la **cinquième année** après son entrée en vigueur.[@chambre-3721-texte] Ce sera donc vers 2029, et le texte ne dit pas ce qui sera mesuré. Or une comparaison se prépare avant, pas après.
 
 ## Ce que recommandent l'OMS et l'ONU
 
-En octobre 2023, l'OMS et le Haut-Commissariat aux droits de l'homme jugent les pratiques coercitives « encore bien trop courantes ». Ils appellent à les abolir par la loi, à fonder tout soin sur le consentement libre et éclairé, et à financer l'accompagnement dans la communauté. Dans les pays à revenu élevé, 43 % des dépenses publiques de santé mentale vont encore aux hôpitaux psychiatriques.[@oms-hcdh-2023]
+En octobre 2023, l'OMS et le Haut-Commissariat aux droits de l'homme jugent les pratiques coercitives « encore bien trop courantes ». Ils appellent à y mettre fin, à fonder tout soin sur le consentement libre et éclairé, et à financer l'accompagnement dans la communauté. Dans les pays à revenu élevé, 43 % des dépenses publiques de santé mentale vont encore aux hôpitaux psychiatriques.[@oms-hcdh-2023]
 
 ::: nuance
 **Un désaccord réel.** L'abolition complète de la contrainte ne fait pas l'unanimité chez les soignants ni chez les familles, qui invoquent les situations de danger immédiat. Le débat porte sur l'exception et sur ses garanties.

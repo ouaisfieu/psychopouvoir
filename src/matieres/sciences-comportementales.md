@@ -2,13 +2,13 @@
 title: "Nudges et sciences comportementales"
 nav: Nudges
 ordre: 8
-chapo: "Le coup de pouce discret devait orienter sans contraindre. Une fois écartés les résultats flatteurs, il ne reste presque rien des messages, et presque tout des réglages par défaut."
+chapo: "Le coup de pouce discret devait orienter sans contraindre. Une fois écartés les résultats flatteurs, il ne reste presque rien des messages. Pour les réglages par défaut, l'effet est plus probable, mais sa taille reste incertaine."
 voir: [/cas/nudge-covid/, /cas/dark-patterns/, /matieres/soin-et-communs/, /idees-recues/]
 ---
 ::: essentiel
 - Une grande synthèse trouvait un effet moyen net (d = 0,43). Une fois corrigé le biais de publication, une autre équipe n'en trouve **plus de preuve**.
 - Dans les services publics, l'effet réel tourne autour de **1,4 point de pourcentage**.
-- Ces résultats ne désarment pas la critique. Ils la déplacent : le pouvoir n'est pas dans le message, il est dans la **case déjà cochée**.
+- Ces résultats ne désarment pas la critique. Ils la déplacent : s'il y a un pouvoir, il est moins dans le message que dans la **case déjà cochée**.
 :::
 
 ## La promesse
@@ -29,7 +29,7 @@ Le terrain confirme. Stefano DellaVigna et Elizabeth Linos ont eu accès à tous
 **Presque rien en moyenne, ce n'est pas rien partout.** Les résultats varient énormément d'un dispositif à l'autre.[@no-evidence-for-nudging-after-adjusting-for] Et 1,4 point obtenu par une lettre qui ne coûte rien peut valoir la peine. L'erreur était de promettre une science du pilotage des foules.
 :::
 
-## Ce qui résiste : le défaut
+## Ce qui résiste le mieux : le défaut
 
 Dans la synthèse initiale, toutes les techniques ne se valent pas.[@mertens-2022]
 
@@ -40,9 +40,11 @@ Dans la synthèse initiale, toutes les techniques ne se valent pas.[@mertens-202
 | Rappels | Message la veille | d = 0,29 |
 | Engagements | Signer une promesse | d = 0,23 |
 
-Le classement est logique. Un rappel demande encore d'agir. Une option par défaut agit **à notre place**. Il n'y a même plus de persuasion, puisque l'on n'a rien demandé.
+Ces chiffres sont ceux d'**avant** la correction. Une fois le biais de publication pris en compte, il ne reste rien de l'information (0,00) ni de l'aide à la décision (0,01). Pour les changements de structure, dont les options par défaut, l'estimation tombe à 0,12, et les données ne permettent plus de dire si l'effet moyen existe ou non.[@no-evidence-for-nudging-after-adjusting-for-2] Une synthèse de 2019 consacrée aux seules options par défaut trouvait un effet fort (d = 0,68 sur 58 études), mais très variable : il va parfois dans le mauvais sens.[@jachimowicz-2019]
 
-La conséquence est importante pour ce site. Si les messages sont faibles et les réglages puissants, alors la question « suis-je influencé ? » est mal posée. Il faut demander **qui a choisi l'état dans lequel je trouve les choses**. Des usagers très lucides, parfaitement informés, laissent la lecture automatique activée.
+Les options par défaut restent donc la famille la mieux placée, pas une valeur sûre. Le classement est en tout cas logique. Un rappel demande encore d'agir. Une option par défaut agit **à notre place**. Il n'y a même plus de persuasion, puisque l'on n'a rien demandé.
+
+La conséquence est importante pour ce site. Si les messages sont faibles et que les réglages agissent davantage, alors la question « suis-je influencé ? » est mal posée. Il faut demander **qui a choisi l'état dans lequel je trouve les choses**. Des usagers très lucides, parfaitement informés, laissent la lecture automatique activée.
 
 C'est aussi ce qui sépare un coup de pouce d'un piège. La technique est identique, mais l'un simplifie la sortie, l'autre l'encombre. Voir [Dark patterns](/cas/dark-patterns/).
 

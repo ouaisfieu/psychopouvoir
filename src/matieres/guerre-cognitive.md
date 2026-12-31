@@ -42,7 +42,7 @@ On cherche ses clés sous le réverbère. La conséquence est absurde : la plate
 
 ## L'effet : l'étude que l'on cite trop peu
 
-En 2016, l'Internet Research Agency russe inonde Twitter pendant la campagne américaine. L'équipe de Gregory Eady a relié ce que 1 496 Américains avaient réellement vu à leurs réponses à une enquête, avant et après.[@eady-2023]
+En 2016, l'Internet Research Agency russe inonde Twitter pendant la campagne américaine. L'équipe de Gregory Eady a relié ce qui était passé dans le fil de 1 496 Américains à leurs réponses à une enquête, avant et après.[@eady-2023]
 
 - **1 %** des participants concentraient 70 % de l'exposition. C'étaient surtout des républicains convaincus.
 - Les messages russes étaient noyés : environ 4 par jour, contre 106 de médias et 35 de responsables politiques américains.
@@ -50,7 +50,7 @@ En 2016, l'Internet Research Agency russe inonde Twitter pendant la campagne am�
 
 L'étude est observationnelle et ne porte que sur Twitter. Elle ne dit rien du piratage de courriels la même année, dont la presse, elle, a parlé des semaines. Elle indique tout de même une règle : on touche d'abord **ceux qui sont déjà d'accord**.
 
-La Sûreté de l'État belge arrive à la même conclusion par un autre chemin. Ces opérations exploitent les clivages existants plus qu'elles n'en créent.[@vsse-2025]
+La Sûreté de l'État belge décrit la même mécanique par un autre chemin. Les acteurs prorusses « exploitent de manière opportuniste des clivages existants ».[@vsse-2025]
 
 ## Le bénéfice du doute
 

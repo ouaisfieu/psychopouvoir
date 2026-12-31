@@ -7,7 +7,7 @@ voir: [/angles-morts/travail-invisible/, /matieres/economie-publicitaire/, /mati
 ---
 ::: essentiel
 - Environ 4 % des créateurs gagnent plus de 100 000 dollars par an.
-- Dans une enquête, **46 %** de ceux qui y travaillent à temps plein gagnaient moins de 1 000 dollars.
+- Dans une enquête, **46 %** de ceux qui y travaillent à temps plein gagnaient moins de 1 000 dollars par an.
 - Le créateur occupe les deux côtés à la fois : il capte l'attention des autres, et son propre travail est réglé par la même mesure.
 :::
 
@@ -26,8 +26,8 @@ Goldman Sachs évaluait ce marché à 250 milliards de dollars en 2023, avec env
 | Situation | Part | Source |
 | --- | --- | --- |
 | Plus de 100 000 $ par an | environ 4 % des créateurs | Goldman Sachs, 2023[@the-creator-economy-could-approach-half-a] |
-| À temps plein, plus de 50 000 $ | 12 % | Linktree, enquête 2021, 9 576 personnes[@linktree-2022] |
-| À temps plein, moins de 1 000 $ | 46 % | même enquête[@linktree-2022] |
+| À temps plein, plus de 50 000 $ par an | 12 % | Linktree, enquête 2021, 9 576 personnes[@linktree-2022] |
+| À temps plein, moins de 1 000 $ par an | 46 % | même enquête[@linktree-2022] |
 
 Une telle forme n'est pas propre aux plateformes. Le sport, la musique et l'édition la connaissent. La différence est dans l'entrée. On entre ici sans contrat, sans audition et sans refus. Personne ne dit jamais à quelqu'un qu'il n'a pas été retenu. Il voit seulement ses vues baisser, et en conclut qu'il doit **publier davantage**.
 
@@ -35,7 +35,7 @@ L'échec devient une consigne de travail.
 
 ## La règle change en cours de partie
 
-À partir du 1er février 2027, YouTube double les seuils d'accès à la rémunération publicitaire pour les nouveaux candidats : 8 000 heures de visionnage au lieu de 4 000, ou 20 millions de vues courtes en trois mois au lieu de 10.[@youtube-ypp-2027]
+À partir du 1er février 2027, YouTube double les seuils d'accès à la rémunération publicitaire pour les nouveaux candidats : 8 000 heures de visionnage au lieu de 4 000, ou 20 millions de vues courtes en trois mois au lieu de 10. Les membres actuels gardent leur place. Mais ceux qui passent sous 10 millions de vues courtes en trois mois ne toucheront plus la publicité sur ce format.[@youtube-ypp-2027]
 
 Un employeur devrait négocier. Un fournisseur aurait un préavis à respecter. Un créateur lit une annonce. La dépendance est double : aux marques pour l'argent, à l'algorithme pour l'existence. Comme pour les [chauffeurs de plateforme](/cas/uber-deliveroo/), l'indépendance est affichée et la règle unilatérale. Une protection sociale manque des deux côtés. Mais le créateur n'a même pas de tarif à contester, puisqu'il ne connaît que des résultats.
 

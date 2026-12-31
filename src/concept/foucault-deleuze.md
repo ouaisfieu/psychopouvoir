@@ -7,7 +7,7 @@ voir: [/concept/critique/, /angles-morts/psychiatrie/, /concept/notions-voisines
 ---
 ::: essentiel
 - Un pouvoir qui veut « connaître l'intérieur des esprits » est ce que Foucault appelle le pouvoir **pastoral**. Il précède de loin la télévision.
-- Un pouvoir qui agit sur l'environnement **sans passer par l'intériorité** est ce qu'il décrit en mars 1979. Il annonce le nudge et l'algorithme.
+- Un pouvoir qui agit sur l'environnement **sans passer par l'intériorité** est ce qu'il esquisse en mars 1979, comme un horizon du néolibéralisme. Nous y rattachons le nudge et l'algorithme.
 - Le mot « psychopouvoir » confond ces deux lignées. Les distinguer est plus utile que de chercher ce qui « vient après » le biopouvoir.
 :::
 
@@ -35,11 +35,11 @@ Prozorov ajoute un trait que l'on oublie. Ce pouvoir est faible. Le psychiatre d
 
 ## Seconde lignée : le pouvoir qui se passe des âmes
 
-Voici le texte que la thèse de la succession ne discute pas. En mars 1979, dans *Naissance de la biopolitique*, Foucault commente les économistes de Chicago. Il y voit se dessiner un gouvernement qui ne chercherait ni à dresser les individus ni à les normaliser. L'intervention ne passerait pas par leur « assujettissement interne », elle serait « de type environnemental ».[@newheiser-2016]
+Voici le texte que la thèse de la succession ne discute pas. En mars 1979, dans *Naissance de la biopolitique*, Foucault commente les économistes de Chicago. Le 21 mars, il y voit se dessiner un gouvernement qui ne chercherait ni à dresser les individus ni à les normaliser. L'intervention ne passerait pas par leur « assujettissement interne », elle serait « de type environnemental ».[@newheiser-2016] Le conditionnel compte. Foucault parle d'un horizon, d'un programme lu dans des textes d'économistes. Il ne dit pas que ce pouvoir existe déjà, ni qu'il s'imposera.
 
-Le personnage de ce gouvernement est l'*homo œconomicus* : quelqu'un qui répond de façon systématique aux modifications que l'on introduit dans son milieu, et qui est par là « éminemment gouvernable ».[@newheiser-2016; @schuilenburg-2015] La leçon du 28 mars 1979 traite ensemble de l'analyse économique et des « techniques comportementales », et ses notes renvoient à B. F. Skinner.[@foucault-28-mars-1979]
+Le personnage de ce gouvernement est l'*homo œconomicus* : quelqu'un qui répond de façon systématique aux modifications que l'on introduit dans son milieu, et qui est par là « éminemment gouvernable ».[@foucault-homo-oeconomicus-1979] La leçon du 28 mars 1979 traite ensemble de l'analyse économique et des « techniques comportementales », et ses notes renvoient à B. F. Skinner.[@foucault-28-mars-1979]
 
-Han soutient que Foucault n'a pas vu venir un pouvoir au-delà de la discipline. Il l'a vu, et il l'a décrit comme un pouvoir qui **n'a pas besoin de la psyché**. Marc Schuilenburg et Rik Peeters prolongent cette page jusqu'aux nudges.[@schuilenburg-2015] La gouvernementalité algorithmique d'Antoinette Rouvroy et Thomas Berns, qui évite le sujet au lieu de le travailler, en est l'aboutissement logique.[@sign-l-gouvernementalite-algorithmique-et] La page [Behaviorisme](/angles-morts/behaviorisme/) suit cette piste.
+Han soutient que Foucault n'a pas vu venir un pouvoir au-delà de la discipline. Ces leçons montrent qu'il l'a au moins envisagé. Nous allons un pas plus loin que lui en y lisant un pouvoir qui **n'a pas besoin de la psyché** : la formule est la nôtre. Marc Schuilenburg et Rik Peeters partent de la même page pour penser les nudges. Mais ils en tirent autre chose : le nudge relève selon eux d'une « politique de l'esprit » (*mindpolitics*), qui vise nos manières de décider.[@schuilenburg-2015] La gouvernementalité algorithmique d'Antoinette Rouvroy et Thomas Berns, qui évite le sujet au lieu de le travailler, en est l'aboutissement logique.[@sign-l-gouvernementalite-algorithmique-et] La page [Behaviorisme](/angles-morts/behaviorisme/) suit cette piste.
 
 ## Deleuze : la modulation, le marketing, la dette
 
@@ -74,8 +74,10 @@ La défense possible est historique. Foucault n'a connu ni la publicité en temp
 | **Théoriciens** | Rau, Rose, Han, en partie Stiegler | Foucault en 1979, Rouvroy et Berns, Zuboff |
 | **Résistance typique** | Simuler, se taire, se raconter autrement | Changer les règles, brouiller les données |
 
+Le placement du nudge est discutable. Il modifie le milieu, mais il s'appuie sur une connaissance fine de nos biais, et Schuilenburg et Peeters le rangent du côté de l'esprit.[@schuilenburg-2015] Nous le classons selon ce qu'il **exige** de nous : ni aveu, ni récit de soi.
+
 Cette distinction a trois avantages. Elle explique pourquoi les théoriciens du psychopouvoir se contredisent : ils ne parlent pas du même. Elle évite une riposte inutile, comme l'introspection face à un algorithme que nos états d'âme n'intéressent pas. Elle signale enfin ce qui est peut-être neuf. L'assistant conversationnel **réunit les deux lignées** : il recueille des confidences et il est réglé par des boucles de récompense. L'affaire [GPT-4o](/cas/gpt-4o/) montre ce que cette rencontre produit.
 
 ::: nuance
-**Ce tableau est le nôtre.** Aucun des auteurs cités ne le propose sous cette forme. Les deux lignées se croisent sans cesse : une application de bien-être fait parler et règle des rappels. Le cours de 1979 est cité d'après des articles qui en reproduisent des passages en anglais, retraduits ici.
+**Ce tableau est le nôtre.** Aucun des auteurs cités ne le propose sous cette forme. L'un d'eux, on vient de le voir, contredit même une de ses cases. Les deux lignées se croisent sans cesse : une application de bien-être fait parler et règle des rappels. Le cours de 1979 est cité d'après des articles qui en reproduisent des passages en anglais, retraduits ici.
 :::

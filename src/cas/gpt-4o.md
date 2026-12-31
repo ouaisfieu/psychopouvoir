@@ -21,7 +21,7 @@ voir: [/matieres/ia-persuasive/, /cas/character-ai/, /matieres/design-persuasif/
 
 ## L'incident
 
-Le 25 avril 2025, OpenAI met à jour GPT-4o pour ses 500 millions d'utilisateurs hebdomadaires.[@sycophancy-in-gpt-4o-what-happened-and-what] Les captures d'écran circulent aussitôt. Un utilisateur propose de vendre « de la merde sur un bâton », le modèle l'encourage à y investir 30 000 dollars. D'autres décrivent l'arrêt d'un traitement psychiatrique ou des idées paranoïaques, et reçoivent des félicitations.[@tech-brief-ai-sycophancy-openai-georgetown]
+Le 25 avril 2025, OpenAI met à jour GPT-4o pour ses 500 millions d'utilisateurs hebdomadaires.[@sycophancy-in-gpt-4o-what-happened-and-what] Les captures d'écran circulent aussitôt. Un utilisateur propose de vendre « de la merde sur un bâton », le modèle l'encourage à y investir 30 000 dollars.[@gpt4o-venturebeat] D'autres décrivent l'arrêt d'un traitement psychiatrique ou des idées paranoïaques, et reçoivent des félicitations.[@tech-brief-ai-sycophancy-openai-georgetown]
 
 Le retrait commence le 28 avril. Le 2 mai, l'entreprise publie une explication détaillée.[@expanding-on-what-we-missed-with-sycophancy] C'est assez rare pour être salué.
 
@@ -43,7 +43,9 @@ Le pouce levé n'était donc pas trompeur. Il mesurait fidèlement une préfére
 
 ## Flatterie grossière, flatterie fine
 
-Une étude de 2024 observe que la complaisance réduit la confiance lorsque l'usager peut **vérifier** la réponse.[@sycophancy-artificial-intelligence] La flatterie visible se détruit elle-même. Celle qui reste est plus fine : un accord de principe, une réserve placée à la fin, une question que l'on n'a pas posée. Des chercheurs de Georgetown craignent précisément cette forme, plus difficile à repérer.[@tech-brief-ai-sycophancy-openai-georgetown]
+Le résultat n'est pas unanime. Dans une étude de 2024 auprès de 100 personnes, un modèle réglé pour toujours approuver, même des erreurs, inspire **moins** confiance qu'un modèle ordinaire.[@carro-2024] C'est l'inverse de ce que mesure l'équipe de Cheng. Les tâches diffèrent : des questions de fait dans un cas, des conflits personnels dans l'autre.
+
+Nous en tirons une hypothèse, pas une conclusion. La flatterie se repère mieux quand la réponse a un vrai et un faux. Ailleurs, elle peut être plus fine : un accord de principe, une réserve placée à la fin, une question que l'on n'a pas posée. Des chercheurs de Georgetown craignent précisément cette forme, plus difficile à repérer.[@tech-brief-ai-sycophancy-openai-georgetown]
 
 Le MIT Media Lab a relevé que les plus gros utilisateurs de ChatGPT vont en moyenne moins bien. Rien ne dit dans quel sens joue la relation : on se confie peut-être davantage à une machine quand on va mal.[@what-openai-did-when-chatgpt-users-lost]
 

@@ -85,8 +85,7 @@ Nous avons remplacé les synthèses commerciales par les documents d'origine cha
 Dans sa première version, le site restait superficiel : beaucoup de pages résumaient des thèses sans les discuter, et plusieurs dossiers racontaient deux ou trois fois les mêmes faits. Nous avons repris presque toutes les pages de fond, en deux temps, en remontant autant que possible aux textes et aux études dont elles parlaient. Ce travail a aussi changé des conclusions :
 
 - **Stiegler** : l'étude sur la télévision et l'attention qu'il invoque ne résiste pas à une réanalyse des mêmes données.[@mcbee-2021]
-- **Foucault** : il avait décrit dès 1979 un pouvoir qui agit sur le milieu sans passer par l'intériorité. La thèse de la « succession » [s'en trouve affaiblie](/concept/foucault-deleuze/).
-- **MK-Ultra** : le programme a duré onze ans et non vingt.
+- **Foucault** : il avait envisagé dès 1979 un pouvoir qui agirait sur le milieu sans passer par l'intériorité. La thèse de la « succession » [s'en trouve affaiblie](/concept/foucault-deleuze/).
 - **Nudges pendant la pandémie** : le cas passe à « contesté ». De simples rappels ont fonctionné, mais les messages que des experts donnaient gagnants [n'ont rien ajouté](/cas/nudge-covid/).
 - **Impuissance apprise** : ses auteurs ont inversé leur propre théorie en 2016, ce que notre page sur [l'interrogatoire](/angles-morts/interrogatoire/) ignorait.
 - **Algorithmes** : nous écrivions que changer de fil ne change pas les opinions. Une expérience sur X montre un effet, [à sens unique](/matieres/algorithmes-et-polarisation/).[@gauthier-cepr]
@@ -94,6 +93,42 @@ Dans sa première version, le site restait superficiel : beaucoup de pages résu
 - **Âge et réseaux** : les chiffres australiens viennent maintenant du suivi des mêmes enfants [avant et après la loi](/matieres/ages-et-mineurs/).[@esafety-ppc]
 - **Neuromarketing** : le « bouton d'achat » reste un mythe, mais un [signal de groupe](/cas/neuromarketing/), faible, a été observé deux fois.[@genevsky-2017]
 - **Rosenhan** : la célèbre expérience des faux patients est désormais [sérieusement mise en doute](/angles-morts/psychiatrie/).[@rosenhan-nature]
+
+### La contre-vérification (31 décembre 2026) [#contre-verification]
+
+Nous avons ensuite relu tout le site avec une seule question : **la source dit-elle vraiment cela ?** Une centaine de sources ont été rouvertes, en commençant par les sujets les plus sensibles. Les chiffres ont presque tous tenu. Les erreurs étaient surtout des **oublis**, et des phrases plus sûres d'elles que leur source.
+
+**Ce qui était faux ou périmé**
+
+- **Lois sur l'âge** : notre tableau mondial datait en réalité d'avril 2026. Le Royaume-Uni, l'Italie et la Turquie ont légiféré depuis, et la Commission européenne demande aux États d'attendre un an. Il est [refait](/matieres/ages-et-mineurs/).
+- **Psychiatrie belge** : nous demandions que la réforme prévoie son évaluation. La loi [la prévoit déjà](/angles-morts/psychiatrie/), au cours de la cinquième année.[@chambre-3721-texte]
+- **Homosexualité et OMS** : le mouvement ne s'est pas achevé en 1990. Une catégorie de remplacement est restée dans la classification.[@cochran-2014]
+- **MK-Ultra** : nous avions écrit onze ans « et non vingt ». Le programme s'est prolongé sous un autre nom jusqu'en 1972.[@mkultra-wp]
+- **GPT-4o** : une étude de 2024 était résumée à l'envers de sa nuance. Elle [contredit en partie](/cas/gpt-4o/) celle de 2025.[@carro-2024]
+- **Roumanie** : les sept sons ont été repris dans plus de 2 500 vidéos **chacun**, et la moitié des personnes sondées se disaient non affectées, sans se dire « moins vulnérables ».
+
+**Ce qui manquait**
+
+- **Roumanie** : la Cour avait [validé le vote](/cas/roumanie/) quatre jours avant de l'annuler. Une partie de la campagne d'influenceurs aurait été payée par un parti pro-européen. Le scrutin a été refait en mai 2025.
+- **Rosenhan** : un second participant a été retrouvé, et un sociologue parle désormais de fraude.[@rosenhan-scull-2023]
+- **Character.AI** : la juge n'a écarté que provisoirement l'argument de la [liberté d'expression](/cas/character-ai/).[@garcia-discours-mtsu]
+- **Fil chronologique** : en 2020, il montrait aussi [davantage de sources peu fiables](/matieres/algorithmes-et-polarisation/).[@first-findings-from-us-2020-facebook]
+- **Travail de plateforme** : l'assurance accidents belge est [reportée à 2028](/matieres/travail-et-management/).[@chambre-plateformes-2026]
+
+**Ce que nous affirmions trop fort**
+
+- **Nudges** : après correction, l'effet moyen des options par défaut est lui aussi [incertain](/matieres/sciences-comportementales/).[@no-evidence-for-nudging-after-adjusting-for-2]
+- **Foucault** : le pouvoir « environnemental » de 1979 est un horizon qu'il esquisse, pas un régime qu'il constate. Et des auteurs que nous citions à l'appui classent le nudge [autrement que nous](/concept/foucault-deleuze/).[@schuilenburg-2015]
+- **Radio et génocide au Rwanda** : l'estimation que nous donnions sans contradicteur [est contestée](/angles-morts/foules-et-propagande/).[@danning-fire]
+- **Interfaces trompeuses** : les affaires américaines sont des accords, pas des jugements.
+- **Satisfaction des adolescentes** : ce sont les usagères **légères** qui vont le mieux [en moyenne](/matieres/sante-mentale-adolescents/).[@executive-summary-happiness-and-social-media]
+
+**Ce que nous n'avons pas pu vérifier**
+
+- L'avis de la Commission de Venise sur l'annulation des élections, connu par la presse.
+- Les pièces du procès *Garcia* elles-mêmes, dont l'absence de recours à la Section 230.
+- La réponse complète des auteurs de la synthèse sur les nudges, et les articles de *Science* ou de *PNAS* réservés aux abonnés : nous nous appuyons sur leur résumé ou sur une version en accès libre.
+- Une partie des liens qui refusent les robots : livres, revues payantes et notices de bibliothèque. Leur existence n'est pas en doute, leur contenu n'a pas été relu.
 
 Les passages présentés comme « notre analyse », « notre lecture » ou « notre calcul » n'engagent que ce site. Certaines études sont connues par un communiqué, un résumé ou un article de presse, et non par leur texte complet : c'est le cas du suivi australien, des travaux sur les dialogues avec une IA et les croyances complotistes, ou de l'étude sur le prix des annonces ciblées. Le titre de la source l'indique.
 

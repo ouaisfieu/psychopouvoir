@@ -53,4 +53,4 @@ Les deux diagnostics peuvent être vrais de la même personne à deux heures de 
 | Contrôle | Les accès et les trajectoires | Peut-il passer, à quel prix, avec quel score ? | Le crédit, le badge |
 | Psychopouvoir | L'attention, les affects, l'image de soi | Que va-t-il regarder, vouloir, croire de lui-même ? | [La télévision commerciale](/cas/le-lay-tf1/), [TikTok](/cas/tiktok/) |
 
-Ces régimes ne se succèdent pas. Un livreur est noté par son application (contrôle), chronométré (discipline), exposé au risque routier que nul n'assure (biopouvoir) et relancé par des primes conçues comme un jeu (psychopouvoir), **au même moment**. Demander « quelle est notre époque ? » fait perdre cette superposition. Demander « qui est gouverné comment ? » la fait voir.
+Ces régimes ne se succèdent pas. Un livreur est noté par son application (contrôle), chronométré (discipline), exposé au risque routier, souvent sans la protection d'un salarié (biopouvoir) et relancé par des primes conçues comme un jeu (psychopouvoir), **au même moment**. Demander « quelle est notre époque ? » fait perdre cette superposition. Demander « qui est gouverné comment ? » la fait voir.

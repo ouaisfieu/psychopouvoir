@@ -30,9 +30,9 @@ Dans *The Anxious Generation* (2024), Jonathan Haidt attribue la montée de la d
 
 Le *World Happiness Report 2026* lui donne un chapitre, présenté honnêtement comme un **réquisitoire** : « *We are making the case for the prosecution.* »[@social-media-is-harming-adolescents-at-a] Ses pièces les plus fortes ne sont pas des corrélations.
 
-- **Un essai mené par Meta** elle-même montre des bénéfices quand on réduit l'usage.[@social-media-is-harming-adolescents-at-a]
+- **Un essai mené par Meta** elle-même montre des bénéfices après une semaine sans Facebook.[@social-media-is-harming-adolescents-at-a]
 - **Des documents internes** font état d'adolescentes qui attribuent leur mal-être à Instagram. Voir [Facebook Files](/cas/facebook-files/).
-- **Le regret des usagers.** Entre un tiers et la moitié des jeunes adultes préféreraient que certaines plateformes n'aient jamais existé.[@social-media-is-harming-adolescents-at-a]
+- **Le regret des usagers.** Entre un tiers et la moitié des Américains de 18 à 27 ans préféreraient que certaines plateformes n'aient jamais existé.[@social-media-is-harming-adolescents-at-a]
 
 Deux essais extérieurs vont dans le même sens. Limiter l'usage pendant deux ou trois semaines réduit des symptômes chez des étudiants.[@iowa-2023; @penn-2018] Ils portent sur 230 et 143 personnes, plus âgées, qui savaient ce que l'on testait.
 
@@ -40,7 +40,7 @@ En revanche, l'argument sur les vidéos courtes qui altéreraient la formation d
 
 ## La défense
 
-Amy Orben et Andrew Przybylski ont analysé 355 358 adolescents. L'usage du numérique explique **au plus 0,4 %** des différences de bien-être.[@technology-use-explains-at-most-0-4-of] La psychologue Candice Odgers ajoute que les jeunes déjà en difficulté utilisent davantage les réseaux, et que l'on oublie la pauvreté, les violences ou le manque de psychologues.[@odgers-2024]
+Amy Orben et Andrew Przybylski ont analysé les réponses de plus de 300 000 adolescents et parents britanniques et américains. L'usage du numérique explique **au plus 0,4 %** des différences de bien-être.[@technology-use-explains-at-most-0-4-of] La psychologue Candice Odgers ajoute que les jeunes déjà en difficulté utilisent davantage les réseaux, et que l'on oublie la pauvreté, les violences ou le manque de psychologues.[@odgers-2024]
 
 D'autres mettent en cause la courbe elle-même. Aux États-Unis, le dépistage de la dépression a été recommandé en 2011, et le codage hospitalier des automutilations a changé en 2015.[@the-anxious-generation] Une partie de la hausse pourrait être une **meilleure mesure**.
 
@@ -49,10 +49,10 @@ Faut-il s'en remettre au 0,4 % ? Avec prudence. Ce chiffre mélange tous les éc
 ## Ce que montrent les comparaisons entre pays
 
 - **Partout, l'usage problématique va avec un bien-être plus faible.** C'est vrai dans les 43 pays de l'enquête HBSC (331 240 adolescents), et le lien s'est renforcé entre 2018 et 2022.[@problematic-social-media-use-and-adolescent; @executive-summary-happiness-and-social-media]
-- **La simple durée raconte une autre histoire.** Dans certaines régions, de grosses utilisatrices se disent plus satisfaites que les utilisatrices modérées.[@executive-summary-happiness-and-social-media]
-- **Le rapport répond « *Of course not* »** quand on lui demande si les réseaux expliquent seuls la baisse de bonheur des jeunes.[@executive-summary-happiness-and-social-media]
+- **La simple durée raconte une autre histoire.** En moyenne, les filles les plus satisfaites sont celles qui utilisent **peu** les réseaux, et la satisfaction baisse quand les heures augmentent. Mais dans certaines régions, les plus grosses utilisatrices sont aussi plus nombreuses que les modérées à se dire pleinement satisfaites.[@executive-summary-happiness-and-social-media]
+- **Le rapport répond « *Of course not* »** quand on lui demande si les réseaux expliquent seuls la baisse de bonheur des jeunes. Il ajoute aussitôt que l'usage intensif en est une part importante dans certains pays.[@executive-summary-happiness-and-social-media]
 
-Ce qui compte semble être la perte de contrôle, et non le nombre d'heures. Mais attention au raisonnement circulaire. Le questionnaire HBSC définit l'usage problématique par des conflits, des mensonges, une impossibilité d'arrêter. Il n'est pas étonnant que des enfants qui répondent oui aillent moins bien.
+Ce qui compte semble être la perte de contrôle, plus encore que le nombre d'heures. Mais attention au raisonnement circulaire. Le questionnaire HBSC définit l'usage problématique par des conflits, des mensonges, une impossibilité d'arrêter. Il n'est pas étonnant que des enfants qui répondent oui aillent moins bien.
 
 ## Les filles, les garçons et le sommeil
 

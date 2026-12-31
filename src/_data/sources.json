@@ -3028,7 +3028,7 @@
  },
  "author-correction-on-the-conversational": {
   "title": "Author Correction: On the conversational persuasiveness of GPT-4",
-  "url": "https://www.researchgate.net/publication/413935388_Author_Correction_On_the_conversational_persuasiveness_of_GPT-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683042/",
   "type": "academique",
   "origin": [
    "d3"
@@ -3052,7 +3052,7 @@
  },
  "on-the-conversational-persuasiveness-of-gpt": {
   "title": "On the conversational persuasiveness of GPT-4",
-  "url": "https://www.researchgate.net/publication/391876864_On_the_conversational_persuasiveness_of_GPT-4",
+  "url": "https://www.nature.com/articles/s41562-025-02194-6",
   "type": "academique",
   "origin": [
    "d3"
@@ -6310,6 +6310,230 @@
   "title": "Subscriptions and external links help drive resentful users to alternative and extremist YouTube channels (Chen et al., Science Advances, 2023)",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468121",
   "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "commons-roumanie": {
+  "title": "Romania: Presidential election and 2025 re-run (House of Commons Library, CBP-10355)",
+  "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10355/CBP-10355.pdf",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "commission-tiktok-roumanie": {
+  "title": "La Commission ouvre une procédure contre TikTok au titre du DSA sur les risques électoraux (IP/24/6487, 17 décembre 2024)",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6487/IP_24_6487_EN.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "tiktok-roumanie-enquete": {
+  "title": "European Commission still investigating TikTok over Romania's cancelled 2024 elections (Romania Insider, 2026)",
+  "url": "https://www.romania-insider.com/european-commission-investigating-tiktok-romania-cancelled-2024-elections",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "pnl-tiktok": {
+  "title": "Romanian centre-right party's TikTok campaign used for far-right win: report (Euronews, 23 décembre 2024)",
+  "url": "https://www.euronews.com/2024/12/23/romanian-centre-right-partys-tiktok-campaign-used-for-far-right-win-report",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "osw-dan-2025": {
+  "title": "Pro-European mayor of Bucharest elected as Romania's new president (OSW, 19 mai 2025)",
+  "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-05-19/pro-european-mayor-bucharest-elected-romanias-new-president?page=0",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "georgescu-inculpation": {
+  "title": "Former Romanian far-right presidential candidate faces trial over coup plot (Courthouse News, 17 septembre 2025)",
+  "url": "https://www.courthousenews.com/former-romanian-far-right-presidential-candidate-faces-trial-over-coup-plot/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "georgescu-haute-cour": {
+  "title": "Romania's High Court clears trial of far-right ex-candidate Georgescu and mercenary leader Potra (Romania Insider, août 2026)",
+  "url": "https://www.romania-insider.com/ro-high-court-clears-trial-georgescu-potra-aug-2026",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "rosenhan-scull-2023": {
+  "title": "Rosenhan revisited: successful scientific fraud (Scull, History of Psychiatry, 2023)",
+  "url": "https://doi.org/10.1177/0957154X221150878",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "cochran-2014": {
+  "title": "Proposed declassification of disease categories related to sexual orientation in the ICD-11 (Cochran et al., 2014)",
+  "url": "https://focus.psychiatryonline.org/doi/10.1176/appi.focus.18303",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "chambre-3721-texte": {
+  "title": "Projet de loi relatif à la mesure d’observation protectrice, texte adopté (Chambre, DOC 55 3721/010, 2024)",
+  "url": "https://www.lachambre.be/FLWB/PDF/55/3721/55K3721010.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "garcia-discours-mtsu": {
+  "title": "In lawsuit over teen's death, judge rejects arguments that AI chatbots have free speech rights (First Amendment Encyclopedia, 2025)",
+  "url": "https://firstamendment.mtsu.edu/post/in-lawsuit-over-teens-death-judge-rejects-arguments-that-ai-chatbots-have-free-speech-rights/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "foucault-homo-oeconomicus-1979": {
+  "title": "Foucault, « eminently governable » : l'homo œconomicus dans la leçon du 28 mars 1979 (Economic Sociology & Political Economy, 2020)",
+  "url": "https://economicsociology.org/2020/11/18/foucault-neoliberalism-redefined-homo-economicus/",
+  "type": "secondaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "mkultra-wp": {
+  "title": "Projet MK-Ultra (Wikipédia)",
+  "url": "https://fr.wikipedia.org/wiki/Projet_MK-Ultra",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "jachimowicz-2019": {
+  "title": "When and Why Defaults Influence Decisions: A Meta-Analysis of Default Effects (Jachimowicz et al., Behavioural Public Policy, 2019)",
+  "url": "https://business.columbia.edu/faculty/research/when-and-why-defaults-influence-decisions-meta-analysis-default-effects",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "carro-2024": {
+  "title": "Flattering to Deceive: The Impact of Sycophantic Behavior on User Trust in Large Language Models (Carro, 2024)",
+  "url": "https://arxiv.org/html/2412.02802v1",
+  "type": "academique",
+  "origin": [
+   "r"
+  ]
+ },
+ "gpt4o-venturebeat": {
+  "title": "OpenAI rolls back ChatGPT's sycophancy and explains what went wrong (VentureBeat, 2025)",
+  "url": "https://venturebeat.com/ai/openai-rolls-back-chatgpts-sycophancy-and-explains-what-went-wrong",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "tiktok-techcrunch-2026": {
+  "title": "TikTok fined $2B by EU over harmful impact of its addictive design (TechCrunch, 17 décembre 2026)",
+  "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "xcheck-cnbc": {
+  "title": "Facebook shields millions of VIP users from moderation protocols (CNBC, 13 septembre 2021)",
+  "url": "https://www.cnbc.com/2021/09/13/facebook-shields-millions-of-vip-users-from-moderation-protocols.html",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "ftc-cerebral": {
+  "title": "Proposed FTC Order will Prohibit Telehealth Firm Cerebral from Using or Disclosing Sensitive Data for Advertising (FTC, avril 2024)",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2024/04/proposed-ftc-order-will-prohibit-telehealth-firm-cerebral-using-or-disclosing-sensitive-data",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "royaume-uni-16": {
+  "title": "UK government to ban social media for under-16s (NSPCC Learning, décembre 2026)",
+  "url": "https://learning.nspcc.org.uk/news/2026/december/social-media-ban",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "italie-15": {
+  "title": "Social e minori, via libera del Senato alla stretta (Lo Speciale, 18 décembre 2026)",
+  "url": "https://www.lospecialegiornale.it/2026/12/18/social-e-minori-via-libera-del-senato-alla-stretta-stop-agli-under-13-ma-servira-attendere-almeno-il-2028/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "autriche-gel": {
+  "title": "Social-Media-Verbot unter 14 : EU Kids Act bringt Aufschub (News, 31 octobre 2026)",
+  "url": "https://www.news.at/medien/social-media-verbot-unter-14-oesterreich-eu-kids-act-aufschub",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "gel-lois-nationales": {
+  "title": "Réseaux sociaux interdits aux mineurs : Bruxelles demande aux pays européens d'attendre encore un an (Clubic, 30 octobre 2026)",
+  "url": "https://www.clubic.com/actualite-636688-reseaux-sociaux-interdits-aux-mineurs-bruxelles-demande-aux-pays-europeens-d-attendre-encore-un-an.html",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "turquie-15": {
+  "title": "Turkey's social media ban for under-15s starts on 1 November (The Next Web, 2026)",
+  "url": "https://thenextweb.com/news/turkey-social-media-ban-under-15-november",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "malaisie-16": {
+  "title": "Malaysia's under-16 social media ban goes into effect on June 1 (Engadget, 2026)",
+  "url": "https://www.engadget.com/2179225/malaysia-under-16-social-media-ban-june-1/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "lois-age-wp": {
+  "title": "Social media age verification laws by country (Wikipedia)",
+  "url": "https://en.wikipedia.org/wiki/Social_media_age_verification_laws_by_country",
+  "type": "reference",
+  "origin": [
+   "r"
+  ]
+ },
+ "flandre-13-avant-projet": {
+  "title": "Vlaanderen zet volgende stap naar minimumleeftijd van 13 jaar (N-VA, 1er juillet 2026)",
+  "url": "https://www.n-va.be/nieuws/vlaanderen-zet-volgende-stap-naar-minimumleeftijd-van-13-jaar-voor-schadelijke-sociale-media",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "danning-fire": {
+  "title": "Research casts more doubt on assumption that hate speech causes violence (FIRE, 2018, sur l'article de Gordon Danning dans Civil Wars)",
+  "url": "https://www.fire.org/news/research-casts-more-doubt-assumption-hate-speech-causes-violence",
+  "type": "secondaire",
   "origin": [
    "r"
   ]

@@ -78,7 +78,7 @@
     "/matieres/ages-et-mineurs/",
     "/droit/"
    ],
-   "etat": "Seuil flamand de 13 ans annoncé en avril 2026 ; aucun texte adopté trouvé.",
+   "etat": "Avant-projet de décret flamand approuvé une seconde fois le 1er juillet 2026. La Commission demande depuis le 29 octobre un report de douze mois des lois nationales.",
    "echeance": null,
    "attendu": "Décret flamand ou loi fédérale.",
    "officiel": [
@@ -86,7 +86,7 @@
     "https://www.ejustice.just.fgov.be/"
    ],
    "recherche": "Vlaanderen decreet sociale media 13 jaar Van Achter",
-   "verifie": null
+   "verifie": "2026-12-31"
   },
   {
    "id": "tiktok-dsa",
@@ -203,7 +203,7 @@
     "/matieres/ia-persuasive/",
     "/droit/"
    ],
-   "etat": "Vente de l'application et licence à Disney autorisées les 16 et 17 décembre 2026.",
+   "etat": "Licence à Disney conclue le 18 décembre 2026. Vente de l'application autorisée (ordonnance du 22 décembre), clôture attendue vers le 31 décembre.",
    "echeance": null,
    "attendu": "Clôture de la vente ; accord des utilisateurs pour leurs conversations ; nouvelles plaintes.",
    "officiel": [
@@ -291,6 +291,22 @@
    "verifie": "2026-12-31"
   },
   {
+   "id": "age-monde",
+   "sujet": "Lois sur l'âge dans les autres pays",
+   "pages": [
+    "/matieres/ages-et-mineurs/",
+    "/droit/"
+   ],
+   "etat": "Royaume-Uni : règlement déposé, effet au 26 mai 2027. Italie : loi votée le 17 décembre 2026. Autriche : projet gelé par la Commission. Turquie et Malaisie : en vigueur.",
+   "echeance": "2027-05-26",
+   "attendu": "Liste de l'Ofcom (7 mai 2027), promulgation italienne, comptes existants en Turquie (31 mars 2027), textes danois, espagnol et slovène.",
+   "officiel": [
+    "https://www.gov.uk/"
+   ],
+   "recherche": "social media minimum age laws by country status",
+   "verifie": "2026-12-31"
+  },
+  {
    "id": "australie",
    "sujet": "Australie : seuil de 16 ans, bilans et sanctions",
    "pages": [
@@ -304,7 +320,7 @@
     "https://www.esafety.gov.au/"
    ],
    "recherche": "eSafety social media minimum age penalty evaluation",
-   "verifie": null
+   "verifie": "2026-12-31"
   }
  ]
 }

@@ -7,6 +7,7 @@ voir: [/matieres/sante-mentale-adolescents/, /matieres/droit-europeen/, /angles-
 ---
 ::: essentiel
 - En Australie, les enfants de 10 à 15 ans qui ont un **compte** sont moins nombreux. Ceux qui **utilisent** les plateformes, presque autant qu'avant.
+- Le Royaume-Uni, l'Italie et la Turquie ont suivi l'Australie en 2026. La Commission européenne demande aux autres États d'attendre le règlement commun.
 - La France a vu son interdiction générale censurée en août 2026, puis un texte plus ciblé autorisé par Bruxelles en décembre.
 - Le débat oppose deux cibles : la **personne** (son âge) et la **machine** (sa conception). La seconde protège aussi les adultes.
 :::
@@ -71,6 +72,8 @@ Le [KIDS Act](/matieres/droit-europeen/), proposé en septembre 2026, prévoit a
 
 L'intérêt du texte est de mêler les deux cibles. Son défaut est symétrique : si le défilement infini est dangereux à 14 ans, pourquoi redevient-il un simple choix à 18 ans ?
 
+En attendant ce règlement, la Commission freine les États. Le 29 octobre 2026, elle a allongé de douze mois le délai pendant lequel l'Autriche ne peut pas adopter sa propre loi. Les projets italien, slovène et belge risquaient le même report.[@gel-lois-nationales; @autriche-gel] La Grèce, qui avait notifié plus tôt, y échappe. L'Italie a voté malgré tout.[@italie-15]
+
 ## Belgique : l'école plutôt que l'âge
 
 ::: belgique
@@ -81,7 +84,7 @@ Aucune interdiction nationale n'existait à fin 2026. Les trois Communautés ont
 - **Communauté germanophone** : interdiction en cours et en récréation, selon des modalités propres à chaque école.
 :::
 
-La Flandre a aussi annoncé en avril 2026 un seuil de 13 ans, avec une liste officielle de réseaux.[@flandre-13] Child Focus et le Conseil supérieur de l'éducation aux médias expriment des réserves.[@how-would-belgium-enforce-a-social-media] L'école sans téléphone a un mérite rare, elle n'exige aucun fichier. Sa limite est horaire : elle s'arrête quand commence l'essentiel de l'usage.
+La Flandre a aussi annoncé en avril 2026 un seuil de 13 ans, avec une liste officielle de réseaux.[@flandre-13] Le gouvernement flamand a approuvé l'avant-projet de décret une seconde fois en juillet,[@flandre-13-avant-projet] puis le délai imposé par Bruxelles l'a rendu incertain.[@gel-lois-nationales] Child Focus et le Conseil supérieur de l'éducation aux médias expriment des réserves.[@how-would-belgium-enforce-a-social-media] L'école sans téléphone a un mérite rare, elle n'exige aucun fichier. Sa limite est horaire : elle s'arrête quand commence l'essentiel de l'usage.
 
 ## Dans le monde
 
@@ -91,12 +94,16 @@ La Flandre a aussi annoncé en avril 2026 un seuil de 13 ans, avec une liste off
 | Brésil | En vigueur depuis le 17 mars 2026 | Avant 16 ans, compte lié à un parent ; amendes jusqu'à 10 % du chiffre d'affaires local ; défilement infini interdit[@bresil-eca; @from-australia-to-europe-countries-move-to] |
 | Grèce | Loi 5350/2026, en vigueur au 1er janvier 2027 | Interdit aux enfants nés en 2013 ou après, même avec l'accord des parents ; jusqu'à 6 % du chiffre d'affaires mondial ; application *Kids Wallet*[@grece-5350] |
 | France | Projet de loi présenté le 17 décembre 2026 | Interdit avant 15 ans sur les réseaux risqués, dès 13 ans avec accord parental[@projet-mineurs-france] |
-| Portugal, Italie, Allemagne | Voté ou en vigueur | Accord parental entre 13 et 16 ans (Portugal, Allemagne), avant 14 ans (Italie)[@from-australia-to-europe-countries-move-to] |
-| Espagne, Autriche | Annoncé | 16 ans et 14 ans[@from-australia-to-europe-countries-move-to] |
-| Danemark, Pologne, Slovénie | Projets | 15 ans, avec exception dès 13 ans au Danemark[@from-australia-to-europe-countries-move-to] |
+| Royaume-Uni | Décidé en juin 2026, règlement déposé le 8 décembre, effet prévu le 26 mai 2027 | Pas de réseaux avant 16 ans ; liste des services publiée par l'Ofcom[@royaume-uni-16] |
+| Italie | Loi votée le 17 décembre 2026, à promulguer ; effet pas avant 2028 | Interdit avant 13 ans, compte lié à un parent à 13 et 14 ans, autonomie à 15 ans[@italie-15] |
+| Turquie | En vigueur depuis le 1er novembre 2026 pour les nouveaux comptes, au 31 mars 2027 pour les autres | 15 ans[@turquie-15; @lois-age-wp] |
+| Malaisie, Indonésie | En vigueur depuis juin et mars 2026 | 16 ans[@malaisie-16; @lois-age-wp] |
+| Autriche | Projet gelé par la Commission jusqu'à la fin de juillet 2027 au moins | 14 ans[@autriche-gel] |
+| Danemark, Espagne, Pologne, Slovénie | Projets | 15 ans, avec exception dès 13 ans au Danemark ; 16 ans en Espagne[@lois-age-wp; @from-australia-to-europe-countries-move-to] |
+| Portugal | Texte approuvé en février 2026, pas encore appliqué | Accord parental entre 13 et 16 ans[@from-australia-to-europe-countries-move-to; @lois-age-wp] |
 | Canada | Projet de loi C-34 (juin 2026) | 16 ans, avec exemptions[@canada-c34] |
-| Norvège, Royaume-Uni | Projet et débat | 15 ans en Norvège, 16 ans à l'étude au Royaume-Uni[@from-australia-to-europe-countries-move-to] |
-| Inde (Karnataka), Indonésie, Malaisie | Adopté ou annoncé | 16 ans[@from-australia-to-europe-countries-move-to] |
+| Norvège | Projet | 15 ans[@from-australia-to-europe-countries-move-to; @lois-age-wp] |
+| Inde (Karnataka) | Annoncé en mars 2026 | 16 ans[@from-australia-to-europe-countries-move-to] |
 | Corée du Sud | Interdiction écartée | Téléphones interdits en classe depuis mars 2026[@australia-s-social-media-ban-is-now-in] |
 | Chine | En vigueur | « Mode mineur » gradué, au niveau de l'appareil[@from-australia-to-europe-countries-move-to] |
 

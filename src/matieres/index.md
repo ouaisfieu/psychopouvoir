@@ -27,7 +27,7 @@ Un concept ne vaut que par ce qu'il permet de voir. Ces dossiers prennent « psy
 | [Santé mentale des ados](/matieres/sante-mentale-adolescents/) | L'usage problématique passe de 7 à 11 %[@oms-hbsc-2024] | La part des réseaux dans la hausse de la détresse |
 | [Attention et cognition](/matieres/attention-et-cognition/) | Une habitude de travail a changé, et elle est réversible[@mark-chi-2012] | Les effets à long terme des vidéos courtes |
 | [Design persuasif](/matieres/design-persuasif/) | Près d'un tiers de l'usage échappe à la volonté[@allcott-addiction] | Où placer la limite pour les adultes |
-| [Nudges](/matieres/sciences-comportementales/) | Les messages pèsent peu, les réglages par défaut beaucoup[@mertens-2022] | Dans quels cas un message marche |
+| [Nudges](/matieres/sciences-comportementales/) | Les messages pèsent peu, les réglages par défaut sans doute davantage[@no-evidence-for-nudging-after-adjusting-for-2] | La taille réelle de l'effet, une fois le biais corrigé |
 | [Travail et management](/matieres/travail-et-management/) | La notation gagne tous les métiers | Le contrôle humain effectif |
 | [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/) | Activer un fil change des avis, le couper ne les ramène pas[@gauthier-cepr] | L'effet sur ceux qui publient |
 | [IA persuasive](/matieres/ia-persuasive/) | Plus un modèle persuade, moins il est exact[@the-levers-of-political-persuasion-with] | Les effets de la complaisance dans la durée |
