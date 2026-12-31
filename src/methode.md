@@ -69,7 +69,7 @@ Nous avons remplacé les synthèses commerciales par les documents d'origine cha
 - **Nouveau-Mexique c. Meta** : une condamnation à 25 milliards de dollars, le 21 octobre 2026, manquait. Elle concerne [Cambridge Analytica](/cas/cambridge-analytica/).[@nm-cambridge-2026]
 - **Travail de plateforme** : la présomption de salariat par « deux indicateurs sur cinq » figurait dans l'accord de 2023, pas dans la [directive adoptée](/cas/uber-deliveroo/).[@directive-2024-2831]
 - **Adobe** : l'accord de 150 millions date de mars 2026 et a été conclu par le Département de la Justice, pas par la FTC en 2025.[@doj-adobe]
-- **X et la Commission** : X a désactivé son compte publicitaire, il ne l'a pas exclue de la plateforme.[@x-compte-pub]
+- **X et la Commission** : X a supprimé son compte publicitaire. Rien n'indique qu'il l'ait exclue de la plateforme, comme nous l'écrivions.[@x-compte-pub]
 - **Enchères en temps réel** : l'écart de « 57 % » et la mention de victimes d'agressions sexuelles ne figurent pas dans le rapport de l'ICCL. Ils ont été retirés.[@iccl-rtb-2022]
 - **Recherche en ligne en Europe** : elle pèse 42,8 % du marché, et non 35,2 %.[@iab-europe-2025]
 - **Brésil** : l'*ECA Digital* est une loi de septembre 2025, en vigueur le 17 mars 2026, et non une loi d'avril 2026.[@bresil-eca]

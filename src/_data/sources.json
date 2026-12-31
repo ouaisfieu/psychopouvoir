@@ -2074,7 +2074,7 @@
  },
  "plaine-commune-contributive-learning": {
   "title": "Plaine commune, contributive learning territory - Maël Montévil",
-  "url": "https://montevil.org/publications/chapters/2023-montevil-stiegler-memory-future/",
+  "url": "https://ens.hal.science/hal-03908038",
   "type": "academique",
   "origin": [
    "d2"
@@ -4404,7 +4404,7 @@
  },
  "wpp-dec-2025": {
   "title": "This Year Next Year, décembre 2025 (WPP Media)",
-  "url": "https://www.wppmedia.com/thought-leadership/research-business-intelligence/This-Year-Next-Year-December-2025",
+  "url": "https://nordics.wppmedia.com/de/news/report-this-year-next-year-december-2025",
   "type": "primaire",
   "origin": [
    "r"
@@ -4435,8 +4435,8 @@
   ]
  },
  "magna-2025": {
-  "title": "Global Ad Forecast, mise à jour de juin 2025 (MAGNA)",
-  "url": "https://magnaglobal.com/?p=9255",
+  "title": "Advertising proves resilient amidst economic uncertainty (MAGNA et IPG Mediabrands, juin 2025)",
+  "url": "https://www.thedrum.com/profile/ipgmediabrands/article/advertising-proves-resilient-amidst-economic-uncertainty",
   "type": "primaire",
   "origin": [
    "r"
@@ -5379,9 +5379,9 @@
   ]
  },
  "pegi-2026": {
-  "title": "PEGI briefing, juin 2026 (Better Internet for Kids, Commission européenne)",
-  "url": "https://better-internet-for-kids.europa.eu/sites/default/files/2026-06/PEGI%20briefing%2025-06.pdf",
-  "type": "primaire",
+  "title": "PEGI ratings will be age-restricted if games contain loot boxes (Engadget, 2026)",
+  "url": "https://www.engadget.com/gaming/pegi-ratings-for-game-releases-in-europe-will-be-age-restricted-if-they-contain-loot-boxes-184325819.html",
+  "type": "presse",
   "origin": [
    "r"
   ]

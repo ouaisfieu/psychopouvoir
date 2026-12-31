@@ -41,6 +41,11 @@ async function controler(s) {
     await new Promise((f) => setTimeout(f, 2000));
   }
   if (r.erreur === "ENOTFOUND") r.etat = "mort";
+  // Certains sites répondent 404 aux robots pour toutes leurs pages : si l'accueil fait de même, on ne peut pas conclure.
+  if (r.statut === 404) {
+    const accueil = await essai(new URL("/", s.url).href).catch(() => null);
+    if (accueil?.statut === 404) r.etat = "bloqué";
+  }
   resultats.push({ cle: s.cle, url: s.url, ...r });
 }
 
