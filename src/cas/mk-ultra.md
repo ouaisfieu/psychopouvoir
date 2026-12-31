@@ -2,7 +2,7 @@
 title: "MK-Ultra"
 nav: "MK-Ultra"
 annee: 1953
-periode: "1953-1964"
+periode: "1953-1964, puis MK-Search jusqu'en 1972"
 categorie: "État et recherche"
 acteur: "CIA"
 mecanisme: "Drogues, hypnose, privation, sujets non informés"
@@ -10,7 +10,7 @@ cible: "Détenus, patients, passants, agents"
 modele: "Recherche secrète d'État"
 effet: "Aucune maîtrise des esprits ; dommages humains avérés"
 preuve: etabli
-chapo: "Onze ans de recherche secrète sur la modification du comportement. Le résultat scientifique est presque nul, les victimes sont réelles, et l'échec lui-même a laissé une doctrine."
+chapo: "Près de vingt ans de recherche secrète sur la modification du comportement. Le résultat scientifique est presque nul, les victimes sont réelles, et l'échec lui-même a laissé une doctrine."
 voir: [/angles-morts/interrogatoire/, /angles-morts/psychiatrie/, /idees-recues/]
 ---
 ::: essentiel
@@ -21,12 +21,14 @@ voir: [/angles-morts/interrogatoire/, /angles-morts/psychiatrie/, /idees-recues/
 
 ## Les faits
 
-L'audition du Sénat de 1977 établit l'ampleur du programme, autorisé en 1953 :[@senat-mkultra]
+L'audition du Sénat de 1977 établit l'ampleur du programme, autorisé en 1953 et mené sous ce nom jusqu'en 1964 :[@senat-mkultra]
 
 - 149 sous-projets, et 33 autres liés ;
 - 80 institutions, dont 44 universités, 15 entreprises, 12 hôpitaux et 3 prisons ;
 - 185 chercheurs extérieurs au gouvernement ;
 - au moins 6 sous-projets avec des sujets **non informés**.
+
+Le programme ne s'est pas arrêté là. Réduit et rebaptisé MK-Search en 1964, il s'est poursuivi jusqu'à la décision d'arrêt de juillet 1972.[@mkultra-wp]
 
 Frank Olson, employé civil de l'armée, meurt en novembre 1953 après avoir reçu du LSD à son insu.[@senat-mkultra] D'autres essais ont lieu au pénitencier d'Atlanta, dans un hôpital pour toxicomanes du Kentucky et dans des appartements surveillés de San Francisco et de New York.[@nsa-mkultra-2024; @senat-mkultra]
 

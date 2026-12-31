@@ -8,9 +8,9 @@ acteur: "Amazon, Epic Games, Adobe, X et autres"
 mecanisme: "Cases pré-cochées, résiliation entravée, culpabilisation"
 cible: "Consommateurs"
 modele: "Abonnements, achats"
-effet: "Accords et amendes ; aucun doute sur la pratique"
+effet: "Accords et amendes ; pratiques documentées par les autorités"
 preuve: etabli
-chapo: "S'abonner en un clic, se désabonner au bout d'un labyrinthe. C'est le seul chapitre du psychopouvoir où tout est prouvé, chiffré et puni. Il vaut la peine de comprendre pourquoi."
+chapo: "S'abonner en un clic, se désabonner au bout d'un labyrinthe. C'est le chapitre du psychopouvoir le mieux documenté, chiffré et sanctionné. Il vaut la peine de comprendre pourquoi."
 voir: [/matieres/design-persuasif/, /cas/loot-boxes/, /matieres/droit-europeen/]
 ---
 ::: essentiel
@@ -37,10 +37,10 @@ Un test simple les distingue d'un graphisme maladroit. Une maladresse se trompe 
 | Vonage[@ftc-vonage] | novembre 2022 | 100 M$ | Résiliation entravée |
 | Publishers Clearing House[@ftc-pch] | juin 2023 | 18,5 M$ | Laisser croire qu'il fallait acheter pour gagner |
 | ABCmouse[@ftc-abcmouse] | 2020 | 10 M$ | Renouvellement mal signalé |
-| Cerebral[@dark-pattern-fines-2026-3-31b-across-8-ftc] | 2024 | 7 M$ | Non détaillé dans notre source |
+| Cerebral[@ftc-cerebral] | avril 2024 | 7 M$ | Résiliation entravée ; données de santé transmises à des fins publicitaires |
 | Credit Karma[@ftc-credit-karma] | septembre 2022 | 3 M$ | Fausses offres « pré-approuvées » |
 
-Le total vient d'un recensement privé.[@dark-pattern-fines-2026-3-31b-across-8-ftc] Il impressionne moins quand on l'ouvre. Amazon et Epic pèsent 91 % de la somme, et la moitié des affaires restent sous vingt millions. Hors quelques géants, le risque est **supportable**.
+Ce sont des **accords**, pas des jugements : l'entreprise paie et change ses pratiques, sans qu'un tribunal ait tranché les faits. Le total vient d'un recensement privé.[@dark-pattern-fines-2026-3-31b-across-8-ftc] Il impressionne moins quand on l'ouvre. Amazon et Epic pèsent 91 % de la somme, et la moitié des affaires restent sous vingt millions. Hors quelques géants, le risque est **supportable**.
 
 ## Pourquoi la preuve est si facile
 

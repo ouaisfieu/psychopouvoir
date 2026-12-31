@@ -55,5 +55,5 @@ Dubal va plus loin. Elle propose d'**interdire** le salaire individualisé par a
 Le [cas Uber et Deliveroo](/cas/uber-deliveroo/) détaille la directive et les doubles notations.
 
 ::: nuance
-**Et en Belgique ?** Une loi du 3 octobre 2022 contient déjà une présomption de salariat pour les plateformes. Pour la directive, le ministre de l'Emploi disait le 15 juillet 2026 que la transposition était en cours et n'irait pas au-delà des obligations européennes.[@chambre-plateformes-2026] Le délai a expiré le 2 décembre. Au 31 décembre 2026, nous n'avons trouvé aucune loi de transposition.
+**Et en Belgique ?** Une loi du 3 octobre 2022 contient déjà une présomption de salariat pour les plateformes. Pour la directive, le ministre de l'Emploi disait le 15 juillet 2026 que la transposition était en cours et n'irait pas au-delà des obligations européennes.[@chambre-plateformes-2026] Le délai a expiré le 2 décembre. Au 31 décembre 2026, nous n'avons trouvé aucune loi de transposition. La même loi de 2022 oblige les plateformes à assurer leurs indépendants contre les accidents du travail. Cette obligation, attendue pour janvier 2026, est **reportée au 1er janvier 2028** : selon le ministre de l'Économie, la loi est trop imprécise pour que le produit d'assurance existe.[@chambre-plateformes-2026]
 :::

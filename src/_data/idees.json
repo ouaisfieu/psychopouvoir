@@ -48,7 +48,7 @@
   "enonce": "« Les nudges permettent de piloter les foules. »",
   "statut": "refute",
   "texte": "Après correction du biais de publication, aucune preuve d’un effet moyen ne subsiste.[@no-evidence-for-nudging-after-adjusting-for]",
-  "nuance": "Les options par défaut et les obstacles à la sortie, eux, pèsent réellement.[@mertens-2022]",
+  "nuance": "Les options par défaut résistent mieux que les messages, mais leur effet moyen devient lui aussi incertain après correction.[@no-evidence-for-nudging-after-adjusting-for-2]",
   "lien": "/matieres/sciences-comportementales/"
  },
  {
@@ -76,7 +76,7 @@
  {
   "enonce": "« La CIA a su contrôler les esprits. »",
   "statut": "refute",
-  "texte": "MK-Ultra a duré onze ans. L’Agence elle-même reconnaissait que ces essais avaient peu de sens scientifique.[@senat-mkultra]",
+  "texte": "MK-Ultra a duré onze ans, puis s’est prolongé sous un autre nom jusqu’en 1972. L’Agence elle-même reconnaissait que ces essais avaient peu de sens scientifique.[@senat-mkultra]",
   "nuance": "Les expériences sur des personnes non informées, elles, sont prouvées.",
   "lien": "/cas/mk-ultra/"
  },

@@ -52,11 +52,11 @@ Ces textes ont un point commun : ils nomment un responsable à portée de main. 
 
 ## L'âge : une question sans réponse nationale
 
-En juillet 2026, aucune loi n'était adoptée. Les positions allaient de 13 à 15 ans, et Child Focus comme le CSEM restaient critiques d'une interdiction.[@how-would-belgium-enforce-a-social-media] La Flandre a annoncé un seuil de 13 ans.[@flandre-13] Après la proposition de KIDS Act en septembre, la ministre flamande des Médias Cieltje Van Achter s'est dite « prudemment optimiste », tout en s'interrogeant sur la vérification d'âge et la vie privée.[@bt-kids-act]
+En juillet 2026, aucune loi n'était adoptée. Les positions allaient de 13 à 15 ans, et Child Focus comme le CSEM restaient critiques d'une interdiction.[@how-would-belgium-enforce-a-social-media] La Flandre a annoncé un seuil de 13 ans[@flandre-13] et approuvé un avant-projet de décret en juillet.[@flandre-13-avant-projet] Depuis la fin d'octobre, la Commission européenne demande toutefois aux États de reporter leurs propres textes d'un an, et la Belgique est citée parmi les pays concernés.[@gel-lois-nationales] Après la proposition de KIDS Act en septembre, la ministre flamande des Médias Cieltje Van Achter s'est dite « prudemment optimiste », tout en s'interrogeant sur la vérification d'âge et la vie privée.[@bt-kids-act]
 
 ## Le renseignement, plus prudent que les discours
 
-Dans son rapport 2025, la Sûreté de l'État décrit la désinformation russe autour du dossier Euroclear, l'affaire *Voice of Europe*, le recrutement d'agents « jetables » en ligne et l'usage de l'IA. Elle insiste sur un point : ces opérations **amplifient des clivages existants**.[@vsse-2025] C'est une bonne règle de méthode. Un service chargé de trouver des ennemis rappelle qu'ils ne fabriquent pas nos désaccords.
+Dans son rapport 2025, la Sûreté de l'État décrit la désinformation russe autour du dossier Euroclear, l'affaire *Voice of Europe*, le recrutement d'agents « jetables » en ligne et l'usage de l'IA. Elle insiste sur un point : les acteurs prorusses « exploitent de manière opportuniste des **clivages existants** ».[@vsse-2025] C'est une bonne règle de méthode. Un service chargé de trouver des ennemis rappelle qu'ils ne fabriquent pas nos désaccords.
 
 ## Ce que nous demanderions
 

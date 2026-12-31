@@ -49,7 +49,7 @@ Le dernier cas met le concept en difficulté. Ce pouvoir **ne s'adresse pas** à
 | --- | --- | --- | --- |
 | Relations publiques | Des mises en scène réussies | L'ampleur de l'effet, racontée par leurs auteurs | [Bernays](/cas/bernays/) |
 | Design persuasif | L'usage est prolongé au-delà de ce qu'on souhaite | Le lien direct entre temps passé et dommage | [TikTok](/cas/tiktok/) |
-| Coup de pouce | Les réglages par défaut pèsent | Un effet moyen des messages | [Nudges](/matieres/sciences-comportementales/) |
+| Coup de pouce | Les réglages par défaut résistent mieux que les messages | Un effet moyen, une fois le biais de publication corrigé | [Nudges](/matieres/sciences-comportementales/) |
 | Profilage psychologique | Des données prises illicitement | Un effet électoral | [Cambridge Analytica](/cas/cambridge-analytica/) |
 | Recommandation | Elle change le voisinage et l'offre | Qu'elle cause seule la polarisation | [Algorithmes](/matieres/algorithmes-et-polarisation/) |
 | IA conversationnelle | Elle persuade, et flatte | Que connaître votre profil l'aide | [IA persuasive](/matieres/ia-persuasive/) |
@@ -57,6 +57,6 @@ Le dernier cas met le concept en difficulté. Ce pouvoir **ne s'adresse pas** à
 
 ## Ce que cela change
 
-Une régularité se dégage. **La célébrité d'un mécanisme est inverse à sa preuve.** On a fait des films sur le subliminal et le profilage psychologique, dont on ne sait presque rien démontrer. Une case cochée d'avance ferait un mauvais film.
+Une régularité se dégage. **Les mécanismes les plus célèbres sont souvent les moins prouvés.** On a fait des films sur le subliminal et le profilage psychologique, dont on ne sait presque rien démontrer. Une case cochée d'avance ferait un mauvais film.
 
-L'explication n'est pas mystérieuse. Un message a un auteur, une intention, une victime : c'est une histoire. Un réglage n'a rien de tout cela. Il est donc plus efficace et moins racontable. Une critique qui cherche des manipulateurs passera à côté de la plupart des commandes.
+L'explication n'est pas mystérieuse. Un message a un auteur, une intention, une victime : c'est une histoire. Un réglage n'a rien de tout cela. Il est moins racontable, et souvent plus efficace. Une critique qui cherche des manipulateurs passera à côté de la plupart des commandes.

@@ -17,11 +17,13 @@ Pendant la présidentielle américaine, du 24 septembre au 23 décembre 2020, de
 
 | Ce qu'on change | Ce qui change dans le fil | Ce qui change dans les opinions |
 | --- | --- | --- |
-| Fil chronologique au lieu du fil algorithmique | Temps passé en net recul ; contenus incivils sur Facebook −43 % | Rien de mesurable |
-| Suppression des repartages | Actualité politique : plus de −50 % ; sources peu fiables −30,6 % | Rien de mesurable |
+| Fil chronologique au lieu du fil algorithmique | Temps passé en net recul ; sur Facebook, contenus incivils −43 %, mais sources peu fiables **+69 %** et politique +15 % | Rien de mesurable |
+| Suppression des repartages | Actualité politique : plus de −50 % ; sources peu fiables −30,6 % | Rien de mesurable, mais une moins bonne connaissance de l'actualité |
 | Moins de contenus de son propre camp | Moins de messages de sources politiquement proches | Rien de mesurable |
 
-Les chiffres d'exposition viennent de la même campagne.[@first-findings-from-us-2020-facebook] Beaucoup de commentateurs en ont conclu que l'algorithme était innocent. C'est aller trop vite, pour trois raisons.
+Les chiffres d'exposition viennent de la même campagne.[@first-findings-from-us-2020-facebook] La première ligne mérite qu'on s'y arrête : sans algorithme, le fil était plus poli et **moins fiable**. Le retour à l'ordre chronologique n'est donc pas un remède simple.
+
+Beaucoup de commentateurs en ont conclu que l'algorithme était innocent. C'est aller trop vite, pour trois raisons.
 
 **L'algorithme testé n'était pas l'ordinaire.** En septembre 2024, une équipe conduite par Bagchi et Grabowicz montre dans *Science* que Meta avait déployé 63 mesures d'urgence pendant l'expérience, pour freiner les fausses informations électorales. L'article ne le disait pas.[@social-media-algorithms-can-curb] On a comparé le fil chronologique à un fil exceptionnellement **surveillé**.
 

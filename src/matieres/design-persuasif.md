@@ -13,7 +13,7 @@ voir: [/cas/tiktok/, /cas/dark-patterns/, /angles-morts/jeux-d-argent/, /matiere
 
 ## Une généalogie
 
-En 2003, B.J. Fogg, chercheur à Stanford, nomme « captologie » l'étude des ordinateurs comme technologies persuasives. Il y décrit l'effet tunnel, la preuve sociale et les programmes de récompense.[@fogg-2002] En 2014, Nir Eyal en fait un manuel de produit, *Hooked* : déclencheur, action, récompense variable, investissement.[@eyal-hooked]
+B.J. Fogg, chercheur à Stanford, appelle « captologie » l'étude des ordinateurs comme technologies persuasives. Son livre de 2003 décrit l'effet tunnel, la preuve sociale et les programmes de récompense.[@fogg-2002] En 2014, Nir Eyal en fait un manuel de produit, *Hooked* : déclencheur, action, récompense variable, investissement.[@eyal-hooked]
 
 Entre les deux, l'anthropologue Natasha Dow Schüll a passé des années auprès des machines à sous de Las Vegas. Elle décrit la « **zone** », un état où l'on ne joue plus pour gagner mais pour continuer.[@schull-2012] Le détail change la compréhension de l'attrait : le joueur n'est pas excité, il est absent.
 

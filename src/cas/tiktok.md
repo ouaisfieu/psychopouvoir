@@ -49,7 +49,7 @@ Toutes ces données sont celles de la Commission, telles que la presse les rappo
 
 La plus intéressante est la quatrième. Elle ne mesure pas un temps, mais un **écart** entre ce que l'on voulait faire et ce que l'on a fait. C'est le meilleur indicateur dont on dispose, car il laisse l'usager juge.
 
-La commissaire Henna Virkkunen a parlé d'une « machine à sous » ouverte aux mineurs jour et nuit.[@commission-fines-tiktok-1-91-billion-for] L'image frappe. Elle a un défaut : on ne perd pas d'argent sur TikTok, et l'on ne joue pas pour gagner. Ce que les deux ont en commun est l'[effacement de soi dans l'enchaînement](/matieres/design-persuasif/).
+La commissaire Henna Virkkunen a dit que l'application fonctionne comme une « machine à sous ».[@tiktok-techcrunch-2026] L'image frappe. Elle a un défaut : on ne perd pas d'argent sur TikTok, et l'on ne joue pas pour gagner. Ce que les deux ont en commun est l'[effacement de soi dans l'enchaînement](/matieres/design-persuasif/).
 
 ## Ce que répond l'entreprise
 
@@ -71,4 +71,4 @@ L'entreprise doit couper le défilement infini, introduire de vraies pauses et b
 
 ## Ce que le cas démontre
 
-Une autorité publique a dit qu'une machine pouvait nuire **sans rien montrer d'illicite**. C'est, pour le concept de psychopouvoir, une reconnaissance considérable. Il a fallu trente-quatre mois, et ne concerne qu'une entreprise.
+Une autorité publique a dit qu'une machine pouvait nuire **sans rien montrer d'illicite**. C'est, pour le concept de psychopouvoir, une reconnaissance considérable. Elle a demandé trente-quatre mois, ne concerne qu'une entreprise, et un juge doit encore l'examiner.

@@ -8,7 +8,7 @@ graphiques: true
 ---
 ::: essentiel
 - **En vigueur** : RGPD, DSA et la plus grande partie de l'AI Act. **En projet** : KIDS Act (septembre 2026) et Digital Fairness Act (novembre 2026).
-- Interdire la **manipulation** produit des textes forts et peu utilisés. Imposer la **gestion d'un risque** a produit 2,78 milliards d'euros d'amendes en un an.
+- Interdire la **manipulation** produit des textes forts et peu utilisés. Imposer la **gestion d'un risque** a produit 2,78 milliards d'euros d'amendes en un peu plus d'un an.
 - Le droit s'est donc rapproché du psychopouvoir le jour où il a cessé de chercher un manipulé.
 :::
 
@@ -95,7 +95,7 @@ Son annexe interdit en toute circonstance **dix pratiques** (points 53 à 62). O
 | **Peser sur le refus** | Présenter le refus comme un mauvais choix ; relancer après une décision ; imposer des démarches de sortie plus longues |
 | **Brouiller le choix** | Options payantes déjà cochées ; formulations ambiguës ou doubles négations ; prix et renouvellement peu visibles |
 
-Dans les trois cas, quelqu'un **achète** ou tente de partir. C'est la limite héritée du droit de la consommation. Un interrupteur désactivant les fonctions addictives est aussi prévu, mais il laisse à l'usager la charge d'appuyer. On sait pourtant combien pèse le [réglage par défaut](/matieres/sciences-comportementales/).
+Dans les trois cas, quelqu'un **achète** ou tente de partir. C'est la limite héritée du droit de la consommation. Un interrupteur désactivant les fonctions addictives est aussi prévu, mais il laisse à l'usager la charge d'appuyer. Or beaucoup d'usagers ne touchent jamais au [réglage d'origine](/matieres/sciences-comportementales/).
 
 L'opposition existe. Le cabinet Taylor Wessing redoute l'empilement des normes et un paternalisme envers les adultes, qui toucherait jusqu'aux séries d'une application de langues ou de sport.[@eu-digital-fairness-act-dark-patterns-and] L'objection est sérieuse : le mécanisme est le même, seule la fin diffère. Le Comité économique et social européen demande plutôt un ensemble de règles lisible.[@digital-fairness-act-should-protect]
 

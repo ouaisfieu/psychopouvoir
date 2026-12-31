@@ -17,7 +17,7 @@
   "/matieres/guerre-cognitive/": { "accroche": "Des opérations nombreuses, coûteuses, et des effets que l'on peine à trouver." },
   "/matieres/ia-persuasive/": { "accroche": "Une IA convainc surtout en accumulant des arguments, parfois faux. Et nous préférons celle qui nous donne raison." },
   "/matieres/sante-mentale-adolescents/": { "surligne": "un débat ouvert" },
-  "/matieres/sciences-comportementales/": { "accroche": "Il ne reste presque rien des messages, et presque tout des réglages par défaut." },
+  "/matieres/sciences-comportementales/": { "accroche": "Une fois écartés les résultats flatteurs, il ne reste presque rien des messages." },
   "/matieres/temps-capte/": { "accroche": "Seize milliards d'heures par jour, selon l'industrie qui vend ces heures." },
   "/matieres/travail-et-management/": { "surligne": "management algorithmique" },
 
@@ -25,7 +25,7 @@
   "/cas/changemyview/": { "surligne": "IA infiltrées" },
   "/cas/contagion-emotionnelle/": { "surligne": "contagion émotionnelle" },
   "/cas/doppelganger/": { "surligne": "Doppelgänger" },
-  "/cas/mk-ultra/": { "accroche": "Onze ans de recherche secrète. Le résultat scientifique est presque nul, les victimes sont réelles." },
+  "/cas/mk-ultra/": { "accroche": "Près de vingt ans de recherche secrète. Le résultat scientifique est presque nul, les victimes sont réelles." },
   "/cas/myanmar/": { "surligne": "les Rohingyas" },
   "/cas/nudge-covid/": { "surligne": "nudge d'État", "accroche": "Une idée psychologique sans preuve a servi à attendre." },
   "/cas/roumanie/": { "surligne": "élection annulée" },
@@ -33,7 +33,7 @@
   "/cas/vicary/": { "surligne": "message subliminal" },
   "/cas/youtube/": { "accroche": "En observant les écrans de 1 181 personnes, des chercheurs ont trouvé une histoire moins effrayante, et plus gênante." },
 
-  "/angles-morts/foules-et-propagande/": { "surligne": "Foules et propagande", "accroche": "Toute-puissante, la propagande ? Depuis dix ans, on sait la mesurer." },
+  "/angles-morts/foules-et-propagande/": { "surligne": "Foules et propagande", "accroche": "Toute-puissante, la propagande ? Depuis dix ans, on tente de la mesurer." },
   "/angles-morts/genre/": { "surligne": "genre" },
   "/angles-morts/jeux-d-argent/": { "surligne": "laboratoire oublié" },
   "/angles-morts/liberte-de-pensee/": { "accroche": "Un droit de l'homme que rien ne permet de restreindre, et que presque personne n'invoque." },

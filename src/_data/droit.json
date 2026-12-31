@@ -115,8 +115,8 @@
   "statut": "projet",
   "date": "annoncé le 3 avril 2026",
   "objet": "Mineurs, réseaux sociaux",
-  "resume": "Liste de réseaux nocifs, sanctions possibles.[@flandre-13]",
-  "reserve": "Aucun texte adopté trouvé.",
+  "resume": "Liste de réseaux nocifs, sanctions possibles. Avant-projet approuvé en juillet 2026 ; la Commission demande un report d’un an.[@flandre-13; @flandre-13-avant-projet; @gel-lois-nationales]",
+  "reserve": "Pas adopté.",
   "lien": "/angles-morts/belgique/"
  },
  {
@@ -160,6 +160,26 @@
   "lien": "/matieres/ages-et-mineurs/"
  },
  {
+  "lieu": "Royaume-Uni",
+  "texte": "Règlement sur l’accès des moins de 16 ans",
+  "statut": "venir",
+  "date": "26 mai 2027",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Pas de réseaux avant 16 ans ; liste des services par l’Ofcom.[@royaume-uni-16]",
+  "reserve": "Règlement déposé au Parlement le 8 décembre 2026.",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Italie",
+  "texte": "Loi sur les mineurs et les réseaux sociaux",
+  "statut": "venir",
+  "date": "2028 au plus tôt",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Interdit avant 13 ans, compte lié à un parent à 13 et 14 ans, autonomie à 15 ans.[@italie-15]",
+  "reserve": "Votée le 17 décembre 2026, à promulguer.",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
   "lieu": "Australie",
   "texte": "Social Media Minimum Age Act",
   "statut": "vigueur",
@@ -173,10 +193,10 @@
   "lieu": "Brésil",
   "texte": "ECA Digital",
   "statut": "vigueur",
-  "date": "mars-avril 2026",
+  "date": "17 mars 2026",
   "objet": "Mineurs, design addictif",
-  "resume": "Comptes liés à un tuteur ; défilement infini interdit pour les mineurs.[@from-australia-to-europe-countries-move-to]",
-  "reserve": "Date d’effet divergente selon les sources.",
+  "resume": "Comptes liés à un tuteur ; défilement infini interdit pour les mineurs.[@bresil-eca; @from-australia-to-europe-countries-move-to]",
+  "reserve": "Effets pas encore mesurés.",
   "lien": "/matieres/ages-et-mineurs/"
  },
  {
@@ -261,7 +281,7 @@
  },
  {
   "lieu": "États-Unis",
-  "texte": "Accord de Meta avec plus de 40 États",
+  "texte": "Accord de Meta avec 51 procureurs généraux d’États et de territoires",
   "statut": "proces",
   "date": "26 août 2026",
   "objet": "Mineurs",

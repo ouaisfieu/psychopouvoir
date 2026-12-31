@@ -7,7 +7,7 @@ voir: [/cas/character-ai/, /cas/gpt-4o/, /cas/changemyview/, /matieres/contentie
 ---
 ::: essentiel
 - Un modèle entraîné à persuader y parvient mieux, et devient **moins exact**.
-- Il convainc par l'abondance d'arguments plus que par la connaissance de votre profil. Un rectificatif de 2026 l'a confirmé pour l'étude la plus citée.
+- Il convainc par l'abondance d'arguments plus que par la connaissance de votre profil. Un rectificatif de 2026 a fragilisé l'étude la plus citée en sens contraire.
 - Le danger le mieux documenté n'est pas la propagande. C'est la **complaisance** : les usagers préfèrent le modèle qui les approuve.
 :::
 
@@ -15,7 +15,7 @@ voir: [/cas/character-ai/, /cas/gpt-4o/, /cas/changemyview/, /matieres/contentie
 
 Francesco Salvi et ses collègues ont fait débattre 900 Américains, contre un humain ou contre GPT-4. Quand la machine disposait de quelques informations (âge, genre, études, opinions), elle l'emportait dans 64,4 % des cas où les deux n'étaient pas à égalité.[@on-the-conversational-persuasiveness-of-gpt] La presse a titré sur le ciblage.
 
-En septembre 2026, les auteurs publient une correction. La différence entre la version informée et la version **non informée** n'est plus significative (P = 0,07 au lieu de 0,04).[@author-correction-on-the-conversational] GPT-4 informé fait mieux qu'un humain, cela tient. Que ce soit **grâce** au profil n'est pas démontré. Sur les sujets les plus polarisés, l'avantage était de toute façon incertain.
+En septembre 2026, les auteurs publient une correction. La différence entre la version informée et la version **non informée** n'est plus significative (P = 0,07 au lieu de 0,04).[@author-correction-on-the-conversational] GPT-4 informé fait mieux qu'un humain, cela tient. Que ce soit **grâce** au profil n'est pas démontré. L'avantage estimé reste important, mais si imprécis qu'il pourrait aussi être nul. Sur les sujets les plus polarisés, l'avantage était de toute façon incertain.
 
 Le mythe du ciblage résiste pourtant. Nous l'avons déjà vu dans la [publicité](/matieres/encheres-et-donnees/) et dans [Cambridge Analytica](/cas/cambridge-analytica/). Il est flatteur : pour me convaincre, il aurait fallu **me connaître**.
 
