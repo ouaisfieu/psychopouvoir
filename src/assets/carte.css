@@ -1,0 +1,67 @@
+/* Carte des liens. Les sections se distinguent par leur place et leur nom, la couleur ne sert qu'à la sélection. */
+:root:not(.js) .carte .avec-js{display:none}
+.carte{max-width:84rem}
+.carte .page-tete{margin-bottom:1rem}
+.carte .theme-bouton{font-family:var(--ui)}
+.carte .filtres fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.1rem 1.2rem;font-size:1rem}
+.carte .filtres legend{font-size:.9rem;padding:0;margin-bottom:.2rem}
+.carte .filtres fieldset label{display:block;font-size:1rem;padding:.4rem 0;cursor:pointer}
+.carte .filtres input{accent-color:var(--barre);width:1.1rem;height:1.1rem;vertical-align:-.15rem;margin:0 .2rem 0 0}
+.carte-figure{margin:0;font-family:var(--ui);max-width:52rem}
+.carte-figure figcaption{color:var(--gris);font-size:.92rem;line-height:1.45;margin-top:.5rem}
+.carte-cadre svg{display:block;width:100%;height:auto;font-family:var(--ui);touch-action:manipulation}
+.carte-cadre svg a{color:inherit;text-decoration:none;cursor:pointer;outline:0}
+.carte-cadre svg text{font-size:13px;fill:var(--encre)}
+.carte .arc{fill:none;stroke:var(--encre);stroke-width:2}
+.carte-cadre svg .arc-nom{font-size:12px;font-weight:700;text-anchor:middle}
+.traits path{fill:none;stroke:var(--gris);stroke-width:1;stroke-opacity:.28}
+.carte-cadre circle{fill:var(--gris)}
+.prise{fill:transparent}
+.carte-cadre svg a:focus-visible .prise{fill:none;stroke:var(--lien);stroke-width:2}
+/* Une page est active : le reste s'efface sans disparaître */
+.actif .traits path{stroke-opacity:.09}
+.actif .traits .relie{stroke:var(--barre);stroke-opacity:1;stroke-width:1.8}
+.actif .carte-cadre svg a text{fill:var(--gris);fill-opacity:.6}
+.actif .carte-cadre svg a circle{fill-opacity:.35}
+.actif .carte-cadre svg a.relie text,.actif .carte-cadre svg a.choisi text{fill:var(--encre);fill-opacity:1;font-weight:600}
+.actif .carte-cadre svg a.relie circle,.actif .carte-cadre svg a.choisi circle{fill:var(--barre);fill-opacity:1}
+.fond-choisi{fill:var(--marque)}
+/* Filtre par section, sans script */
+.carte:has([value=concept]:not(:checked)) [data-s~=concept]:not(.carte-fiche),
+.carte:has([value=matieres]:not(:checked)) [data-s~=matieres]:not(.carte-fiche),
+.carte:has([value=cas]:not(:checked)) [data-s~=cas]:not(.carte-fiche),
+.carte:has([value=angles-morts]:not(:checked)) [data-s~=angles-morts]:not(.carte-fiche){display:none}
+
+.carte-fiches{max-width:42rem;min-width:0}
+.carte-fiches h2{font-size:1.5rem;margin:0 0 .6rem}
+.carte-fiches h3{font-size:1rem;margin:1.6rem 0 .3rem;padding-top:.8rem;border-top:1px solid var(--trait)}
+.carte-fiches .fil{margin-bottom:.3rem}
+.carte-fiches .actions{margin-top:0}
+.carte-fiche{padding-bottom:2.5rem}
+.carte-fiche:target{background:none}
+.carte-fiche h2:focus{outline:0}
+.carte-fiche ul{list-style:none;padding:0;margin:0}
+.carte-fiche li{padding:.45rem 0}
+.carte-fiche li>a,.carte-intro li a{font-family:var(--ui);font-weight:600}
+.carte-fiche li p{margin:.1rem 0 0;font-size:.95rem;line-height:1.5;color:var(--gris)}
+.carte-fiche li small{font-family:var(--ui)}
+.carte-fiche li b{color:var(--encre);font-weight:600}
+.carte-intro ol{padding-left:1.3rem}
+.carte-intro .compte{font-family:var(--ui);font-size:.92rem}
+.js .carte:not(.tout) .carte-fiche:not(.ouverte),.js .carte.actif-fiche:not(.tout) .carte-intro{display:none}
+
+@media (min-width:75rem){
+  .carte-corps{display:grid;grid-template-columns:minmax(0,52rem) minmax(18rem,1fr);gap:2.5rem;align-items:start}
+  .js .carte:not(.tout) .carte-fiches{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;padding:0 .5rem 0 .25rem}
+}
+@media (max-width:74.99rem){.carte-fiches{margin-top:2rem}}
+/* Petit écran : on garde le cercle, les noms passent dans la liste et la fiche */
+@media (max-width:44rem){
+  .carte-cadre{overflow:hidden;aspect-ratio:1}
+  .carte-cadre svg{width:170%;margin:-33.5% -35%}
+  .carte-cadre svg a text{display:none}
+  .carte-cadre svg .arc-nom{font-size:17px}
+  }
+@media (hover:none){.carte .clavier{display:none}}
+@media print{.carte-cadre{max-width:16cm}.carte-fiches button{display:none}}
+@media (forced-colors:active){.actif .traits .relie{stroke:Highlight}.actif .carte-cadre svg a.relie text,.actif .carte-cadre svg a.choisi text{fill:Highlight}.fond-choisi{fill:none}}

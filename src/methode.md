@@ -124,7 +124,7 @@ Le deuxième dossier proposait une architecture éditoriale, que nous gardons po
 
 ## Vie privée
 
-Ce site ne dépose pas de cookie, ne charge aucun script tiers et ne mesure pas votre visite. La recherche et la grille fonctionnent dans votre navigateur. Il est hébergé par GitHub Pages, dont les serveurs reçoivent, comme tout hébergeur, votre adresse IP.
+Ce site ne dépose pas de cookie, ne charge aucun script tiers et ne mesure pas votre visite. La recherche, la grille et la carte des liens fonctionnent dans votre navigateur. Il est hébergé par GitHub Pages, dont les serveurs reçoivent, comme tout hébergeur, votre adresse IP.
 
 ## Signaler une erreur
 

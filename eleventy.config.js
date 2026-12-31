@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { creerMarkdown, Registre, slug } from "./lib/markdown.js";
+import { construireCarte } from "./lib/carte.js";
 import { retroliens } from "./lib/retroliens.js";
 import { typo } from "./lib/typographie.js";
 
@@ -35,18 +36,19 @@ export default function (cfg) {
   cfg.addGlobalData("maj", "31 décembre 2026");
 
   const parOrdre = (cle, sens = 1) => (a, b) => sens * ((a.data[cle] ?? 0) - (b.data[cle] ?? 0));
-  for (const [nom, cle, sens] of [
+  const parties = [
     ["concept", "ordre", 1],
     ["matieres", "ordre", 1],
     ["angles-morts", "ordre", 1],
     ["cas", "annee", 1],
-  ])
-    cfg.addCollection(nom, (api) =>
-      api
-        .getFilteredByGlob(`src/${nom}/*.md`)
-        .filter((p) => !p.data.estIndex)
-        .sort(parOrdre(cle, sens)),
-    );
+  ];
+  const partie = (api, [nom, cle, sens]) =>
+    api
+      .getFilteredByGlob(`src/${nom}/*.md`)
+      .filter((p) => !p.data.estIndex)
+      .sort(parOrdre(cle, sens));
+  for (const p of parties) cfg.addCollection(p[0], (api) => partie(api, p));
+  cfg.addCollection("carte", (api) => construireCarte(Object.fromEntries(parties.map((p) => [p[0], partie(api, p)]))));
 
   // Texte court en Markdown, avec appels de source rattachés à la page courante.
   cfg.addFilter("mdi", function (texte) {

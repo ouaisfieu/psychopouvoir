@@ -1,0 +1,66 @@
+---
+layout: layouts/base.njk
+title: Carte des liens
+chapo: "Chaque trait relie deux pages dont l'une renvoie à l'autre. Choisissez-en une pour voir ce qui l'entoure, avec la phrase qui fait le lien."
+section: outils
+permalink: /carte/
+---
+{% import "macros.njk" as m %}
+{% set c = collections.carte %}
+<link rel="stylesheet" href="/assets/carte.css">
+<script type="module" src="/assets/carte.js"></script>
+<article class="page carte" id="carte">
+  <header class="page-tete">
+    <p class="fil" data-pagefind-ignore><a href="/outils/">Outils</a></p>
+    <h1>{{ title }}</h1>
+    <p class="chapo">{{ chapo | typo }}</p>
+  </header>
+  <form class="filtres" data-pagefind-ignore>
+    <label class="avec-js">Page <select name="page"><option value="">Choisir une page</option>{% for s in c.sections %}<optgroup label="{{ site.sections[s.cle].titre }}">{% for n in c.noeuds %}{% if n.section == s.cle %}<option value="{{ n.id }}">{{ n.nav | typo }}</option>{% endif %}{% endfor %}</optgroup>{% endfor %}</select></label>
+    <fieldset><legend>Montrer</legend>{% for s in c.sections %}<label><input type="checkbox" name="montrer" value="{{ s.cle }}" checked autocomplete="off"> {{ site.sections[s.cle].titre }}</label>{% endfor %}</fieldset>
+  </form>
+  <div class="carte-corps" data-pagefind-ignore>
+    <figure class="carte-figure">
+      <div class="carte-cadre">
+      <svg viewBox="-392 -385 784 770" role="group" aria-labelledby="carte-legende">
+        <defs>{% for s in c.sections %}<path id="arc-{{ s.cle }}" d="{{ s.chemin }}"/>{% endfor %}</defs>
+        <g class="traits" aria-hidden="true">{% for t in c.traits %}<path d="{{ t.d }}" data-ids="{{ t.ids }}" data-s="{{ t.sections }}"/>{% endfor %}</g>
+        {%- for s in c.sections %}
+        <g data-s="{{ s.cle }}">
+          <path class="arc" d="{{ s.arc }}"/>
+          <text class="arc-nom" aria-hidden="true"><textPath href="#arc-{{ s.cle }}" startOffset="50%">{{ site.sections[s.cle].titre }}</textPath></text>
+          {%- for n in c.noeuds %}{% if n.section == s.cle %}
+          <a href="#{{ n.id }}" data-id="{{ n.id }}" transform="rotate({{ n.rotation }})" aria-label="{{ n.nav | typo }}, {{ n.nombre }} liens"><path class="prise" d="{% if n.gauche %}M-408 -8.6H-180V8.6H-408Z{% else %}M408 -8.6H180V8.6H408Z{% endif %}"/><circle cx="{{ n.cx }}" cy="0" r="{{ n.r }}"/><text x="{{ n.x }}" dy=".34em"{% if n.gauche %} text-anchor="end"{% endif %}>{{ n.nav | typo }}</text></a>
+          {%- endif %}{% endfor %}
+        </g>
+        {%- endfor %}
+      </svg>
+      </div>
+      <figcaption id="carte-legende">{{ c.noeuds.length }} pages, {{ c.traits.length }} liens. Plus un point est gros, plus la page a de liens.<span class="avec-js clavier"> Au clavier, les flèches font le tour du cercle et Entrée choisit la page.</span></figcaption>
+    </figure>
+    <div class="carte-fiches">
+      <p class="avec-js carte-etat"><output class="vh"></output><button class="theme-bouton" type="button" data-action="tout">Lire tous les liens en liste</button></p>
+      <section class="carte-intro">
+        <h2>Les pages les plus reliées</h2>
+        <ol>{% for n in c.relies %}<li><a href="#{{ n.id }}">{{ n.nav | typo }}</a> <span class="compte">{{ n.nombre }} liens</span></li>{% endfor %}</ol>
+        <p>Un lien dit que deux pages s’éclairent, pas que l’une cause l’autre. La carte montre comment ce site est construit, pas comment le monde fonctionne.</p>
+      </section>
+      {%- for n in c.noeuds %}
+      <section class="carte-fiche" id="{{ n.id }}" data-s="{{ n.section }}">
+        <p class="fil">{{ site.sections[n.section].titre }}{% if n.preuve %} · preuve de l’effet : {{ m.badge(site.preuves, n.preuve) }}{% endif %}</p>
+        <h2 tabindex="-1">{{ n.nav | typo }}</h2>
+        <p>{{ n.chapo | sansMd | typo }}</p>
+        <p class="actions"><a class="bouton" href="{{ n.url }}">Lire la page</a></p>
+        {%- for g in n.groupes %}
+        <div data-s="{{ g.section }}">
+          <h3>{{ site.sections[g.section].titre }} <span class="compte">{{ g.pages.length }}</span></h3>
+          <ul>{% for p in g.pages %}<li><a href="#{{ p.id }}">{{ p.nav | typo }}</a>
+            {%- for r in p.raisons %}<p>{% if r.de.id != n.id %}<small>Dans {{ r.de.nav | typo }} :</small> {% endif %}{{ r.avant }}<b>{{ r.lien }}</b>{{ r.apres }}</p>{% else %}<p><small>Conseillée dans « À lire ensuite ».</small></p>{% endfor %}</li>{% endfor %}</ul>
+        </div>
+        {%- endfor %}
+      </section>
+      {%- endfor %}
+    </div>
+  </div>
+  {% include "fin.njk" %}
+</article>

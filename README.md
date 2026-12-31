@@ -1,6 +1,6 @@
 # Psychopouvoir
 
-Atlas critique et sourcé du gouvernement des esprits : le concept, dix-huit matières transversales, vingt-trois études de cas, dix-sept angles morts et des outils (grille d'analyse, glossaire, chronologie, idées reçues, suivi du droit, bibliographie).
+Atlas critique et sourcé du gouvernement des esprits : le concept, dix-huit matières transversales, vingt-trois études de cas, dix-sept angles morts et des outils (grille d'analyse, glossaire, chronologie, idées reçues, suivi du droit, carte des liens, bibliographie).
 
 Site publié : <https://ouaisfieu.github.io/psychopouvoir/>
 
@@ -29,6 +29,7 @@ Sur GitHub, l’action « Contrôler les liens externes » fait le même contrô
 - **Encadrés** : `::: essentiel`, `::: nuance`, `::: note`, `::: aide`, `::: belgique`, fermés par `:::`.
 - **Ancre fixe** : `## Titre [#ancre]`.
 - `voir:` dans l'en-tête liste les pages à lire ensuite.
+- La carte des liens se construit seule, à partir des liens écrits dans les pages et de `voir:` (`lib/carte.js`). Le `nav:` de la page y sert de nom : le garder court.
 - Glossaire, chronologie, idées reçues, droit et grille sont dans `src/_data/*.json`.
 
 ### Ajouter une source
