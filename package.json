@@ -9,7 +9,8 @@
     "dev": "eleventy --serve",
     "build": "eleventy && pagefind --site _site",
     "verifier": "node scripts/verifier.mjs",
-    "liens": "node scripts/liens.mjs"
+    "liens": "node scripts/liens.mjs",
+    "veille": "node scripts/veille.mjs"
   },
   "engines": {
     "node": ">=20"

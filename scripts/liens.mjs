@@ -55,6 +55,11 @@ const compte = {};
 for (const r of resultats) compte[r.etat] = (compte[r.etat] ?? 0) + 1;
 for (const r of resultats.filter((r) => r.etat !== "ok").sort((a, b) => a.etat.localeCompare(b.etat) || a.cle.localeCompare(b.cle)))
   console.log([r.etat, r.statut || r.erreur, r.cle, r.url, r.titre ?? ""].join(" | "));
+// Les liens que ce contrôle ne peut pas juger sont répartis en quatre lots : la veille en relit un par mois.
+const lot = (cle) => [...cle].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0) % 4;
+const aRelire = resultats.filter((r) => ["bloqué", "douteux"].includes(r.etat) && lot(r.cle) === new Date().getUTCMonth() % 4);
+console.log(`\nÀ relire ce mois-ci (${aRelire.length}) :`);
+for (const r of aRelire) console.log(["relire", r.cle, r.url].join(" | "));
 console.log(`${resultats.length} liens :`, compte);
 if (process.argv[2]) await writeFile(process.argv[2], JSON.stringify(resultats, null, 1));
 if (compte.mort) process.exitCode = 1;

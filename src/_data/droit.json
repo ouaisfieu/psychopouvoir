@@ -35,8 +35,8 @@
   "statut": "vigueur",
   "date": "à transposer au 2 décembre 2026",
   "objet": "Management algorithmique",
-  "resume": "Présomption de salariat, supervision humaine.[@platform-work-and-algorithmic-management]",
-  "reserve": "Transposition belge non établie.",
+  "resume": "Présomption de salariat, supervision humaine.[@platform-work-and-algorithmic-management; @chambre-plateformes-2026]",
+  "reserve": "Belgique : travaux en cours en juillet 2026, aucune loi trouvée.",
   "lien": "/matieres/travail-et-management/"
  },
  {
@@ -96,7 +96,7 @@
   "date": "validée pour l’essentiel le 11 décembre 2025",
   "objet": "Jeux d’argent",
   "resume": "Seuil de 21 ans, publicité et bonus interdits.[@cc-165-2025]",
-  "reserve": "Discrimination à corriger avant le 31 décembre 2026.",
+  "reserve": "Discrimination à corriger avant le 31 décembre 2026 ; aucune loi trouvée à cette date.",
   "lien": "/angles-morts/jeux-d-argent/"
  },
  {
@@ -143,19 +143,19 @@
   "lieu": "France",
   "texte": "Texte ciblé, moins de 15 ans",
   "statut": "projet",
-  "date": "feu vert de Bruxelles le 14 décembre 2026",
+  "date": "présenté le 17 décembre 2026",
   "objet": "Mineurs, réseaux sociaux",
-  "resume": "Réseaux à fonctions risquées ; accord parental dès 13 ans.[@bruxelles-autorise-la-france-a-interdire]",
-  "reserve": "",
+  "resume": "Réseaux à fonctions risquées ; accord parental dès 13 ans. Âge vérifié dès le 1er avril 2027 pour les nouveaux comptes.[@projet-mineurs-france]",
+  "reserve": "Débat annoncé à l’Assemblée les 18 et 19 janvier 2027.",
   "lien": "/matieres/ages-et-mineurs/"
  },
  {
   "lieu": "Grèce",
-  "texte": "Interdiction aux moins de 15 ans",
+  "texte": "Loi 5350/2026, interdiction aux moins de 15 ans",
   "statut": "venir",
   "date": "1er janvier 2027",
   "objet": "Mineurs, réseaux sociaux",
-  "resume": "Jusqu’à 6 % du chiffre d’affaires mondial.[@social-media-ban-for-children-starts-new]",
+  "resume": "Sans exception parentale. Jusqu’à 6 % du chiffre d’affaires mondial.[@grece-5350]",
   "reserve": "",
   "lien": "/matieres/ages-et-mineurs/"
  },

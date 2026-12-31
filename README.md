@@ -16,11 +16,12 @@ npm run dev        # http://localhost:8080/psychopouvoir/ (sans la recherche)
 npm run build      # site complet dans _site/, index de recherche compris
 npm run verifier   # liens internes, ancres, sources, balisage
 npm run liens      # liens externes de la bibliographie (accès réseau requis)
+npm run veille     # échéances et sujets à revoir
 ```
 
 Node 20 ou plus récent. Générateur : [Eleventy](https://www.11ty.dev/). Recherche : [Pagefind](https://pagefind.app/).
 
-Sur GitHub, l’action « Contrôler les liens externes » fait le même contrôle à chaque proposition qui modifie les sources, et à la demande. Elle ne bloque pas la publication.
+Sur GitHub, l’action « Contrôler les liens externes » fait le même contrôle à chaque proposition qui modifie les sources, le 14 de chaque mois et à la demande. Elle ne bloque pas la publication.
 
 ## Écrire
 
@@ -38,6 +39,10 @@ Sur GitHub, l’action « Contrôler les liens externes » fait le même contrô
 ```
 
 `type` : `primaire`, `academique`, `presse`, `reference` ou `secondaire`. `origin` : `d0` à `d3` pour les dossiers de départ, `r` pour la recherche complémentaire.
+
+## Tenir à jour
+
+Chaque mois, une veille assistée par IA revoit les sujets de [`veille/suivi.json`](veille/suivi.json) et propose ses corrections dans une pull request. La méthode est dans [`veille/README.md`](veille/README.md), les passages précédents dans [`veille/journal.md`](veille/journal.md). Fusionner la proposition la publie.
 
 ## Licences
 
