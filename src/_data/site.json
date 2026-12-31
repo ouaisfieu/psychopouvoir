@@ -54,6 +54,11 @@
       "texte": "Cartes, fiche et corrigé à imprimer, pour une classe ou une association."
     },
     {
+      "url": "/carte/",
+      "titre": "Carte des liens",
+      "texte": "Concepts, matières et affaires reliés, avec la phrase qui fait le lien."
+    },
+    {
       "url": "/glossaire/",
       "titre": "Glossaire",
       "texte": "Plus de cent termes, de l’action psychologique à Zuboff."

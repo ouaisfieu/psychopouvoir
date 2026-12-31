@@ -34,6 +34,7 @@ layout: layouts/base.njk
   <nav class="voir" aria-label="Pages liées" data-pagefind-ignore>
     <h2>À lire ensuite</h2>
     <ul>{% for u in voir %}{% set p = collections.all | trouver(u) %}<li><a href="{{ u }}">{{ (p.data.title or p.data.nav) | sansMd | typo }}</a>{% if p.data.chapo %}<span>{{ p.data.chapo | sansMd | typo }}</span>{% endif %}</li>{% endfor %}</ul>
+    {% if collections[section] and not estIndex %}<p><a href="/carte/#{{ page.fileSlug }}">Voir cette page sur la carte des liens</a></p>{% endif %}
   </nav>
   {% endif %}
   {% if collections[section] and not estIndex %}{% set v = collections[section] | voisins(page.url) %}
