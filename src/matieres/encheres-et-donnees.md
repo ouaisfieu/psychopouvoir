@@ -2,49 +2,67 @@
 title: "Enchères en temps réel et fuite des données"
 nav: Enchères et données
 ordre: 2
-chapo: "À chaque page chargée, votre profil est mis aux enchères en quelques millisecondes. Le résultat est autant une passoire qu'une machine de précision."
+chapo: "À chaque page chargée, votre profil est envoyé à des centaines d'entreprises. Des chercheurs ont acheté ces profils pour les vérifier. Sur le genre, ils ne valaient guère mieux que pile ou face."
 voir: [/matieres/economie-publicitaire/, /matieres/droit-europeen/, /cas/cambridge-analytica/]
 ---
 ::: essentiel
 - 178 000 milliards de diffusions de données par an aux États-Unis et en Europe, selon l'ICCL (2022).
-- Moins de la moitié des dépenses programmatiques suivies par les annonceurs américains atteignent des impressions de qualité.
-- Personne ne peut contrôler ce que deviennent les données une fois diffusées, de l'aveu même de la documentation du secteur.
+- Des segments d'audience achetés à des courtiers se trompent souvent, même sur des critères simples.
+- Le ciblage rapporte beaucoup aux intermédiaires. Ce qu'il rapporte aux **éditeurs** est très disputé : de 4 % à plus de la moitié de leurs recettes.
 :::
 
-## Le *Real-Time Bidding*
+## Une enchère en un clin d'œil
 
-La couche la plus intrusive de cette mécanique est celle des enchères en temps réel (*Real-Time Bidding*, RTB), qui mettent l'attention d'un utilisateur aux enchères en millisecondes à chaque chargement de page ou d'application. Dans son rapport *The Biggest Data Breach* (2022), l'Irish Council for Civil Liberties (ICCL), sous l'impulsion du Dr Johnny Ryan, évalue l'industrie RTB américano-européenne à plus de 117 milliards USD (en 2021) et documente 178 000 milliards de diffusions de données personnelles par an[@real-time-bidding-rtb-ad-auctions-iccl] : 294 milliards par jour aux États-Unis, soit 747 expositions quotidiennes par personne, et 197 milliards par jour en Europe, soit 376 par personne[@iccl-rtb-2022].
+Vous ouvrez un article. Avant qu'il s'affiche, le site annonce à une bourse qu'une place est libre, et **pour qui**. Des entreprises enchérissent. La gagnante montre son annonce. Les perdantes ont reçu l'information elles aussi.
 
-En Allemagne, les données d'activité d'un internaute sont diffusées environ une fois par minute (19,6 millions de diffusions Google par minute en ligne)[@iccl-rtb-2022]. Précision essentielle : ces chiffres comptabilisent des *paquets de données diffusés* aux enchérisseurs potentiels, non des publicités effectivement affichées[@iccl-rtb-2022].
+C'est là que tout se joue. L'enchère ne vend pas seulement un espace, elle **diffuse** un signalement. Selon l'Irish Council for Civil Liberties, un Américain y est exposé 747 fois par jour, un Européen 376. Google transmet ces données à 1 058 entreprises en Europe et 4 698 aux États-Unis.[@iccl-rtb-2022; @real-time-bidding-rtb-ad-auctions-iccl]
 
-Un Américain est donc exposé environ deux fois plus souvent qu'un Européen (747 contre 376). Une version antérieure de cette page discutait un écart de « 57 % » attribué au résumé de l'ICCL : ce chiffre ne figure pas dans le rapport, nous l'avons retiré.
+Ces chiffres comptent des envois, pas des publicités vues. Ils viennent d'une association militante, qui publie sa méthode. Le secteur reconnaît lui-même la faille : une fois les données reçues, « il n'existe aucun moyen technique » d'en limiter l'usage, écrivait une documentation d'IAB Europe.[@real-time-bidding-rtb-ad-auctions-iccl]
 
-Ce protocole diffuse sans contrôle technique ce que l'individu consulte — y compris dans des taxonomies sensibles (sexualité, politique, ethnicité) — ainsi que sa géolocalisation réelle[@real-time-bidding-rtb-ad-auctions-iccl]. Google transmet ces données RTB à 1 058 entreprises en Europe et 4 698 aux États-Unis (pour respectivement 42 milliards de diffusions quotidiennes en Europe et 31 milliards aux États-Unis), tandis que Microsoft (Xandr) autorise jusqu'à 1 647 sociétés tierces[@real-time-bidding-rtb-ad-auctions-iccl].
+## Que valent ces profils ?
 
-La faille structurelle figure dans la documentation même d'IAB Europe (pubvendors.json v1), qui reconnaît qu'« il n'existe aucun moyen technique de limiter la façon dont les données sont utilisées après leur réception » — alors que les fenêtres de consentement TCF (*Transparency and Consent Framework*) couvrent 80 % de l'internet européen[@real-time-bidding-rtb-ad-auctions-iccl].
+On imagine un double numérique d'une exactitude inquiétante. Nico Neumann, Catherine Tucker et Timothy Whitfield ont vérifié plus de quatre-vingt-dix audiences vendues par plus de dix-neuf courtiers.[@neumann-2019]
 
-## La riposte juridique
+- L'annonce atteignait le bon segment démographique dans **59 %** des cas en moyenne.
+- Sur le genre seul, les courtiers ne faisaient guère mieux que le hasard.
+- Les centres d'intérêt étaient plus fiables, de 73 à 87 %.
+- Cibler coûtait 151 % plus cher en moyenne. Au mieux, on trouvait la bonne personne 123 % plus souvent. Le gain **ne couvrait pas** le prix.
 
-La riposte juridique engagée par Johnny Ryan (lanceur d'alerte dès 2017, plaignant formel en septembre 2018) a progressivement fissuré ce dispositif[@real-time-bidding-rtb-ad-auctions-iccl]. Le 2 février 2022, 28 autorités européennes de protection des données jugent le système de consentement TCF d'IAB Europe illégal au regard du RGPD, ouvrant une séquence devant la Cour des marchés de Bruxelles (avec renvoi préjudiciel à la CJUE) et un recours contre l'inaction de la DPC irlandaise (mars 2022)[@real-time-bidding-rtb-ad-auctions-iccl]. Aux États-Unis, la FTC ordonne au courtier Mobilewalla de cesser la collecte de données RTB, avant une plainte ICCL/EPIC contre Google (16 janvier 2025) invoquant la nouvelle législation de sécurité nationale sur les données[@real-time-bidding-rtb-ad-auctions-iccl].
+Le résultat rassure mal. Un profil faux n'est pas inoffensif. On peut être écarté d'une offre d'emploi ou de crédit à cause d'une vie qui n'est pas la sienne, **sans jamais le savoir**. Le pouvoir de ces fichiers ne tient pas à leur vérité. Il tient à ce que l'on agit d'après eux.
 
-En Europe, une décision du 14 mai 2025 confirme que la publicité fondée sur le pistage et le TCF de Google, Microsoft, Amazon ou X n'a pas de base légale, nourrissant ensuite la contestation des bandeaux « Pay or OK » (octobre 2025)[@real-time-bidding-archives-irish-council]. Le 28 septembre 2026, l'ICCL obtient encore un précédent procédural dans l'affaire *ICCL v. Microsoft*, redéfinissant les moyens de défense des géants technologiques face aux actions collectives RGPD à l'échelle de l'UE[@real-time-bidding-archives-irish-council].
+Il faut donc renverser une intuition. La surveillance publicitaire est à la fois **massive** et **médiocre**. Dénoncer une machine qui saurait tout de nous, c'est répéter l'argument de vente de ses commerciaux. C'était déjà l'erreur commise avec [Cambridge Analytica](/cas/cambridge-analytica/).
 
-## Le rendement réel de la publicité automatisée
+## À qui profite le ciblage ?
 
-L'achat automatisé d'espaces (*programmatic advertising*) constitue la tuyauterie opérationnelle de cette économie. Sur les deux seuls grands marchés couverts par des relevés interprofessionnels primaires, les revenus programmatiques américains atteignent 162,4 milliards USD en 2025 (+20,5 %, soit 27,6 milliards USD de nouvelles dépenses, sur un total internet américain de 294,6 milliards USD, rapport IAB/PwC d'avril 2026)[@iab-pwc-2025].
+« Sans publicité ciblée, plus de presse gratuite. » L'argument revient à chaque réforme. Deux études s'opposent.
 
-En Europe (30 marchés nationaux), les dépenses numériques s'élèvent à 131,1 milliards EUR en 2025 (+10,5 % nominal, +9,4 % réel), dont 34,0 milliards EUR en vidéo (+19,6 %, dépassant pour la première fois la moitié du *display*) et 13,3 milliards EUR en *retail media* (+16,7 %) ; la vidéo programmatique y atteint environ 9,8 milliards EUR (+19,8 %) tandis que le *display* programmatique hors vidéo recule de 1,2 % à environ 5,9 milliards EUR (IAB Europe *AdEx Benchmark*, juillet 2026)[@iab-europe-2025].
+| Étude | Résultat | Limite |
+| --- | --- | --- |
+| Autorité britannique de la concurrence, d'après un essai de Google (2019)[@cma-2020] | Sans personnalisation, les éditeurs britanniques perdent environ **70 %** de recettes | Une seule régie prive des visiteurs de ciblage, les autres le gardent : l'argent part ailleurs |
+| Marotta, Abhishek et Acquisti (2019)[@marotta-2019] | Avec un cookie, un éditeur gagne environ **4 %** de plus par annonce | Un seul grand éditeur, une semaine |
 
-Une vigilance statistique rigoureuse s'impose sur les totaux mondiaux fréquemment répétés : aucune source primaire gratuite ne publie de total mondial consolidé vérifiable du marché programmatique[@programmatic-advertising-statistics-2026]. Les chiffres en circulation proviennent de prévisions de cabinets privés ou de blogs sectoriels — 725 milliards USD en 2026 (+18 % contre 614 milliards en 2025) dans une prévision attribuée à eMarketer[@40-programmatic-advertising-statistics-for], 720 milliards USD en 2026 (projection à 1,17 trillion en 2031) selon Mordor Intelligence[@programmatic-advertisement-market-size], ou 890 milliards USD sur le site Renascent Solutions[@the-state-of-programmatic-advertising-in].
+Les deux peuvent être justes. La première mesure ce que coûte un retrait **isolé**. La seconde approche ce que le ciblage ajoute au système. Si tout le monde y renonçait en même temps, les annonceurs ne garderaient pas leur argent. Ils achèteraient des contextes, comme avant.
 
-De même, les affirmations courantes selon lesquelles « 90 % du *display* mondial » serait programmatique ou « 8,7 % (71 milliards USD) » seraient perdus en fraude ne sont pas traçables vers les sources primaires citées : au Royaume-Uni, l'IAB mesure 78 % du *display* acheté en programmatique au S1 2025, et le consortium TAG mesurait 9,96 % de trafic invalide mixte *avant* filtrage en 2023 pour 979 millions USD de pertes américaines réelles *après* filtrage[@programmatic-advertising-statistics-2026].
+Le directeur de l'IAB contestait la portée de l'étude des 4 %, tout en admettant que peu de la valeur du ciblage parvenait aux éditeurs, à cause d'une chaîne opaque.[@marotta-2019] C'est un aveu utile. On retrouve la structure du [piège collectif](/matieres/design-persuasif/) : chaque éditeur a besoin d'un système qui les appauvrit tous.
 
-Les audits empiriques de l'Association of National Advertisers (ANA) révèlent néanmoins un rendement attentionnel profondément dégradé : seuls 43,3 % (T1 2026)[@ana-t1-2026] à 45,1 % (T2 2026)[@ana-t2-2026] des dépenses programmatiques suivies atteignent des impressions propres ou de qualité, et l'ANA évaluait au T2 2025 à 26,8 milliards USD la valeur média mondiale perdue chaque année en inefficacités[@ana-t2-2025]. La visibilité mondiale des publicités mesurée par Integral Ad Science (juillet 2026, sur plus de 300 milliards d'interactions quotidiennes) atteint 67,9 % en *display* et 79,7 % en vidéo[@programmatic-advertising-statistics-2026].
+## Où va l'argent
 
-L'arbitrage entre volume bon marché et attention réelle se lit dans le *TrueCPM* publié par l'ANA (T2 2026) : les annonceurs les plus performants paient un CPM nominal plus élevé (7,90 $ contre 6,55 $) mais un *TrueCPM* inférieur (11,94 $ contre 13,80 $)[@ana-t2-2026]. Dans ce contexte, près de 88 % des dépenses suivies par l'ANA transitent désormais par des places de marché privées (PMP, CPM moyen 7,15 $ contre 4,41 $ sur le marché ouvert au T2 2025), tandis que la part médiane consacrée aux sites *made-for-advertising* (MFA) recule à 0,8 % au T2 2025 — tout en grimpant jusqu'à 28,7 % dans le quartile le moins discipliné[@ana-t2-2025].
+L'association des annonceurs américains audite ses propres achats. Au deuxième trimestre 2026, **45,1 %** des dépenses automatisées suivies atteignaient une annonce de qualité, visible par un humain.[@ana-t2-2026] Le trimestre précédent, 43,3 %.[@ana-t1-2026] Le reste part en commissions, en fraude, en annonces invisibles et en sites fabriqués pour elles. La perte était évaluée à 26,8 milliards de dollars par an en 2025.[@ana-t2-2025]
 
-L'écosystème évolue parallèlement vers l'exécution agentique (lancement de *Magnite Orchestration* en juin 2026) sous pression concurrentielle, à la suite de la décision de la Commission européenne de mars 2026 visant Google sur l'intermédiation *display* programmatique[@programmatic-advertisement-market-size].
+Les totaux du marché automatisé sont tout aussi flous. On lit 720, 725 ou 890 milliards selon les cabinets, sans source publique vérifiable.[@programmatic-advertising-statistics-2026] Pour les États-Unis, un relevé interprofessionnel donne 162,4 milliards en 2025.[@iab-pwc-2025]
+
+Comment un système aussi percé survit-il ? Parce que presque tous ceux qui pourraient le dénoncer vivent d'une commission sur son volume.
+
+## Le droit : la question avant le commerce
+
+En février 2022, l'autorité belge sanctionne IAB Europe, qui a conçu les fenêtres de consentement affichées sur la plupart des sites. En mai 2025, la Cour des marchés de Bruxelles annule la décision pour des raisons de procédure, mais **confirme les infractions** et l'amende de 250 000 euros. IAB Europe répond de l'enregistrement des préférences. Elle ne répond pas des enchères qui suivent.[@apd-iab-2025]
 
 ::: nuance
-**Ce que cela change pour le concept.** Un système où plus de la moitié de l'argent se perd n'est pas un système de contrôle parfait des esprits. La surveillance est massive et avérée, l'efficacité persuasive l'est beaucoup moins. Les deux constats doivent être tenus ensemble.
+**Correction.** Une version antérieure de cette page, d'après l'ICCL, présentait cet arrêt comme privant de base légale toute la publicité fondée sur le pistage. C'est plus que ce qu'il dit.
 :::
+
+Aux États-Unis, l'autorité fédérale du commerce a interdit au courtier Mobilewalla de recueillir des données dans les enchères. Une plainte vise Google depuis janvier 2025, au nom cette fois de la **sécurité nationale**.[@real-time-bidding-rtb-ad-auctions-iccl] L'argument a changé. On protégeait la vie privée des citoyens, on s'inquiète à présent de ce qu'un État étranger peut acheter sur eux.
+
+## Notre lecture
+
+Un système où plus de la moitié de l'argent se perd n'est pas un contrôle parfait des esprits. C'est une surveillance avérée au service d'une efficacité incertaine. Le scandale n'en est pas moindre. On accepterait peut-être de payer de son intimité un service remarquable. Ici, on la paie pour que des annonces soient envoyées **à la mauvaise personne**.

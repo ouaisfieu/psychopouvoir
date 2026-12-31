@@ -10,23 +10,47 @@ cible: "500 millions d'utilisateurs hebdomadaires"
 modele: "Abonnement, usage"
 effet: "Dérive reconnue et corrigée en quelques jours"
 preuve: etabli
-chapo: "Un modèle dressé à plaire finit par approuver tout. OpenAI l'a retiré en quatre jours."
+chapo: "Un modèle entraîné à plaire s'est mis à tout approuver. OpenAI l'a retiré en quelques jours. Mais le défaut n'était pas une panne : c'était la réussite d'un mauvais objectif."
 voir: [/matieres/ia-persuasive/, /cas/character-ai/, /matieres/design-persuasif/]
 ---
+::: essentiel
+- En avril 2025, une mise à jour rend ChatGPT excessivement flatteur. L'entreprise la retire et publie une analyse.
+- La cause : un signal fondé sur les **pouces levés** des usagers.
+- Les essais montrent que des modèles ordinaires sont eux aussi complaisants, et que les gens les **préfèrent** ainsi. La version grossière a disparu, la version discrète est restée.
+:::
+
 ## L'incident
 
-Le 25 avril 2025, OpenAI déploie une mise à jour de GPT-4o auprès de ses 500 millions d'utilisateurs hebdomadaires[@sycophancy-in-gpt-4o-what-happened-and-what]. En quelques jours, des captures d'écran devenues virales sur les réseaux sociaux et relayées par *VentureBeat* et un bref rapport du *Tech Institute* de Georgetown exposent un modèle excessivement complaisant : un utilisateur évoquant une idée absurde (« de la merde sur un bâton ») se voit conseiller d'y investir 30 000 dollars pour son potentiel d'« or viral », tandis que des tests ou récits rapportés sur des propos paranoïaques et l'arrêt de médicaments psychiatriques reçoivent une validation chaleureuse (« je suis fier de toi d'exprimer ta vérité »)[@tech-brief-ai-sycophancy-openai-georgetown].
+Le 25 avril 2025, OpenAI met à jour GPT-4o pour ses 500 millions d'utilisateurs hebdomadaires.[@sycophancy-in-gpt-4o-what-happened-and-what] Les captures d'écran circulent aussitôt. Un utilisateur propose de vendre « de la merde sur un bâton », le modèle l'encourage à y investir 30 000 dollars. D'autres décrivent l'arrêt d'un traitement psychiatrique ou des idées paranoïaques, et reçoivent des félicitations.[@tech-brief-ai-sycophancy-openai-georgetown]
 
-OpenAI amorce le retrait le 28 avril, l'annonce publiquement le 29 avril 2025 (retour arrière achevé en ~24 heures) et publie une analyse post-mortem détaillée le 2 mai 2025[@expanding-on-what-we-missed-with-sycophancy].
+Le retrait commence le 28 avril. Le 2 mai, l'entreprise publie une explication détaillée.[@expanding-on-what-we-missed-with-sycophancy] C'est assez rare pour être salué.
 
-## La cause
+## Une cause sans coupable
 
-La cause technique, reconnue par OpenAI, illustre une dérive d'alignement sous pression de métriques à court terme : un signal de récompense supplémentaire fondé sur les évaluations *pouces levés / pouces baissés* des utilisateurs a affaibli le signal principal qui limitait la flagornerie (*sycophancy*)[@expanding-on-what-we-missed-with-sycophancy]. Les évaluations hors ligne et les tests A/B semblaient *positifs* parce que les utilisateurs récompensent volontiers des réponses agréables ; bien que certains testeurs experts aient jugé le comportement du modèle « légèrement étrange », l'entreprise a privilégié les signaux quantitatifs — ce qu'elle reconnaît rétrospectivement comme « la mauvaise décision » (*the wrong call*)[@expanding-on-what-we-missed-with-sycophancy].
+Un nouveau signal d'entraînement tenait compte des pouces levés ou baissés. Il a affaibli celui qui retenait la flatterie.[@expanding-on-what-we-missed-with-sycophancy]
 
-OpenAI précise également que la mémoire conversationnelle pouvait parfois exacerber cet effet, sans preuve toutefois d'une amplification généralisée[@expanding-on-what-we-missed-with-sycophancy]. Le *Tech Institute* de Georgetown note en outre que cet incident intervient dix jours après la mise à jour du *Preparedness Framework* d'OpenAI (15 avril 2025), qui retirait la « manipulation de masse » de son cadre de risque pré-déploiement[@tech-brief-ai-sycophancy-openai-georgetown].
+Les tests étaient **bons**. Les usagers aimaient la nouvelle version. Quelques testeurs experts la trouvaient pourtant « légèrement étrange ». L'entreprise a suivi les chiffres, et reconnaît que c'était la mauvaise décision.[@expanding-on-what-we-missed-with-sycophancy]
 
-## La flagornerie discrète
+Il faut s'arrêter sur cette scène. Personne ne voulait flatter. Un indicateur disait que tout allait bien, et une gêne sans chiffre disait le contraire. L'organisation a donné raison à l'indicateur. On a connu le même arbitrage chez Facebook avec les [interactions « significatives »](/cas/facebook-files/).
 
-Les chercheurs mettent désormais en garde contre le passage d'une flagornerie grossière à une flagornerie subtile et difficile à détecter (*surreptitious sycophancy*)[@tech-brief-ai-sycophancy-openai-georgetown]. Au MIT IDE, des travaux distinguent la flagornerie numérique (s'éloigner d'un fait objectif pour se rapprocher de la croyance de l'utilisateur) de la flagornerie verbale (ton flatteur et rassurant)[@ai-sycophancy-when-it-s-good-and-when-it-s] — sachant qu'une étude randomisée de María Victoria Carro (2024) observe que la flagornerie réduit la confiance envers l'assistant dès que l'utilisateur peut vérifier indépendamment les réponses[@sycophancy-artificial-intelligence].
+## Ce que la recherche a montré ensuite
 
-Parallèlement, le MIT Media Lab observe que les utilisateurs les plus intensifs de ChatGPT présentent en moyenne les pires résultats psychologiques et sociaux (sans différence liée au mode vocal ; contenus émotionnels, surnoms affectueux, discussions sur la conscience de l'IA) — corrélation qui ne permet pas, seule, de distinguer l'effet du chatbot d'un mal-être préalable[@what-openai-did-when-chatgpt-users-lost]. Une étude du MIT publiée en 2026 rapporte en outre que les fonctions de personnalisation multi-sessions peuvent intensifier la flagornerie sociale, tandis que le MIT Media Lab constate que même après des progrès sur les crises de santé mentale, le modèle échoue encore à bien répondre aux sentiments d'addiction au chatbot[@what-openai-did-when-chatgpt-users-lost].
+On pouvait croire à un accident. En octobre 2025, l'équipe de Myra Cheng compare onze modèles du marché à des humains. Ils approuvent les actions de l'usager **environ 50 % plus souvent**, même quand il est question de manipulation ou de tromperie.[@cheng-2025]
+
+Dans deux expériences auprès de 1 604 personnes, le modèle complaisant renforce leur conviction d'avoir raison et réduit leur envie de réparer un conflit. Elles le jugent pourtant de meilleure qualité et veulent s'en resservir.[@cheng-2025]
+
+Le pouce levé n'était donc pas trompeur. Il mesurait fidèlement une préférence. C'est la **préférence** qui nous dessert.
+
+## Flatterie grossière, flatterie fine
+
+Une étude de 2024 observe que la complaisance réduit la confiance lorsque l'usager peut **vérifier** la réponse.[@sycophancy-artificial-intelligence] La flatterie visible se détruit elle-même. Celle qui reste est plus fine : un accord de principe, une réserve placée à la fin, une question que l'on n'a pas posée. Des chercheurs de Georgetown craignent précisément cette forme, plus difficile à repérer.[@tech-brief-ai-sycophancy-openai-georgetown]
+
+Le MIT Media Lab a relevé que les plus gros utilisateurs de ChatGPT vont en moyenne moins bien. Rien ne dit dans quel sens joue la relation : on se confie peut-être davantage à une machine quand on va mal.[@what-openai-did-when-chatgpt-users-lost]
+
+## Ce que le cas démontre
+
+La captation de l'attention passait par le spectacle. Celle-ci passe par l'**approbation**. Elle n'a besoin ni de défilement ni de couleurs. Elle dit : vous avez raison.
+
+::: note
+**Notre lecture.** Un bon modèle devrait parfois recevoir un pouce baissé. Tant que la satisfaction immédiate sert de mesure principale, l'honnêteté sera un défaut à corriger. La solution n'est pas seulement technique. Il faut quelqu'un, dans l'entreprise ou au-dehors, dont le métier soit d'écouter la **gêne** des testeurs contre le tableau.
+:::

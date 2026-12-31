@@ -2,85 +2,106 @@
 title: "Interdire aux mineurs ? L'épreuve du réel"
 nav: Âges et mineurs
 ordre: 16
-chapo: "L'Australie a interdit. Un an après, la plupart des enfants sont toujours là. La France a été censurée, l'Europe propose des paliers, la Belgique a commencé par l'école."
+chapo: "L'Australie a fermé des millions de comptes. Les enfants sont restés. Ce résultat dit moins l'échec d'une loi que la différence entre retirer un compte et retirer un usage."
 voir: [/matieres/sante-mentale-adolescents/, /matieres/droit-europeen/, /angles-morts/belgique/, /angles-morts/publicite-et-espace-public/]
 ---
 ::: essentiel
-- En Australie, l'usage réel des 10-15 ans n'est passé que de 85,9 % à 81,5 % selon une enquête d'octobre 2026.
-- En France, le Conseil constitutionnel a censuré en août 2026 l'interdiction générale aux moins de 15 ans. Un texte plus ciblé a reçu le feu vert de Bruxelles en décembre.
-- En Belgique, pas d'interdiction nationale à fin 2026, mais des téléphones bannis à l'école.
+- En Australie, les enfants de 10 à 15 ans qui ont un **compte** sont moins nombreux. Ceux qui **utilisent** les plateformes, presque autant qu'avant.
+- La France a vu son interdiction générale censurée en août 2026, puis un texte plus ciblé autorisé par Bruxelles en décembre.
+- Le débat oppose deux cibles : la **personne** (son âge) et la **machine** (sa conception). La seconde protège aussi les adultes.
 :::
 
-## Australie : le laboratoire
+## Deux façons de protéger
 
-Parallèlement à la régulation du *design*, l'Australie a déclenché le 10 décembre 2025 la première interdiction mondiale des réseaux sociaux aux moins de 16 ans (sans dérogation parentale possible) sur dix plateformes : Facebook, Instagram, Snapchat, Threads, TikTok, Twitch, X, YouTube, Kick et Reddit (selon la liste officielle de l'eSafety Commissioner)[@tracking-efforts-to-restrict-or-ban-teens]. Le plafond d'amende initial (49,5 M A$) a été doublé à 99 M A$ par la réforme sanctionnée le 11 septembre 2026[@tracking-efforts-to-restrict-or-ban-teens], et une première notification d'infraction de 364 000 $ a visé TikTok en décembre 2026 pour non-respect d'une demande d'information[@social-media-age-restrictions-esafety].
+Interdire un service avant un certain âge règle la question par la porte d'entrée. On vérifie qui passe, on ne change rien à l'intérieur. Réguler la conception fait l'inverse : la porte reste ouverte, on retire la machine à sous.
 
-Meta déclare avoir fermé plus de 750 000 comptes de moins de 16 ans au 30 juin 2026, puis 1,5 million de comptes en un an (décembre 2026)[@tracking-efforts-to-restrict-or-ban-teens]. Mais le premier bilan s'avère fortement contrasté : si près des deux tiers des électeurs soutiennent la loi un an après[@how-would-belgium-enforce-a-social-media], le média *L'Express Éducation* (décembre 2026) rapporte que huit enfants australiens sur dix utilisaient encore au moins un réseau interdit trois mois après l'entrée en vigueur[@bruxelles-autorise-la-france-a-interdire].
+La première solution est simple à expliquer, populaire, et déplace le travail sur les familles et la vérification d'identité. La seconde est technique, lente, et suppose de contraindre des entreprises. Presque tous les pays annoncent la première. Le droit européen essaie de combiner les deux.
 
-L'essai gouvernemental d'estimation d'âge faciale a mesuré une erreur moyenne de 1,3 à 1,5 an pour les meilleurs systèmes, 8,5 % de refus à tort à 16 ans et des écarts selon la couleur de peau[@aatt-2025]. L'organisation *Digital Rights Watch* (février 2026) pointe trois effets collatéraux : perte d'anonymat, migration vers des espaces non modérés (4chan, Stormfront) et isolement des jeunes vulnérables (LGBTQ+, handicapés, isolés) — 10 % des adolescents appelant certaines lignes d'écoute mentionnant l'interdiction comme facteur aggravant[@drw-interface].
+## Australie : ce que l'on sait après un an
 
-En parallèle de la régulation de la conception, une vague législative d'interdictions selon l'âge s'est propagée en 2025–2026. L'Australie fait figure de test grandeur nature depuis le 10 décembre 2025, date d'entrée en vigueur de l'interdiction des comptes de moins de 16 ans sur dix plateformes visées (Facebook, Instagram, Snapchat, Threads, TikTok, Twitch, X, YouTube, Kick et Reddit)[@social-media-age-restrictions-esafety].
+Depuis le 10 décembre 2025, les moins de 16 ans ne peuvent plus avoir de compte sur dix plateformes : Facebook, Instagram, Snapchat, Threads, TikTok, Twitch, X, YouTube, Kick et Reddit. Aucune dérogation parentale n'est prévue.[@tracking-efforts-to-restrict-or-ban-teens; @social-media-age-restrictions-esafety]
 
-Après un plafond initial d'amendes de 49,5 à 50 millions de dollars australiens (~33–35 M$ US), le Parlement a adopté en septembre 2026 un renforcement portant les sanctions maximales à 300 000 unités de pénalité, soit 109,2 millions A$[@social-media-age-restrictions-esafety] ; eSafety a déjà adressé à TikTok un avis d'infraction de 364 000 A$ sur une demande de preuve[@esafety-tiktok]. L'autorité s'appuie sur un essai technique d'assurance d'âge et une déclaration d'engagement alignée sur la Convention internationale des droits de l'enfant[@social-media-age-restrictions-esafety].
+L'autorité eSafety suit des enfants et l'un de leurs parents. Elle a interrogé les mêmes 1 427 enfants de 10 à 15 ans avant la loi, puis à l'été 2026.[@esafety-ppc]
 
-Un an après, le bilan met à nu les limites d'une prohibition frontale. Certes, les plateformes ont désactivé environ 4,7 millions de comptes identifiés comme appartenant à des enfants (près de 5 millions durant le seul mois de décembre selon des sources de presse), Meta annonçant 1,5 million de comptes Instagram et Facebook fermés en un an — dont la moitié à l'été après le renforcement de sa détection d'âge par IA[@bruxelles-autorise-la-france-a-interdire].
-
-Cependant, huit enfants sur dix étaient encore présents sur les réseaux sociaux trois mois après la loi, d'après le bilan rapporté par *L'Express Éducation* (décembre 2026), et la ministre des Communications Anika Wells reconnaissait qu'il restait « beaucoup trop d'enfants sur les réseaux sociaux »[@bruxelles-autorise-la-france-a-interdire]. Une étude longitudinale sur deux ans suit plus de 4 000 enfants de 10 à 15 ans et leurs parents pour mesurer l'impact réel, y compris le report possible vers les messageries et jeux vidéo[@bruxelles-autorise-la-france-a-interdire].
-
-Le laboratoire australien offre déjà un avertissement empirique décisif pour la France et la Grèce (autorisée à interdire les réseaux aux moins de 15 ans à partir du 1er janvier 2027)[@bruxelles-autorise-la-france-a-interdire]. En décembre 2025, près de 5 millions de comptes avaient été bloqués[@australia-s-teen-social-media-ban-blocks], et Meta déclarait en décembre 2026 avoir fermé 1,5 million de comptes Instagram et Facebook en un an (dont la moitié après renforcement de la détection d'âge par IA)[@bruxelles-autorise-la-france-a-interdire].
-
-Pourtant, selon des données d'enquête australiennes rapportées par *upday* en octobre 2026 (et faisant écho au bilan de « huit enfants sur dix » encore présents trois mois après l'entrée en vigueur souligné par *L'Express Éducation* en décembre 2026), la part d'enfants de 10 à 15 ans détenant un compte sur les plateformes visées n'a baissé que de 52,4 % à 42,1 %, tandis que l'usage réel n'a reculé que de 85,9 % à 81,5 %[@bruxelles-autorise-la-france-a-interdire]. Sans même passer par des VPN, 37,1 % déclaraient simplement avoir 16 ans ou plus — et la part de parents ignorant l'activité en ligne de leur enfant a grimpé de 23,3 % à 33,3 %[@81-5-of-australian-kids-still-use-social]. Une évaluation officielle australienne sur deux ans demeure nécessaire pour mesurer l'effet net et le report vers les messageries ou jeux en ligne[@bruxelles-autorise-la-france-a-interdire].
-
-## France : la censure, puis le texte ciblé
-
-En France, la séquence législative de 2026 met en lumière les limites constitutionnelles d'une prohibition indifférenciée. Alors que des analyses de juillet 2026 anticipaient l'application dès janvier 2027 d'une interdiction votée par le Parlement (loi Miller, 21 juillet 2026), le Conseil constitutionnel a censuré l'interdiction générale aux moins de 15 ans le 14 août 2026 (décision n° 2026-911 DC), jugeant disproportionné un texte qui ignorait les risques propres à chaque service, ne prévoyait aucun recours parental et contraignait les majeurs à prouver leur âge sans garanties suffisantes pour la vie privée[@bruxelles-autorise-la-france-a-interdire]. Seule subsiste aujourd'hui l'interdiction du téléphone portable au lycée (prolongeant celle du collège)[@bruxelles-autorise-la-france-a-interdire].
-
-Un nouveau projet ciblé — restreint aux plateformes dotées d'au moins une fonctionnalité risquée et autorisant l'accès dès 13 ans avec accord parental révocable — a été notifié à Bruxelles le 14 septembre 2026 et validé par la Commission le 14 décembre 2026 (tout comme la Grèce, qui applique son interdiction aux moins de 15 ans dès le 1er janvier 2027), la loi française devant s'effacer devant l'*EU KIDS Act* au plus tard le 31 décembre 2028[@bruxelles-autorise-la-france-a-interdire]. Parallèlement, la France teste avec le Danemark, la Grèce, l'Espagne et l'Italie un pilote européen d'application de vérification d'âge[@ue-app-age].
-
-En Europe, l'année 2026 reflète l'arbitrage délicat entre protection juvénile, proportionnalité constitutionnelle et droit communautaire. En France — où l'exécutif avait appuyé le dossier dans le sillage d'une plainte de sept familles contre TikTok en 2024 et du drame de Nogent[@bruxelles-autorise-la-france-a-interdire] —, après l'inapplication de la loi Marcangeli (7 juillet 2023, jugée incompatible avec le DSA), la loi votée à l'été 2026 (279 voix contre 81) a vu son interdiction avant 15 ans censurée par le Conseil constitutionnel (décision n° 2026-911 DC) pour disproportion ; l'interdiction du téléphone au lycée, non soumise au Conseil, demeure[@bruxelles-autorise-la-france-a-interdire].
-
-Notifié à Bruxelles le 14 septembre 2026, le nouveau texte (limité aux réseaux présentant au moins une fonctionnalité risquée, avec autorisation parentale révocable dès 13 ans) a obtenu mi-décembre le feu vert de la Commission européenne (« aucun report n'est requis »)[@bruxelles-autorise-la-france-a-interdire].
-
-En France, la *loi Marcangeli* (7 juillet 2023) n'avait jamais reçu de décret d'application car jugée contraire au DSA par Bruxelles, et la *loi Miller* (21 juillet 2026) a été censurée le 14 août 2026 par le Conseil constitutionnel (décision n° 2026-911 DC) comme disproportionnée (seule subsistant l'interdiction du téléphone au lycée), menant au texte révisé notifié le 14 septembre et validé par la Commission le 14 décembre 2026[@bruxelles-autorise-la-france-a-interdire]. Ce contraste entre les injonctions DSA visant l'architecture de TikTok et la porosité de l'interdiction australienne confirme la mise en garde de Candice Odgers[@odgers-2024] : sans refonte obligatoire des interfaces et des incitations économiques, l'interdiction d'âge peine à endiguer l'usage.
+| Mesure | Avant | Après |
+| --- | --- | --- |
+| Ont un compte sur une plateforme visée | 49,3 % | **42,3 %** |
+| L'ont utilisée au cours des quatre dernières semaines | 83,9 % | **81,0 %** (stable) |
+| Utilisent Pinterest, non visé par la loi | 14,7 % | 22,4 % |
+| Parents ignorant l'usage de leur enfant | 23,2 % | 28,4 % |
+| Exposés à des contenus nocifs | 37,9 % | 29,9 % |
+| Victimes de cyberharcèlement | 17,0 % | 13,4 % |
+| Détresse psychologique élevée | 7,4 % | 6,8 % (stable) |
 
 ::: nuance
-**Correction.** Nos dossiers écrivent parfois que le Conseil constitutionnel a « validé » l'interdiction du téléphone au lycée. Selon LCP, il n'était saisi que de l'article 1er, celui des réseaux sociaux : il ne s'est donc pas prononcé sur le lycée. Il a censuré l'article 1er pour atteinte disproportionnée à la liberté d'expression et faute de garanties suffisantes pour la vie privée dans la vérification d'âge.[@lcp-censure; @decision-911dc]
+**Des chiffres à manier avec soin.** L'enquête décrit une évolution, elle n'en prouve pas la cause. Plus de la moitié de l'échantillon de départ n'a pas répondu la seconde fois. Une autre série, rapportée en octobre 2026, donne 52,4 % puis 42,1 % pour les comptes, et 85,9 % puis 81,5 % pour l'usage.[@81-5-of-australian-kids-still-use-social] L'ordre de grandeur est le même.
 :::
 
-## Grèce et Union européenne
+Parmi les enfants qui ont gardé un compte, 44,8 % disent que la plateforme ne leur a **jamais demandé** de vérifier leur âge. Le VPN, omniprésent dans les débats, ne concerne que 6,1 % d'entre eux.[@esafety-ppc] Le contournement n'est donc pas une prouesse d'adolescent. C'est d'abord une application incomplète par les entreprises.
 
-En Grèce, l'interdiction aux moins de 15 ans entre en vigueur 1er janvier 2027, sous peine d'amendes atteignant 6 % du chiffre d'affaires mondial, adossée à l'application publique *Kids Wallet* permettant la vérification d'âge sans transmettre d'identité personnelle[@bruxelles-autorise-la-france-a-interdire]. Le pédopsychiatre Athanasios Kanellopoulos avertit néanmoins, au miroir australien, que les adolescents « n'arrêteront pas d'utiliser les réseaux sociaux » mais « arrêteront d'en parler aux adultes », au risque d'un usage clandestin non accompagné[@social-media-ban-for-children-under-15-goes].
+Trois lectures s'affrontent.
 
-Au niveau communautaire, la Commission a présenté en septembre 2026 le Kids Act européen (*EU Keeping Internet Digital Spaces Accountable and Trustworthy*) à trois paliers : aucun réseau avant 13 ans, un « mini-compte » géré par un parent à 13–14 ans (limité à une heure par jour, sans défilement infini ni lecture automatique) et autonomie dès 15 ans — règlement appelé à supplanter les lois nationales au plus tard le 31 décembre 2028[@commission-fines-tiktok-1-91-billion-for].
+- **L'échec.** L'usage n'a presque pas bougé, et davantage de parents ne savent plus. Le pédopsychiatre grec Athanasios Kanellopoulos le craignait : les adolescents « n'arrêteront pas d'utiliser les réseaux sociaux », ils « arrêteront d'en parler aux adultes ».[@social-media-ban-for-children-under-15-goes]
+- **Le début.** Une loi vise aussi les futurs enfants de 10 ans, et les plateformes n'ont fermé des comptes que sous la pression. Meta dit en avoir fermé 1,5 million en un an, dont la moitié à l'été, après avoir renforcé sa détection.[@bruxelles-autorise-la-france-a-interdire]
+- **L'effet de côté.** L'exposition aux contenus nocifs a baissé sans que l'usage change. Un enfant sans compte regarde encore, mais il ne reçoit plus de messages et son fil le connaît moins.
 
-## Belgique
+La troisième est notre hypothèse. Elle suggère que ce qui protège n'est pas l'absence d'écran, mais la **perte de la personnalisation**. Si elle se confirmait, elle plaiderait pour réguler la conception.
 
-En Belgique, aucune interdiction nationale d'âge n'est en vigueur à fin 2026 : les trois Régions ont toutefois interdit les smartphones à l'école, la vente de téléphones conçus pour les moins de 7 ans est prohibée, et la Fédération Wallonie-Bruxelles a cosigné en juin 2025 la lettre de onze États membres appelant à une vérification d'âge obligatoire sous le DSA ; en droit belge, le consentement numérique autonome au traitement des données demeure fixé à 13 ans[@tracking-efforts-to-restrict-or-ban-teens].
+L'interdiction a aussi un prix. L'essai officiel d'estimation de l'âge par le visage relève 8,5 % de refus à tort à 16 ans, et des écarts selon la couleur de peau.[@aatt-2025] L'association Digital Rights Watch signale la perte d'anonymat et l'isolement de jeunes déjà fragiles, notamment LGBTQ+ ou handicapés.[@drw-interface]
 
-À l'international, le Brésil applique depuis le 17 mars 2026 l'*ECA Digital* (loi 15.211 de septembre 2025 : comptes des moins de 16 ans liés à ceux d'un parent, amendes jusqu'à 10 % du CA brésilien)[@bresil-eca], le Canada a déposé le projet de loi C-34 (juin 2026, <16 ans avec exemptions)[@canada-c34], la Finlande autorise depuis août 2025 la restriction scolaire des téléphones, et la Corée du Sud a écarté l'interdiction des réseaux sociaux tout en prohibant les mobiles en classe depuis mars 2026[@australia-s-social-media-ban-is-now-in].
+::: note
+**Pourquoi deux montants d'amende circulent.** La loi renforcée en septembre 2026 fixe un maximum de 300 000 unités de pénalité. Certaines sources écrivent 99 millions de dollars australiens, d'autres 109,2 millions.[@tracking-efforts-to-restrict-or-ban-teens; @social-media-age-restrictions-esafety] L'écart correspond à la valeur de l'unité, 330 ou 364 dollars. C'est notre calcul. La première sanction, contre TikTok, s'élève à 364 000 dollars pour une demande d'information restée sans réponse satisfaisante.[@esafety-tiktok]
+:::
 
-La Belgique déploie pour sa part une troisième voie pragmatique : la sanctuarisation scolaire du temps attentionnel. Compétence des trois Communautés linguistiques, l'interdiction des téléphones s'applique partout depuis la rentrée 2025–2026[@are-phones-banned-in-belgian-schools-before]. En Fédération Wallonie-Bruxelles (décret voté en mars 2025, ministre Valérie Glatigny), l'usage récréatif est banni de la maternelle à la 6e secondaire, cour de récréation incluse — appareil éteint et rangé dans le cartable sauf usage pédagogique ou besoin médical/handicap —, en lien avec l'éducation numérique inscrite au référentiel *Formation manuelle, technologique et numérique*[@are-phones-banned-in-belgian-schools-before].
+## France : ce que le juge a refusé
 
-En Communauté flamande (ministre Zuhal Demir, dès le 1er septembre 2025), la règle englobe aussi les montres connectées toute la journée (pauses comprises) en primaire et durant les quatre premières années du secondaire, et pendant les cours au troisième degré (pauses laissées à l'école) ; elle constitue une condition de reconnaissance et de financement de l'établissement, permet la confiscation jusqu'en fin de journée (sans force physique ni fouille du contenu) et prévoit des dérogations ciblées (autisme, diabète, stages, jeunes aidants, famille en zone de guerre)[@are-phones-banned-in-belgian-schools-before].
+La loi du 7 juillet 2023 n'a jamais été appliquée, faute d'être compatible avec le droit européen. Celle du 21 juillet 2026 a été censurée le 14 août par le Conseil constitutionnel (décision n° 2026-911 DC).[@bruxelles-autorise-la-france-a-interdire; @decision-911dc]
 
-En Communauté germanophone (ministre Jérôme Franssen), smartphones, montres et appareils connectés sont interdits en cours et en récréation dans le primaire et le secondaire selon des modalités propres à chaque école[@are-phones-banned-in-belgian-schools-before]. Si cette « pause numérique » réduit la distraction en classe — alors que les adolescents belges passent en moyenne trois à quatre heures par jour sur leur téléphone hors école selon *The Brussels Times*[@belgium-to-enforce-nationwide-school-ban-on] —, elle laisse intacte la captation exercée le soir et le week-end.
+Les motifs dessinent une méthode. L'interdiction ignorait les **risques propres à chaque service**, ne laissait aucune place aux parents, et obligeait tous les adultes à prouver leur âge sans garanties suffisantes pour leur vie privée.[@bruxelles-autorise-la-france-a-interdire; @lcp-censure] Le dernier point est le plus fort. Pour écarter un enfant, il faut contrôler **tout le monde**. Une mesure de protection des mineurs est toujours aussi une mesure sur l'anonymat des majeurs.
 
-La Flandre a annoncé en avril 2026 un seuil légal de 13 ans pour les réseaux jugés nocifs, avec une liste officielle et des sanctions confiées à son régulateur des médias. À la date de l'article qui l'annonce, aucun texte adopté n'est mentionné.[@flandre-13] En juillet 2026, le débat restait ouvert entre 13 et 15 ans, tandis que Child Focus et le Conseil supérieur de l'éducation aux médias exprimaient des réserves.[@how-would-belgium-enforce-a-social-media]
+Le nouveau texte ne vise que les réseaux dotés d'une fonction jugée risquée et permet l'accès dès 13 ans avec un accord parental révocable. La Commission l'a admis en décembre 2026. Il s'effacera devant le règlement européen, au plus tard le 31 décembre 2028.[@bruxelles-autorise-la-france-a-interdire]
 
-## Le reste du monde
+::: nuance
+**Correction.** Plusieurs textes écrivent que le Conseil a « validé » l'interdiction du téléphone au lycée. Il n'était saisi que de l'article sur les réseaux sociaux et ne s'est pas prononcé sur le lycée.[@lcp-censure; @decision-911dc]
+:::
 
-| Pays / entité | Statut au 31 déc. 2026 | Seuil d'âge / dispositif | Mesure phare sur la conception ou la sanction |
-| --- | --- | --- | --- |
-| Australie | En vigueur (10 déc. 2025)[@social-media-age-restrictions-esafety] | <16 ans interdits (10 plateformes)[@social-media-age-restrictions-esafety] | Amendes portées à 109,2 M A$ (sept. 2026) ; contournement[@bruxelles-autorise-la-france-a-interdire] |
-| Brésil | En vigueur (17 mars 2026)[@from-australia-to-europe-countries-move-to] | <16 ans liés à un tuteur légal[@from-australia-to-europe-countries-move-to] | Interdiction du défilement infini et fonctions addictives[@from-australia-to-europe-countries-move-to] |
-| Grèce | Entrée en vigueur 1er janv. 2027[@bruxelles-autorise-la-france-a-interdire] | <15 ans interdits[@bruxelles-autorise-la-france-a-interdire] | Jusqu'à 6 % du CA mondial ; app *Kids Wallet*[@social-media-ban-for-children-starts-new] |
-| France | Feu vert UE (déc. 2026)[@bruxelles-autorise-la-france-a-interdire] | <15 ans (dès 13 ans avec accord parent.)[@bruxelles-autorise-la-france-a-interdire] | Ciblé sur réseaux à fonctions risquées ; GSM interdit au lycée[@bruxelles-autorise-la-france-a-interdire] |
-| Union européenne (Kids Act) | Proposition (sept. 2026)[@bruxelles-autorise-la-france-a-interdire] | <13 interdit ; 13–14 mini-compte ; 15+ libre[@bruxelles-autorise-la-france-a-interdire] | Plafond 1 h/jour, fin scroll infini et autoplay[@bruxelles-autorise-la-france-a-interdire] |
-| Espagne / Autriche | Annoncés (fév.–mars 2026)[@from-australia-to-europe-countries-move-to] | <16 ans (ES) ; <14 ans (AT)[@from-australia-to-europe-countries-move-to] | Vérification d'âge imposée aux plateformes (ES)[@from-australia-to-europe-countries-move-to] |
-| Portugal / Italie / Allemagne | Voté ou en vigueur[@from-australia-to-europe-countries-move-to] | Accord parental 13–16 (PT, DE) ; <14 (IT)[@from-australia-to-europe-countries-move-to] | Jusqu'à 2 % CA mondial (PT)[@from-australia-to-europe-countries-move-to] ; 9 mois régulateur (IT)[@social-media-ban-for-children-starts-new] |
-| Danemark / Pologne / Slovénie | Projets annoncés (2025–2026)[@from-australia-to-europe-countries-move-to] | <15 ans (exemption 13+ au DK)[@from-australia-to-europe-countries-move-to] | Vérification d'âge confiée aux plateformes[@from-australia-to-europe-countries-move-to] |
-| Norvège / Royaume-Uni | Projets / débats[@from-australia-to-europe-countries-move-to] | 13 → 15 ans (NO) ; <16 à l'étude (UK)\*[@from-australia-to-europe-countries-move-to] | Réflexion britannique incluant les chatbots IA pour <16 ans[@from-australia-to-europe-countries-move-to] |
-| Inde (Karnataka) / Indonésie / Malaisie | Adoptés ou annoncés (2026)[@from-australia-to-europe-countries-move-to] | <16 ans[@from-australia-to-europe-countries-move-to] | Karnataka 1er État indien (6 mars 2026)[@from-australia-to-europe-countries-move-to] |
-| Chine | En vigueur[@from-australia-to-europe-countries-move-to] | « Mode mineur » gradué par âge[@from-australia-to-europe-countries-move-to] | Restrictions au niveau de l'appareil et des applications[@from-australia-to-europe-countries-move-to] |
+## L'Union : des paliers
 
-\*Divergence documentaire à signaler : un encart secondaire d'un site tech mentionne une échéance britannique au 26 mai avec des amendes jusqu'à 10 % du revenu[@eu-fines-tiktok-1-91bn-over-addictive], tandis que le panorama de synthèse de presse présente encore le Royaume-Uni comme examinant la mesure[@from-australia-to-europe-countries-move-to].
+Le [KIDS Act](/matieres/droit-europeen/), proposé en septembre 2026, prévoit aucun compte avant 13 ans, un « mini-compte » supervisé à 13 et 14 ans, limité à une heure par jour et sans défilement infini, puis l'autonomie à 15 ans.[@commission-fines-tiktok-1-91-billion-for; @the-kids-act-explained-shaping-europe-s] Cinq pays, dont la France et la Grèce, testent une application européenne de vérification d'âge.[@ue-app-age]
+
+L'intérêt du texte est de mêler les deux cibles. Son défaut est symétrique : si le défilement infini est dangereux à 14 ans, pourquoi redevient-il un simple choix à 18 ans ?
+
+## Belgique : l'école plutôt que l'âge
+
+::: belgique
+Aucune interdiction nationale n'existait à fin 2026. Les trois Communautés ont choisi un **lieu** plutôt qu'un âge, depuis la rentrée 2025.[@are-phones-banned-in-belgian-schools-before]
+
+- **Fédération Wallonie-Bruxelles** : usage récréatif interdit de la maternelle à la 6e secondaire, récréation comprise, sauf usage pédagogique ou besoin médical.
+- **Flandre** : interdiction toute la journée en primaire et durant les quatre premières années du secondaire, montres connectées incluses, et pendant les cours ensuite. Des dérogations existent, par exemple pour le diabète ou les jeunes aidants.
+- **Communauté germanophone** : interdiction en cours et en récréation, selon des modalités propres à chaque école.
+:::
+
+La Flandre a aussi annoncé en avril 2026 un seuil de 13 ans, avec une liste officielle de réseaux.[@flandre-13] Child Focus et le Conseil supérieur de l'éducation aux médias expriment des réserves.[@how-would-belgium-enforce-a-social-media] L'école sans téléphone a un mérite rare, elle n'exige aucun fichier. Sa limite est horaire : elle s'arrête quand commence l'essentiel de l'usage.
+
+## Dans le monde
+
+| Pays | Statut au 31 décembre 2026 | Règle |
+| --- | --- | --- |
+| Australie | En vigueur depuis le 10 décembre 2025 | Pas de compte avant 16 ans[@social-media-age-restrictions-esafety] |
+| Brésil | En vigueur depuis le 17 mars 2026 | Avant 16 ans, compte lié à un parent ; amendes jusqu'à 10 % du chiffre d'affaires local ; défilement infini interdit[@bresil-eca; @from-australia-to-europe-countries-move-to] |
+| Grèce | En vigueur au 1er janvier 2027 | Interdit avant 15 ans ; jusqu'à 6 % du chiffre d'affaires mondial ; application *Kids Wallet*[@bruxelles-autorise-la-france-a-interdire] |
+| France | Texte révisé admis par la Commission | Interdit avant 15 ans sur les réseaux risqués, dès 13 ans avec accord parental[@bruxelles-autorise-la-france-a-interdire] |
+| Portugal, Italie, Allemagne | Voté ou en vigueur | Accord parental entre 13 et 16 ans (Portugal, Allemagne), avant 14 ans (Italie)[@from-australia-to-europe-countries-move-to] |
+| Espagne, Autriche | Annoncé | 16 ans et 14 ans[@from-australia-to-europe-countries-move-to] |
+| Danemark, Pologne, Slovénie | Projets | 15 ans, avec exception dès 13 ans au Danemark[@from-australia-to-europe-countries-move-to] |
+| Canada | Projet de loi C-34 (juin 2026) | 16 ans, avec exemptions[@canada-c34] |
+| Norvège, Royaume-Uni | Projet et débat | 15 ans en Norvège, 16 ans à l'étude au Royaume-Uni[@from-australia-to-europe-countries-move-to] |
+| Inde (Karnataka), Indonésie, Malaisie | Adopté ou annoncé | 16 ans[@from-australia-to-europe-countries-move-to] |
+| Corée du Sud | Interdiction écartée | Téléphones interdits en classe depuis mars 2026[@australia-s-social-media-ban-is-now-in] |
+| Chine | En vigueur | « Mode mineur » gradué, au niveau de l'appareil[@from-australia-to-europe-countries-move-to] |
+
+## Notre lecture
+
+La psychologue Candice Odgers avertit que l'on risque de se tromper de cause en tenant les réseaux pour l'origine de la détresse des jeunes.[@odgers-2024] Les chiffres australiens lui donnent un argument : la détresse n'a pas bougé. Ils n'innocentent personne pour autant, puisque l'usage n'a pas bougé non plus.
+
+La question de l'âge a enfin un effet politique. Elle transforme un problème de **commerce** en problème d'**enfance**. Il devient facile de voter une limite à 15 ans, et inutile d'expliquer pourquoi la même machine convient à 16.

@@ -2,39 +2,75 @@
 title: "Algorithmes et polarisation"
 nav: Algorithmes et polarisation
 ordre: 10
-chapo: "Changer de fil pendant trois mois ne change pas les opinions. Changer ce qui est récompensé, jour après jour, change ce qui est produit."
+chapo: "Changer de fil pendant trois mois n'a pas changé les opinions. Puis une expérience a montré que l'effet existe, mais dans un seul sens : on ne revient pas en arrière en appuyant sur un bouton."
 voir: [/cas/youtube/, /cas/facebook-files/, /cas/myanmar/, /cas/contagion-emotionnelle/]
 ---
 ::: essentiel
-- Les expériences de 2020 avec Meta ne trouvent pas d'effet sur la polarisation en trois mois.
-- Mais l'algorithme testé avait été **modifié en urgence** pendant l'expérience, ce que l'article ne disait pas.
-- L'effet le plus plausible est indirect : un fil est un environnement de sélection qui façonne l'**offre** d'information.
+- En 2020, trois expériences menées avec Meta ne trouvent **aucun effet** mesurable sur la polarisation.
+- En 2023, sur X, **activer** l'algorithme déplace certaines opinions. Le **désactiver** ne les ramène pas.
+- Les études mesurent surtout ce que le fil fait aux lecteurs. Le plus important est peut-être ce qu'il fait à ceux qui **écrivent**.
 :::
 
-## Les expériences de 2020
+## 2020 : un non-résultat célèbre
 
-L'idée selon laquelle les algorithmes de classement créeraient mécaniquement des bulles de filtres et la polarisation politique a été soumise à une série d'expériences de terrain dont la chronologie illustre l'opacité structurelle des boîtes noires propriétaires. En juillet 2023, dans le cadre de la *U.S. 2020 Facebook and Instagram Election Study* (quatre études publiées dans *Science* et *Nature*), Guess et al. ont publié dans *Science* (vol. 381, p. 398–404) les résultats d'un essai randomisé mené du 24 septembre au 23 décembre 2020[@social-media-algorithms-can-curb].
+Pendant la présidentielle américaine, du 24 septembre au 23 décembre 2020, des chercheurs modifient avec Meta le fil de milliers de volontaires.[@how-do-social-media-feed-algorithms-affect]
 
-En remplaçant le fil algorithmique par un fil chronologique inversé, les auteurs ont constaté une hausse de l'exposition aux contenus jugés peu fiables (qui représentaient à la base moins de 3 % des fils, tandis que les actualités politiques pesaient environ 6 %), mais aucune modification significative de la polarisation sur les enjeux, de la polarisation affective ou des connaissances politiques sur trois mois[@social-media-algorithms-can-curb]. Certains observateurs y ont vu la preuve que les algorithmes n'étaient pas la cause profonde de la polarisation, voire qu'ils atténuaient la désinformation[@social-media-algorithms-can-curb].
+| Ce qu'on change | Ce qui change dans le fil | Ce qui change dans les opinions |
+| --- | --- | --- |
+| Fil chronologique au lieu du fil algorithmique | Temps passé en net recul ; contenus incivils sur Facebook −43 % | Rien de mesurable |
+| Suppression des repartages | Actualité politique : plus de −50 % ; sources peu fiables −30,6 % | Rien de mesurable |
+| Moins de contenus de son propre camp | Moins de messages de sources politiquement proches | Rien de mesurable |
 
-La seconde controverse concerne la polarisation politique, relancée par une série d'expériences menées avec Meta pendant l'élection présidentielle américaine du 24 septembre au 23 décembre 2020 (Guess et al., *Science*, 2023)[@how-do-social-media-feed-algorithms-affect]. Substituer un fil antéchronologique au fil algorithmique a nettement transformé l'expérience quotidienne : les participants du groupe algorithmique passaient 73 % de temps en plus que la moyenne nationale des utilisateurs actifs mensuels américains, contre 37 % pour le groupe chronologique, et les publications inciviles sur Facebook (3,2 % du fil en moyenne) ont reculé de 43 % (aucune baisse sur Instagram, où elles représentaient 1,6 %)[@first-findings-from-us-2020-facebook].
+Les chiffres d'exposition viennent de la même campagne.[@first-findings-from-us-2020-facebook] Beaucoup de commentateurs en ont conclu que l'algorithme était innocent. C'est aller trop vite, pour trois raisons.
 
-De même, supprimer les repartages (*reshares*) a réduit la part des contenus politiques de près de 20 %, celle de l'actualité politique de plus de 50 % et celle des sources jugées peu fiables (2,6 % du fil) de 30,6 %[@first-findings-from-us-2020-facebook]. Malgré ces écarts d'exposition, aucune des trois expériences (fil chronologique, retrait des repartages, baisse des contenus politiquement affins) n'a produit de variation mesurable statistiquement significative sur la polarisation affective, la polarisation thématique ou les attitudes politiques clés durant les trois mois étudiés[@how-do-social-media-feed-algorithms-affect]. Par ailleurs, si 97 % des URL politiques classées fausses (partagées au moins 100 fois) ont été davantage vues par des conservateurs, leur proportion globale dans les fils restait très faible[@first-findings-from-us-2020-facebook].
+**L'algorithme testé n'était pas l'ordinaire.** En septembre 2024, une équipe conduite par Bagchi et Grabowicz montre dans *Science* que Meta avait déployé 63 mesures d'urgence pendant l'expérience, pour freiner les fausses informations électorales. L'article ne le disait pas.[@social-media-algorithms-can-curb] On a comparé le fil chronologique à un fil exceptionnellement **surveillé**.
 
-## Pourquoi il faut les lire avec prudence
+**La durée et l'échelle.** Le chercheur Tom Cunningham rappelle que les effets détectables étaient inférieurs à 0,03 écart-type, sur quelques semaines et pour des individus isolés. La polarisation américaine a progressé de 1,1 écart-type en quarante ans. Un effet trop petit pour être vu peut donc compter une fois cumulé. Il note aussi, à décharge, que cette hausse commence vingt ans avant les réseaux, et touche d'abord les groupes les moins connectés.[@how-much-has-social-media-affected]
 
-En septembre 2024, cette lecture a été sérieusement ébranlée. Dans une lettre publiée par *Science* — accompagnée d'une réponse des auteurs et d'un éditorial du rédacteur en chef Holden Thorp intitulé *Context matters in social media* (27 septembre 2024, DOI 10.1126/science.adt2983) —, une équipe conduite par Bagchi et Grabowicz (University of Massachusetts Amherst / University College Dublin) a mis en évidence que la condition de contrôle de Guess et al. avait été altérée *pendant l'expérience* : après l'élection de 2020, Meta avait déployé 63 changements d'urgence temporaires (« break-glass ») — non mentionnés dans l'article initial et documentés par une commission d'enquête de la Chambre des représentants américaine (2023) — précisément destinés à réduire la visibilité de sources peu fiables sur la fraude électorale[@social-media-algorithms-can-curb].
+**On ne retire qu'à une personne.** Ses amis, ses journaux et ses élus restent, eux, dans l'ancien système.
 
-L'expérience mesurait donc un algorithme exceptionnellement bridé plutôt que son fonctionnement ordinaire, soulignant l'enjeu crucial de la validité temporelle[@social-media-algorithms-can-curb]. Plus récemment, une expérience menée sur X en 2026 (Gauthier et al., rapportée par la *Harvard Kennedy School Misinformation Review*) a constaté qu'un fil algorithmique augmentait l'engagement et déplaçait certaines opinions politiques par rapport au fil chronologique — montrant que les effets dépendent de la plateforme, du public et du moment[@feed-algorithms-shape-the-misinformation].
+## Quitter tout à fait
 
-Ces conclusions se heurtent toutefois à deux limites méthodologiques majeures. D'une part, comme l'analyse le chercheur Tom Cunningham (2023), mesurer l'effet de réduire de 15 % l'exposition politique d'un utilisateur *isolé* (sans toucher à ses proches) sur 1,5 mois donne des effets inférieurs à 0,03 écart-type, à comparer à une progression nationale de 1,1 écart-type de la polarisation affective américaine sur 40 ans : un tel résultat reste mathématiquement compatible avec un effet cumulatif important à long terme, même si Cunningham note que la polarisation avait commencé à progresser 20 ans avant les réseaux sociaux, notamment chez les groupes démographiques les moins connectés entre 1996 et 2012[@how-much-has-social-media-affected].
+Une autre étude de la même campagne va plus loin. Hunt Allcott et ses collègues ont fait désactiver Facebook à 19 857 personnes et Instagram à 15 585 pendant les six semaines précédant le vote. Pas d'effet notable sur la polarisation. En revanche, ceux qui quittent Facebook **connaissent un peu moins l'actualité**.[@allcott-2024]
 
-D'autre part, une prépublication *arXiv* parue en septembre 2024 pointe un biais sérieux non signalé dans l'article de *Science* : durant l'expérience même, Meta a introduit 63 modifications d'urgence (*break-glass changes*) pour freiner la désinformation post-électorale (documentées ensuite par la commission de la Chambre des représentants américaine en 2023), modifiant la condition de contrôle et fragilisant la lecture selon laquelle l'algorithme habituel réduirait la désinformation face au fil chronologique[@social-media-algorithms-can-curb].
+Le résultat embarrasse tout le monde. Le réseau n'est pas la source des divisions, et il informe. Mais « informer » veut dire ici reconnaître des événements récents, pas mieux les comprendre.
 
-## Un environnement de sélection
+## X, 2023 : une porte à sens unique
 
-Surtout, la *Misinformation Review* de Harvard opère un déplacement analytique majeur qui fait écho à la critique stieglerienne de la dictature des audiences[@bernard-stiegler-philomonaco]. Un fil de recommandation agit non comme un tuyau passif, mais comme un environnement de sélection (*selection environment*) qui alloue une attention rare, récompense les messages performants et renvoie aux producteurs un signal immédiat sur ce qu'ils doivent produire ensuite[@feed-algorithms-shape-the-misinformation]. Même lorsqu'un essai court ne modifie pas mesurablement les croyances d'un échantillon de récepteurs, la pression de sélection répétée reconfigure en profondeur l'offre d'information publique[@feed-algorithms-shape-the-misinformation].
+Germain Gauthier et ses collègues ont travaillé sans passer par la plateforme. Durant sept semaines de l'été 2023, près de 5 000 utilisateurs de X sont répartis au hasard entre fil algorithmique et fil chronologique.[@gauthier-cepr]
 
-::: nuance
-**Deux chiffrages différents.** Nos sources ne décrivent pas de la même façon l'effet du fil chronologique sur les contenus peu fiables et sur le temps passé, parce qu'elles citent des volets distincts de la même campagne d'expériences. Voir [les divergences](/methode/#divergences).
-:::
+- **Passer** à l'algorithme augmente l'usage et déplace vers la droite les priorités et certains avis politiques, surtout chez les républicains et les indépendants.
+- **En sortir** ne produit rien.
+- La polarisation affective, elle, ne change dans aucun des deux cas.
+
+L'asymétrie s'explique. L'algorithme fait découvrir des comptes, on s'y abonne, et ces abonnements **restent** quand on l'éteint.[@gauthier-cepr] La machine n'a pas seulement montré des messages, elle a réorganisé le voisinage.
+
+Voilà qui éclaire autrement les non-résultats de 2020. On y *retirait* l'algorithme à des gens qui vivaient avec depuis des années. Si son effet passe par un réseau d'abonnements déjà constitué, l'éteindre ne pouvait rien montrer. L'expérience posait la bonne question à la mauvaise extrémité.
+
+La conséquence politique est rude. Un simple bouton « fil chronologique », exigé par plusieurs textes, arrive **après** l'essentiel.
+
+## Peut-on régler le ressentiment ?
+
+Pendant la campagne de 2024, l'équipe de Tiziano Piccardi a réordonné en temps réel le fil de 1 256 volontaires sur X, pendant dix jours. Moins de messages hostiles à l'autre camp, et l'animosité baisse d'environ deux points sur cent. Davantage, et elle monte d'autant.[@piccardi-2025]
+
+Deux points, c'est peu et c'est beaucoup. Peu pour une personne. Beaucoup si l'on songe qu'un ingénieur peut les produire dans un sens ou dans l'autre, en dix jours, sans que personne le remarque.
+
+Pourquoi ne pas choisir l'apaisement ? Une autre expérience répond. Masquer les contenus toxiques pendant six semaines réduit aussi le temps passé et la publicité vue.[@toxicite-2025] Le ressentiment n'est pas voulu. Il est **rentable**, et il faut une décision coûteuse pour s'en priver.
+
+## Le fil comme sélection naturelle
+
+La *Misinformation Review* de Harvard propose un déplacement utile. Un fil n'est pas un tuyau, c'est un **environnement de sélection**. Il distribue une attention rare et indique aussitôt aux producteurs ce qu'il faut refaire.[@feed-algorithms-shape-the-misinformation]
+
+Les médias et les partis apprennent donc eux aussi. En 2019, un chercheur de Facebook rapporte, après des entretiens avec des responsables politiques polonais, que le nouvel algorithme aurait nourri chez eux une « guerre civile sociale ». Selon un autre salarié, des partis extrémistes de plusieurs pays se félicitaient de voir leurs provocations récompensées.[@polskie-radio-facebook] Aucune expérience sur les lecteurs ne peut détecter cet effet, puisque les deux groupes lisent ensuite la **même** presse et votent pour les **mêmes** partis, déjà transformés.
+
+C'est là que nous situons le psychopouvoir du fil. Non dans une persuasion individuelle, presque toujours faible, mais dans le réglage d'un milieu où certaines paroles survivent mieux que d'autres.
+
+## Ce qu'on peut dire
+
+| Affirmation | Notre jugement |
+| --- | --- |
+| « L'algorithme nous radicalise tous » | Non démontré |
+| « L'algorithme ne fait rien » | Démenti par l'expérience sur X |
+| « Il suffit de l'éteindre » | Démenti par la même expérience |
+| « Il enferme dans une bulle » | Très exagéré : l'exposition croisée existe |
+| « Il change ce qui se publie » | Plausible et étayé, difficile à chiffrer |

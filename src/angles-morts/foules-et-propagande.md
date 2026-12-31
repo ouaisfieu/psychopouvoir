@@ -2,30 +2,51 @@
 title: "Foules et propagande : un siècle avant les plateformes"
 nav: Foules et propagande
 ordre: 9
-chapo: "Le Bon, Tchakhotine, Lippmann, Ellul, Herman et Chomsky : ils avaient déjà posé presque toutes les questions."
+chapo: "Un siècle d'auteurs a annoncé la toute-puissance de la propagande. Depuis dix ans, on sait la mesurer dans l'Allemagne nazie et au Rwanda. Le résultat est plus inquiétant, et plus instructif, que la légende."
 voir: [/cas/bernays/, /concept/genealogie/, /angles-morts/publics-actifs/, /matieres/guerre-cognitive/]
 ---
 ::: essentiel
-- Le Bon (1895) décrit des foules suggestibles. Son livre a servi les démagogues autant que ceux qui les craignaient.
-- Tchakhotine a mis Pavlov au service de l'antifascisme. La technique n'appartient donc à aucun camp.
-- Ellul ajoute l'idée la plus utile : nous avons **besoin** de propagande.
+- La radio nazie a convaincu là où l'antisémitisme était ancien. Là où il était faible, elle a eu **l'effet inverse**.
+- Au Rwanda, une étude attribue à la radio environ un dixième de la participation au génocide, surtout par entraînement des villages voisins.
+- Les foules ne perdent pas la raison. Elles suivent des normes, que l'on peut observer.
 :::
 
-## Gustave Le Bon
+## Le Bon, ou la foule vue du balcon
 
-*Psychologie des foules* paraît en 1895. Le Bon y soutient que l'individu en foule perd son jugement et devient suggestible.[@larousse-lebon] L'influence du livre fut immense, sa valeur scientifique est faible, et sa peur des masses est celle d'une élite devant la démocratie.
+*Psychologie des foules* paraît en 1895. L'individu en foule y perd son jugement et devient suggestible.[@larousse-lebon] L'influence du livre est immense.
 
-## Serge Tchakhotine
+Stephen Reicher l'a confronté à une émeute. En avril 1980, à St Pauls, un quartier de Bristol, une descente de police tourne à l'affrontement. Si Le Bon avait raison, la violence serait sans forme. Or les participants visent la police et presque elle seule. Celui qui s'en prend à des voitures particulières se fait rappeler à l'ordre. La police partie, la foule s'arrête **aux limites du quartier** et règle la circulation.[@reicher-1984]
 
-Biologiste, élève de Pavlov, Tchakhotine conçoit en 1932 la campagne des **Trois Flèches** pour le Front de fer allemand. Il oppose au nazisme des symboles, des rythmes et des défilés, organisés selon des méthodes inspirées de Pavlov et du taylorisme.[@diehl-chakhotin] Sa réflexion pose une question toujours ouverte : peut-on défendre la démocratie avec les armes de la suggestion ?
+Une foule n'est donc pas l'absence de soi. C'est le passage à un « nous », avec ses règles. Reicher ajoute une remarque sur l'origine de la théorie : elle conseillait des autorités effrayées, et elle a laissé hors du tableau l'autre moitié de la scène, la police.[@reicher-1984]
 
-## Walter Lippmann et la « fabrication du consentement »
+## Tchakhotine : la suggestion au service du bien ?
 
-Lippmann, dans *Public Opinion* (1922), constate que nous agissons à partir d'images simplifiées du monde, et parle de *manufacture of consent*. Bernays en fait un métier. Edward Herman et Noam Chomsky reprennent l'expression en 1988 pour la critiquer : selon eux, la propriété des médias, la publicité et les sources officielles filtrent l'information sans qu'il faille de censeur.[@manufacturing-consent-wp]
+Biologiste, élève de Pavlov, Serge Tchakhotine conçoit en 1932 la campagne des **Trois Flèches** pour le Front de fer allemand. Il oppose au nazisme des symboles, des rythmes et des défilés.[@diehl-chakhotin] Sa question reste ouverte : peut-on défendre la démocratie avec les armes de la suggestion ?
 
-## Jacques Ellul
+On dispose aujourd'hui d'un début de réponse, qu'il ne pouvait pas connaître.
 
-*Propagandes* (1962) déplace le problème.[@ellul-wp]
+## La propagande nazie, mesurée
+
+Maja Adena, Ruben Enikolopov, Maria Petrova, Veronica Santarosa et Ekaterina Zhuravskaya ont comparé les régions allemandes selon la qualité de réception de la radio.[@adena-2015]
+
+1. **Avant 1933**, quand la république de Weimar contrôle les ondes, la radio *freine* la progression nazie.
+1. **Dès que Hitler devient chancelier**, le même instrument change de sens et l'aide.
+1. **Ensuite**, il favorise les adhésions au parti, les actes antisémites et les dénonciations.
+1. **Mais pas partout.** L'effet est fort là où l'antisémitisme est ancien. Là où il était historiquement faible, la propagande **se retourne** contre ses auteurs.
+
+Il faut mesurer ce que cela défait. La radio n'est pas mauvaise en soi : elle a servi la démocratie jusqu'à ce qu'on la lui prenne. Et le public n'est pas une cire. Le même message a renforcé des haines et suscité des refus.
+
+## Le Rwanda : l'effet par le voisin
+
+David Yanagizawa-Drott a utilisé le relief du Rwanda, qui bloque l'émetteur de la station RTLM derrière certaines collines. Il attribue à ses émissions environ **10 %** de la participation au génocide de 1994, soit quelque 51 000 personnes. Pour les violences commises en milice, la part monte à près de 30 %, et passe surtout par **l'entraînement des villages voisins**.[@yanagizawa-2014]
+
+Neuf dixièmes ne s'expliquent donc pas par la radio. L'auteur reconnaît des limites : la participation est mesurée par les poursuites judiciaires, et l'écoute est déduite du terrain.[@yanagizawa-2014] Mais un dixième d'un génocide n'est pas un « effet faible ». Ce chiffre devrait servir d'avertissement à tous ceux qui utilisent le mot.
+
+Le mécanisme compte autant que la taille. La radio n'a pas seulement convaincu des individus, elle a **coordonné** : chacun savait que les autres avaient entendu.
+
+## Ellul : pourquoi nous en redemandons
+
+*Propagandes* (1962) avait posé la question que les économistes ne posent pas.[@ellul-wp]
 
 | Distinction | D'un côté | De l'autre |
 | --- | --- | --- |
@@ -33,10 +54,14 @@ Lippmann, dans *Public Opinion* (1922), constate que nous agissons à partir d'i
 | Effet | **Agitation** : soulever, vite | **Intégration** : rendre conforme, longtemps |
 | Circulation | **Verticale** : du chef aux masses | **Horizontale** : par le groupe lui-même |
 
-Pour Ellul, la propagande moderne cherche moins à changer les idées qu'à provoquer l'action. Et elle répond à un **besoin** : celui d'un individu isolé qui veut se sentir informé et participant.[@ellul-wp]
+Pour Jacques Ellul, la propagande répond à un **besoin**, celui d'un individu isolé qui veut se sentir informé et participant. Un réseau social est assez bien décrit par trois de ces termes : sociologique, d'intégration, horizontal. Les mesures allemandes et rwandaises portent sur l'agitation. L'intégration, elle, reste **non mesurée**, parce qu'elle n'a pas de dehors auquel la comparer.
 
-Un réseau social est assez bien décrit par trois de ces termes : sociologique, d'intégration, horizontal. Ellul les a écrits avant l'arrivée d'internet.
+## Lippmann, puis Herman et Chomsky
 
-## Ce que l'on gagne à les relire
+Walter Lippmann constate en 1922 que nous agissons à partir d'images simplifiées du monde, et parle de *manufacture of consent*. [Bernays](/cas/bernays/) en fait un métier. En 1988, Edward Herman et Noam Chomsky reprennent l'expression pour la critiquer : la propriété des médias, la publicité et les sources officielles filtrent l'information sans qu'il faille de censeur.[@manufacturing-consent-wp] Leur modèle a une vertu, il se passe de complot. Il a un angle mort, le public, que l'on ne voit jamais lire. La page [Publics actifs](/angles-morts/publics-actifs/) part de là.
 
-Ces auteurs rappellent que la manipulation de masse a été annoncée à chaque média nouveau, et presque toujours exagérée. Ils rappellent aussi que le problème est réel. L'erreur est de croire que l'on découvre.
+## Trois règles à retenir
+
+1. **La propagande amplifie, elle crée rarement.** C'est aussi ce que constate la [Sûreté de l'État](/angles-morts/belgique/) à propos des opérations russes.
+1. **Elle passe par le groupe.** Savoir que les autres ont entendu change plus que d'avoir entendu soi-même.
+1. **Elle dépend de qui tient l'antenne.** À Weimar, la même technique a servi puis trahi la démocratie en quelques semaines. La question de la propriété des canaux précède celle des contenus.

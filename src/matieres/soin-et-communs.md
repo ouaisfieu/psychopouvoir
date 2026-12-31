@@ -2,74 +2,87 @@
 title: "Soin, communs et alternatives"
 nav: Soin et communs
 ordre: 18
-chapo: "Que faire ? Agir sur les systèmes avant de sermonner les individus, et construire des lieux où l'attention se cultive au lieu de se vendre."
+chapo: "Que faire ? Pas seulement se déconnecter. Des réseaux sans publicité existent, une clinique apprend avec des parents, un hôpital s'est soigné lui-même. Tous ces remèdes ont une limite que leurs partisans taisent."
 voir: [/cas/plaine-commune/, /grille/, /angles-morts/ecologie-de-l-attention/, /angles-morts/psychiatrie/]
 ---
 ::: essentiel
-- Fermer des onglets aide un peu. Changer les règles de conception aide tout le monde.
-- Les réseaux décentralisés prouvent qu'un fil sans publicité comportementale est possible, à petite échelle.
-- Les expériences de territoires contributifs sont prometteuses, mais **aucune évaluation indépendante** n'en mesure les effets.
+- Les conseils individuels aident un peu et reportent la charge sur chacun. Changer les règles de conception aide tout le monde.
+- Un fil sans publicité comportementale est **possible**. Il reste minuscule, parce que l'on ne quitte pas un réseau seul.
+- Aucune des alternatives présentées ici n'a reçu d'évaluation indépendante solide.
 :::
 
-## Des architectures alternatives
+## Trois sens du mot « soin »
 
-Sur le terrain architectural, l'alternative au psychopouvoir publicitaire repose en 2026 sur deux protocoles ouverts — ActivityPub (Mastodon et le *Fediverse*) et AT Protocol (Bluesky) — qui renoncent tous deux, à ce stade, à la publicité comportementale[@activitypub-vs-atprotocol-understanding-the].
+On mélange souvent trois choses.
 
-| Critère (relevés fin 2026) | Mastodon (Fediverse / ActivityPub) | Bluesky (AT Protocol) | Threads / X (centralisés) |
+- **Le soin de soi** : dormir, éteindre, choisir. Nécessaire, et insuffisant contre un [piège collectif](/matieres/design-persuasif/).
+- **Le soin comme réparation** : des médecins, des lignes d'écoute, des classes sans téléphone. On traite les conséquences.
+- **Le soin comme institution** : construire des lieux où l'attention se forme. C'est le sens de Stiegler, et le plus exigeant.
+
+Le premier est partout, parce qu'il ne dérange personne.
+
+## Des réseaux sans machine à sous
+
+Deux protocoles ouverts font fonctionner des réseaux sans publicité comportementale.[@activitypub-vs-atprotocol-understanding-the]
+
+| | Mastodon | Bluesky | Threads, X |
 | --- | --- | --- | --- |
-| Gouvernance / Architecture | Open-source, standard W3C, fédération pair-à-pair entre serveurs[@activitypub-w3c] | Bluesky PBC (public benefit corporation), modèle *hub-and-spoke*[@kleppmann-2024] | Meta / X Corp. (propriétaires)[@the-top-10-social-media-sites-platforms] |
-| Comptes enregistrés | 10,25 M (7 042 serveurs, 7 déc. 2026) à 10,35 M (4 954 serveurs déclarants, 1er nov. 2026) ; *Fediverse* entier FediDB : 14,08 M (31 281 serveurs)[@mastodon-vs-bluesky-in-2026-users-limits] | 48,1 M (compteur public 7 déc. 2026 ; 47 M oct. 2026 ; 43 M déclarés mars 2026 ; 41,41 M fin 2025) ; 17,1 M de DIDs publiant des enregistrements (Microcosm UFOs)[@bluesky-statistics-2026-47m-accounts-3m] | Non comparables sur la même base[@the-top-10-social-media-sites-platforms] |
-| Utilisateurs actifs | 692 000 à 717 000 MAU (Mastodon) ; 950 630 MAU (*Fediverse* total)[@mastodon-vs-bluesky-in-2026-users-limits] | ~3 M DAU estimés (ratio DAU/MAU ~29 % juin 2026 ; contre ~3,5 M / ~9 % des inscrits fin 2025) ; ~975 000 comptes ont « aimé » un post le 6 déc. 2026[@bluesky-statistics-2026-47m-accounts-3m] | Threads : 500 M+ MAU ; X : 550 M MAU[@the-top-10-social-media-sites-platforms] |
-| Modèle de fil / Algorithme | Aucun algorithme : strictement chronologique (+ listes manuelles)[@activitypub-vs-atprotocol-understanding-the] | Chronologique par défaut + flux et algorithmes personnalisés au choix[@kleppmann-2024] | Pilotage algorithmique d'engagement ; liens externes fréquemment pénalisés[@bluesky-vs-mastodon-vs-threads-vs-x-the] |
-| Portabilité & limites | Migration des abonnés uniquement (sans les anciens posts ; délai 30 j)[@mastodon-migration] ; friction d'inscription | Portabilité complète des données (PDS), mais 3 points de centralisation[@atproto-spec; @kleppmann-2024] | Aucune portabilité souveraine |
+| Qui décide | Des milliers de serveurs indépendants[@activitypub-w3c] | Une entreprise d'intérêt public[@kleppmann-2024] | Une entreprise |
+| Le fil | Chronologique | Au choix de l'usager, algorithmes compris[@kleppmann-2024] | Réglé pour l'engagement |
+| Comptes | Environ 10 millions[@mastodon-vs-bluesky-in-2026-users-limits] | 48,1 millions[@bluesky-statistics-2026-47m-accounts-3m] | 500 à 550 millions d'actifs par mois[@the-top-10-social-media-sites-platforms] |
+| Actifs | Environ 700 000 par mois[@mastodon-vs-bluesky-in-2026-users-limits] | Environ 3 millions par jour (estimation)[@bluesky-statistics-2026-47m-accounts-3m] | |
+| Partir avec ses contacts | Abonnés oui, messages non[@mastodon-migration] | En principe tout[@atproto-spec] | Non |
 
-Une lecture technique exigeante relativise la décentralisation d'AT Protocol : l'implémentation actuelle de Bluesky conserve trois goulots de centralisation critiques — l'autorité centrale d'identité DID, le service *Relay* obligatoire pour le trafic entre serveurs PDS, et la couche *AppView* centralisant la distribution et le filtrage[@kleppmann-2024]. Mastodon réalise une décentralisation pair-à-pair plus authentique mais peine à simplifier l'accueil des nouveaux venus et la migration complète des archives[@mastodon-migration]. Non nativement interopérables, les deux univers ne se connectent que par des passerelles optatives telle *Bridgy Fed*[@activitypub-vs-atprotocol-understanding-the]. Dans la pratique, ils prouvent la viabilité d'espaces sans *dark patterns* pour des publics spécialisés (chercheurs, journalistes, développeurs), mais restent à distance considérable des effets de réseau des géants publicitaires[@bluesky-statistics-2026-47m-accounts-3m].
+Ces réseaux prouvent que le réglage actuel n'est pas une fatalité technique. Ils montrent aussi ce qu'il coûte de s'en passer. L'accueil est plus rude, le bouche-à-oreille plus lent, et l'attention retombe : à peine 7 % des inscrits de Mastodon sont actifs.
 
-## Des territoires qui apprennent
+Bluesky pose une question plus fine. Chacun peut y choisir son algorithme, mais l'identité, le relais et l'affichage passent encore largement par la même entreprise.[@kleppmann-2024] La décentralisation est une **possibilité** inscrite dans le protocole, pas encore un fait. X aussi avait commencé par être un endroit agréable.
 
-Sur le terrain institutionnel, la proposition pharmacologique de Stiegler a trouvé sa traduction concrète dès 2016 dans le projet « Plaine Commune, territoire apprenant contributif » (TAC) en Seine-Saint-Denis, conduit avec Ars Industrialis, l'IRI et l'établissement public territorial Plaine Commune, puis étendu au département et prolongé par le collectif *Internation* (auquel contribue notamment Anne Alombert)[@rapport-d-activites-2017-2018-territoire]. Visant une économie de la contribution et des communs numériques — avec des travaux transmis jusqu'aux Nations Unies —, le projet est documenté dans les rapports d'activité de l'IRI, au moins jusqu'à celui de 2024[@rapport-d-activites-2022-iri; @iri-rapport-2024], mais aucune évaluation quantitative indépendante mesurant ses effets psychosociaux, éducatifs ou économiques durables n'est accessible dans la documentation examinée.
+::: note
+**Notre lecture.** La meilleure idée de Bluesky n'est pas l'absence d'algorithme, c'est qu'on puisse en **changer**. Une loi pourrait l'imposer à tous : séparer l'hébergement des messages et leur classement, comme on sépare le réseau électrique du fournisseur.
+:::
 
-La régulation défensive (*s-frame*) neutralise le poison sans créer par elle-même le remède[@prendre-soin-1-de-bernard-stiegler-editions]. C'est afin d'expérimenter positivement une économie du soin que Bernard Stiegler, à la suite de sa rencontre en 2014 avec Patrick Braouezec (président de Plaine Commune, en Seine-Saint-Denis), a lancé en 2017 le programme Territoire Apprenant Contributif (TAC)[@les-territoires-apprenants-contributifs].
+## Plaine Commune : apprendre avec les gens
 
-L'édifice conceptuel conjugue deux héritages : la notion de *territoire apprenant* forgée en 1993 par Pierre Veltz (*Des territoires pour apprendre et innover*) — qui expliquait la réussite des horticulteurs néerlandais vendant leurs tulipes jusqu'en Côte d'Azur par la coopération dense autour des savoirs locaux — et l'approche par les *capacités* d'Amartya Sen (prix Nobel 1998), qui attribuait la résilience du Bangladesh, supérieure à celle de Harlem pourtant bien plus riche, à la préservation de ses savoirs et solidarités[@les-territoires-apprenants-contributifs]. Stiegler traduit ces capacités en *savoir-faire, savoir-être et savoir-théoriser* capables de soutenir une économie de la contribution[@les-territoires-apprenants-contributifs].
+Depuis 2017, en Seine-Saint-Denis, un programme lancé par Bernard Stiegler essaie de traduire sa théorie en ateliers. Des parents, des soignants et des chercheurs travaillent ensemble sur les écrans des tout-petits. Le mérite est de méthode : on n'y éduque pas des parents ignorants, on **produit un savoir** avec eux. Les limites sont connues aussi. Le revenu contributif n'a pas vu le jour, et rien ne mesure les effets. L'analyse complète est dans [Plaine Commune](/cas/plaine-commune/).
 
-Sur le terrain de Plaine Commune (tac93.fr), le programme articule habitants, professionnels, établissements scolaires et chercheurs à travers des ateliers *Clinique Contributive* (produisant des savoirs partagés sur la surexposition aux écrans), l'action *Raisonnons nos écrans*, l'*Association En veille*, des ateliers d'urbanité numérique critique (*UrbanCraft*, *Urbanités numériques en jeux #1*) ou encore le *Comité Eco*, qui soutient des initiatives écologiques et sociales via une monnaie locale — démarches présentées notamment au FOSDEM 2024 et à Educatech[@territoire-apprenant-contributif].
+Deux idées ont inspiré ce travail. Pierre Veltz a montré que des territoires apprennent, comme les horticulteurs néerlandais dont le savoir circule entre voisins. Amartya Sen a déplacé la question de la richesse vers ce que les gens sont **réellement capables** de faire.[@les-territoires-apprenants-contributifs]
 
-Des prolongements exploratoires existent également dans l'espace francophone belge, à l'image d'une charte programmatique sur des « territoires contributifs à la Santé Commune » centrés sur les *cliniques contributives* et le « soin comme néguentropie » (qui évoque des partenariats potentiels avec l'ULiège, l'UNamur, l'UCLouvain et l'ULB, sans constituer à ce stade un consortium institutionnel acquis)[@territoire-apprenant-contributif-le-pre-don].
+L'objection la plus sérieuse vaut pour toute politique de ce genre. Qui décide de ce qui compte comme contribution ?[@territoire-apprenant-contributif-le-pre-don] Un comité qui récompense les bonnes activités gouverne, lui aussi, des conduites.
 
-L'honnêteté intellectuelle oblige toutefois à pointer deux limites majeures. D'une part, le moteur financier visé — le revenu contributif — est demeuré largement embryonnaire et n'a pas connu de déploiement à grande échelle ; la disparition de Bernard Stiegler en août 2020 a en outre fragilisé un programme conçu sur une décennie et très lié à sa figure[@territoire-apprenant-contributif-le-pre-don]. D'autre part, une objection politique de fond émane notamment des défenseurs du revenu universel : *qui décide de ce qui vaut comme contribution légitime, et selon quels critères*[@territoire-apprenant-contributif-le-pre-don] ? Sans gouvernance rigoureusement plurale et démocratique, un dispositif de valorisation de la contribution risque de recréer, sous couvert d'émancipation, un nouveau contrôle sur les activités citoyennes[@territoire-apprenant-contributif-le-pre-don].
+## Soigner l'institution d'abord
+
+Il existe une tradition plus ancienne. Pendant la guerre, à l'hôpital de Saint-Alban, François Tosquelles et ses collègues partent d'un constat brutal : c'est **l'asile** qui est malade. Soignants et patients y organisent ensemble la vie quotidienne, un journal, un club. Jean Oury et Félix Guattari poursuivent à La Borde, Frantz Fanon à Blida.[@robcis-vdi]
+
+Cette psychothérapie institutionnelle inverse la question dominante. L'« hygiène numérique » demande : comment mieux vous contrôler ? Elle demanderait : **qu'est-ce qui, dans ce lieu, rend les gens malades, et qui a le droit de le changer ?**
+
+Appliquée à une école, elle ne se contenterait pas de ranger les téléphones dans un casier. Elle ferait discuter la règle par ceux qui la subissent. L'interdiction serait peut-être la même. Elle n'aurait pas le même sens.
 
 ## Ce que chacun peut faire, sans culpabilité
 
-À l'échelle quotidienne, le contre-psychopouvoir articule tactique sociale et hygiène environnementale. D'un côté, la *mètis* et la « ruse démocratique » permettent de résister aux injonctions à la transparence et à la visibilité volontaires en éprouvant collectivement les limites des règles établies[@la-ruse-intranet-des-presses-de-l]. De l'autre, les travaux de Gloria Mark montrent que ce sont les signaux environnementaux, bien plus que la volonté individuelle, qui gouvernent la fragmentation : fermer les onglets inutiles, travailler en plein écran, regrouper la messagerie sur deux ou trois créneaux quotidiens et reconstruire graduellement des sessions de concentration constituent des leviers nettement plus réalistes que la culpabilisation morale[@mark-apa; @average-human-attention-span-the-real].
+Les travaux de Gloria Mark invitent à changer le décor plutôt qu'à durcir sa volonté.[@mark-apa] Quelques gestes demandent peu et durent.
 
-## Un programme en cinq échelles
+- Consulter sa messagerie à heures fixes plutôt qu'au fil de l'eau.
+- Désactiver la lecture automatique et les notifications, une fois pour toutes. C'est renverser le [réglage par défaut](/matieres/sciences-comportementales/) à son profit.
+- Faire dormir le téléphone hors de la chambre.
+- **S'y mettre à plusieurs.** Un groupe d'amis ou de parents qui change d'habitude ensemble échappe au piège que chacun subit seul.
 
-À l'aube de 2027 — jalonnée dès le 1er janvier par la loi grecque, le 1er février par les nouveaux seuils YouTube, fin mai par le plan d'action audité de TikTok et fin 2028 par l'horizon du *Kids Act* européen[@bruxelles-autorise-la-france-a-interdire] —, l'action doit s'articuler simultanément sur cinq échelles.
+Le dernier est le seul qui soit politique. C'est aussi le plus efficace, d'après ce que l'on sait des effets de réseau.
 
-| Échelle d'action (s-frame) | Leviers prioritaires (2027–2030) | Obstacle structurel principal | Indicateur vérifiable de succès |
+## Un programme, par ordre de levier
+
+| Levier | Mesure | Ce qui bloque | Comment savoir si cela marche |
 | --- | --- | --- | --- |
-| Architecture technique / design | Interdire scroll infini, autoplay et ciblage émotionnel par défaut (DSA, Brésil)[@tiktok-hit-with-record-1-91bn-dsa-fine-over] | Recours judiciaires ; report vers messageries/jeux[@bruxelles-autorise-la-france-a-interdire] | Baisse des sessions nocturnes et usages >4 h/j chez mineurs |
-| Économie politique / pub. | Réformer l'incitation à l'engagement ; transparence des registres d'annonces[@feed-algorithms-shape-the-misinformation] | Dépendance au triopole (~60 % hors Chine)[@thedesk-warc] | Part des revenus hors ciblage comportemental |
-| Droit des neurotechnologies et IA | Couvrir les *données mentales inférées* ; responsabiliser les bots compagnons[@even-chile-s-neurorights-leave-inferred] | Fragmentation américaine[@defining-neural-data-in-u-s-state-privacy] ; crainte médicale[@unesco-adopts-global-standards-on-wild-west] | *Opt-in* strict, fin pub. neurale et *neuro-vigilance*[@recommendation-on-the-ethics-of] |
-| Éducation et territoires | Coupler pause scolaire belge à des cliniques contributives et littératie IA[@fwb-decret-telephone] | Risque clandestin[@social-media-ban-for-children-under-15-goes] ; financement du soin[@territoire-apprenant-contributif-le-pre-don] | Capacitation parentale/scolaire et évaluations longitudinales |
-| Géopolitique et épistémologie | Accès chercheur symétrique sur *toutes* les plateformes ; dissuasion FIMI[@4th-eeas-report-on-foreign-information] | Biais d'observation (88 % X) ; IA dans 25 % des incidents[@4th-eeas-report-on-foreign-information] | Parité d'audit indépendant ; résilience face aux *deepfakes* |
+| **La conception** | Points d'arrêt, lecture automatique et profilage coupés par défaut, pour tous les âges | Recours des entreprises | Temps nocturne, part d'usage regretté |
+| **Le choix du classement** | Droit de brancher un autre algorithme | Aucun texte ne le prévoit | Nombre d'usagers qui changent |
+| **L'accès des chercheurs** | Données ouvertes sur toutes les plateformes, y compris les [changements en urgence](/matieres/algorithmes-et-polarisation/) | Secret des affaires, vie privée | Études publiées sans l'accord de l'entreprise |
+| **L'argent** | Financer l'information et les réseaux publics autrement que par l'audience | Dépendance à [trois régies](/matieres/economie-publicitaire/) | Part des recettes sans ciblage |
+| **Les états déduits** | Protéger ce que l'on [conclut de nous](/matieres/neurotechnologies/), pas seulement le capteur | Définitions trop étroites | Refus possible, sans perdre le service |
+| **Les lieux** | Ateliers avec les parents, écoles, bibliothèques | Budgets et temps humain | Comparaison avec des familles en attente |
 
-Pour traduire cette matrice en principes de décision concrets à l'usage des régulateurs, chercheurs, éducateurs et acteurs territoriaux, six priorités opérationnelles s'imposent :
+Ce classement est le nôtre. Il place les conseils aux individus en dehors du tableau, non parce qu'ils sont inutiles, mais parce qu'ils ne sont **pas une politique**.
 
-1. **Conditionner la légalité à la conception (*safety by design*) plutôt qu'au seul contenu** : généraliser l'obligation de désactiver par défaut le défilement infini, la lecture automatique et l'usage nocturne des mineurs dans le prolongement de la décision DSA visant TikTok (17 décembre 2026) et de la loi brésilienne (17 mars 2026)[@commission-fines-tiktok-1-91-billion-for].
-1. **Garantir un accès symétrique et obligatoire des chercheurs indépendants aux données de plateforme** : corriger le biais d'observation qui concentre artificiellement 88 % des détections FIMI sur X et prévenir toute opacité sur les modifications d'urgence algorithmiques analogues aux 63 changements « break-glass » de 2020[@social-media-algorithms-can-curb].
-1. **Fermer la zone grise juridique des données mentales inférées** : étendre les garanties des neurodroits (Recommandation UNESCO, précédent chilien) au-delà des seuls signaux bruts stockés afin d'encadrer les états émotionnels, cognitifs et attentionnels inférés par l'IA, et instaurer une *neuro-vigilance* post-commercialisation[@even-chile-s-neurorights-leave-inferred].
-1. **Encadrer la persuasion conversationnelle et les agents compagnons par la responsabilité civile** : imposer l'identification explicite des agents IA autonomes, restreindre le microciblage politique vulnérable et généraliser les protocoles de prévention de crise assortis d'un droit privé d'action judiciaire sur le modèle de California SB 243[@author-correction-on-the-conversational].
-1. **Coupler tout seuil d'âge à une vérification respectueuse de la vie privée et à un accompagnement clinique** : privilégier des dispositifs publics à divulgation minimale (modèle *Kids Wallet* grec), évaluer rigoureusement le contournement dans la durée (modèle longitudinal australien) et prévenir la bascule clandestine signalée par les pédopsychiatres[@bruxelles-autorise-la-france-a-interdire].
-1. **Institutionnaliser des espaces de soin attentionnel et d'expérimentation contributive hors marché publicitaire** : consolider la sanctuarisation scolaire (acquis des trois Communautés belges), financer des cliniques contributives réunissant familles, écoles et chercheurs, et encadrer démocratiquement tout mécanisme de revenu contributif afin qu'il capacite sans reconduire de contrôle[@fwb-decret-telephone].
+## Une prudence pour finir
 
-## Une autre tradition du soin
+La critique du psychopouvoir a sa tentation : décider à la place des gens de ce qui mérite leur attention. Une bonne attention lirait des livres, une mauvaise regarderait des vidéos. Ce serait reconstruire un gouvernement des esprits avec de meilleures intentions.
 
-La philosophie de Stiegler n'est pas la seule source d'une politique du soin. La **psychothérapie institutionnelle**, née pendant la guerre à l'hôpital de Saint-Alban autour de François Tosquelles, poursuivie par Jean Oury et Félix Guattari à La Borde et par Frantz Fanon à Blida, partait d'une idée simple : il faut soigner l'institution pour qu'elle puisse soigner.[@robcis-vdi] Elle offre au débat sur les plateformes une question que le vocabulaire de l'« hygiène numérique » efface : non pas « comment mieux se contrôler ? », mais « comment transformer ensemble le lieu où l'on vit ? ».
-
-## Pour conclure
-
-À l'examen de ces douze matières transversales, le psychopouvoir apparaît non comme une simple métaphore spéculative, mais comme un système sociotechnique pleinement objectivable : un capitalisme d'extraction temporelle dépassant le millier de milliards de dollars[@warc-t3-2026], une ingénierie persuasive rivalisant désormais avec le débat humain[@author-correction-on-the-conversational], un théâtre de guerre cognitive hybride traversant le biologique, le psychologique et le social[@cognitive-warfare-nato-chief-scientist], et une frontière neurotechnologique naissante exposant l'intimité des états mentaux[@ethics-of-neurotechnology-unesco-adopts-the].
-
-La leçon pharmacologique majeure de la séquence 2025–2026 invite pourtant à une lucidité active plutôt qu'au fatalisme. Les mêmes architectures numériques et modèles de langage qui nourrissent l'incurie, la polarisation ou la désinformation peuvent servir le partage des savoirs, la réduction de croyances complotistes ou la coopération territoriale[@author-correction-on-the-conversational] ; la frontière ne passe pas par une essence néfaste de la technique, mais par les règles de droit, d'économie politique et de soin collectif qui gouvernent ses usages[@prendre-soin-1-de-bernard-stiegler-editions]. Reprendre soin de l'attention, de l'esprit et du temps long implique dès lors de dépasser la seule responsabilisation individuelle (*i-frame*) pour instituer des infrastructures techniques, juridiques et contributives capables de protéger le commun psychique des générations présentes et futures[@bernard-stiegler-philomonaco].
+Le critère que nous retenons est plus modeste. Un milieu prend soin de l'attention lorsqu'on peut **s'en aller, comprendre ses règles et participer à les changer**. Le reste, chacun en fait ce qu'il veut.

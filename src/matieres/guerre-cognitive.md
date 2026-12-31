@@ -2,62 +2,73 @@
 title: "Guerre cognitive et ingérence informationnelle"
 nav: Guerre cognitive
 ordre: 12
-chapo: "Quand des États reprennent les techniques de captation. Une doctrine en construction, des opérations bien réelles et une carte faussée par l'accès aux données."
+chapo: "« Le cerveau est à la fois la cible et l'arme. » La formule de l'OTAN a fait carrière. Les mesures racontent une histoire moins cinématographique : des opérations nombreuses, coûteuses, et des effets que l'on peine à trouver."
 voir: [/cas/doppelganger/, /cas/roumanie/, /angles-morts/coloniser-les-esprits/, /angles-morts/belgique/]
 ---
 ::: essentiel
-- L'OTAN a finalisé en 2025 un concept de guerre cognitive. Des chercheurs jugent la notion encore contestée.
-- Le SEAE recense 10 500 canaux et 43 000 observables pour l'année 2025. Un incident sur quatre utilise l'IA.
-- 88 % des détections se font sur X, en partie parce que les autres plateformes ferment leurs données.
+- Les opérations sont réelles : l'Union européenne a recensé 10 500 canaux et 43 000 contenus pour l'année 2025.
+- Les effets le sont moins. En 2016, la campagne russe sur Twitter n'a **pas** modifié de façon décelable les opinions ou le vote de ceux qui l'ont vue.
+- Le plus grand succès de ces campagnes est peut-être d'avoir convaincu tout le monde de leur puissance.
 :::
 
-## La doctrine
+## Une doctrine cherche son objet
 
-Dans l'ordre stratégique, le psychopouvoir change de registre sous l'appellation de guerre cognitive (*Cognitive Warfare*). La formulation du Commandement allié Transformation (ACT) de l'OTAN résume cette mutation : « La guerre cognitive n'est pas le moyen par lequel nous combattons ; elle est le combat lui-même. Le cerveau est à la fois la cible et l'arme dans la lutte pour la supériorité cognitive »[@cognitive-warfare-nato-s-act].
+À partir de 2020, un centre d'innovation de l'OTAN explore un « domaine humain » qui s'ajouterait à la terre, à la mer, à l'air, à l'espace et au cyber. Le concept de guerre cognitive est finalisé en 2025.[@nato-s-concept-of-cognitive-warfare] « Le cerveau est à la fois la cible et l'arme », dit la formule.[@cognitive-warfare-nato-s-act] Un rapport scientifique suit en décembre 2025, en précisant qu'il n'engage pas l'Alliance.[@cognitive-warfare-nato-chief-scientist]
 
-Le processus doctrinal s'est accéléré en cinq ans : exploration du « domaine humain » comme sixième domaine opérationnel (après terre, mer, air, espace et cyber) par l'ACT Innovation Hub dès 2020 ; première réunion scientifique OTAN accueillie par la France en juin 2021 ; inscription de la *supériorité cognitive* parmi les cinq impératifs du *NATO Warfighting Capstone Concept* (NWCC, 2021) ; puis finalisation du concept OTAN de guerre cognitive en 2025, avec plus de vingt États membres et parties prenantes[@nato-s-concept-of-cognitive-warfare].
+Quelle différence avec la vieille propagande ? Celle-ci viserait ce que l'on pense, la guerre cognitive viserait la **manière** de penser : l'attention, l'émotion, la vitesse de décision.[@nato-s-concept-of-cognitive-warfare]
 
-L'Alliance définit ces opérations comme des activités délibérées et synchronisées (militaires et non militaires), menées sur tout le continuum de compétition — consacrant le brouillage entre paix et guerre —, afin d'influencer, de protéger ou de perturber la cognition individuelle et collective pour obtenir un avantage stratégique[@nato-s-concept-of-cognitive-warfare]. Alors que la guerre de l'information opère d'abord sur les récits et les médias, la guerre cognitive cible les processus cognitifs profonds (mémoire, émotions, attention, perception, boucle décisionnelle *OODA* des commandants), en articulant neurosciences, psychologie, contagion virale et technologies émergentes (IA, interfaces cerveau-machine, réalité augmentée)[@nato-s-concept-of-cognitive-warfare].
+La distinction ressemble de près à celle de Stiegler entre un pouvoir sur les idées et un pouvoir sur les conditions de la pensée. Elle a aussi le même défaut : elle promet plus qu'elle ne montre. Des chercheurs jugent la notion « vivement contestée » et craignent qu'elle ne serve surtout à justifier des budgets.[@cognitive-warfare-a-conceptual-analysis-of]
 
-Le groupe scientifique *NATO STO HFM-ET-356* (plus de 200 experts de 26 pays alliés et partenaires ; rapport du *Chief Scientist* de décembre 2025) structure sept axes de recherche dans le « House Model » (conscience situationnelle, technologies habilitantes, modes opératoires, effets cognitifs — *distort, distract, degrade* —, neurosciences cognitives, etc.), autour desquels gravitent l'équipe *Applied Cognitive Effects* (ACE), l'infolettre *Perception* (depuis septembre 2025), le cadre DISARM, le projet multinational MCDC (2025–2026) et l'émergence d'une discipline de renseignement dédiée, le COGINT (*Cognitive Intelligence*)[@nato-s-concept-of-cognitive-warfare].
+Il y a un précédent. Dans l'[Algérie coloniale](/angles-morts/coloniser-les-esprits/), une armée s'était déjà persuadée que la population était le champ de bataille. Une doctrine qui fait de chaque esprit un terrain autorise vite à y intervenir, **y compris chez soi**.
 
-Lorsque l'ingénierie attentionnelle et persuasive est déployée par des acteurs étatiques ou hybrides, le psychopouvoir commercial bascule dans la guerre cognitive (*Cognitive Warfare*, CogWar). En décembre 2025 (mis en ligne le 19 décembre), l'Organisation pour la science et la technologie de l'OTAN (NATO STO) a publié le rapport de recherche du scientifique en chef (*Chief Scientist Research Report*, STO-OCS-001) intitulé *Cognitive Warfare*, tout en précisant qu'il ne reflète pas la position officielle de l'Alliance ni des gouvernements membres[@cognitive-warfare-nato-chief-scientist].
+## Ce qui est établi
 
-Le rapport décrit la guerre cognitive comme la « lutte pour la supériorité cognitive », reprenant également la formule de Du Cluzel (« manipulation de la cognition de l'ennemi ») afin d'affaiblir, d'influencer, de retarder ou de modifier la prise de décision humaine[@cognitive-warfare-nato-chief-scientist]. Elle s'opère en deçà et au-delà du seuil du conflit armé, vise l'ensemble de la société civile autant que les militaires, et cible simultanément la cognition humaine (consciente et subconsciente) et la cognition artificielle[@cognitive-warfare-nato-chief-scientist].
+Le quatrième rapport du service diplomatique européen, publié en mars 2026, porte sur l'année 2025.[@4th-eeas-report-on-foreign-information]
 
-Le « modèle de la maison » (*House Model*) issu des travaux NATO STO (HFM-ST-356 / HFM-ET-356) structure sept domaines scientifiques et techniques visant à protéger la compréhension situationnelle (*sense-making*) et la boucle décisionnelle OODA (*Observe–Orient–Decide–Act*) face à des effets doctrinaux tels que *distordre, distraire et dégrader* (*distort, distract, degrade*)[@cognitive-warfare-nato-chief-scientist].
+- 10 500 canaux distincts, sur 19 plateformes. La Russie et la Chine sont les principaux acteurs étudiés.
+- Un incident sur quatre recourt à l'IA pour produire ou diffuser.
+- L'adaptation est locale : Telegram vers l'Europe orientale, Facebook vers certains pays africains.
+- Des sabotages ou des incursions de drones s'accompagnent de campagnes d'information.
 
-## Trois niveaux
+Deux méthodes méritent d'être distinguées. La campagne [Doppelgänger](/cas/doppelganger/) imite des médias pour tromper des **lecteurs**. L'opération Overload envoie plus de 700 courriels à des journalistes et des vérificateurs pour **saturer** ceux qui répondent.[@cogwar-newsletter-novembre-2025-nato-allied] La seconde est plus maligne. Un démenti est aussi une diffusion.
 
-Une analyse stratégique de l'Institute for National Strategic Studies de la National Defense University américaine (2026) décline cette menace selon trois niveaux bio-psychosociaux complémentaires[@cognitive-warfare-2026-nato-s-chief], éclairant sa continuité avec le psychopouvoir marchand.
+Une troisième vise les machines. Selon une analyse relayée par l'OTAN, dix assistants d'IA répétaient des informations fausses dans 18 % des tests en 2024 et 35 % en 2025, en partie à cause de sites créés pour les nourrir.[@cogwar-newsletter-novembre-2025-nato-allied] Il ne s'agit plus de convaincre des humains, mais de se glisser dans la réponse qu'ils recevront.
 
-| Niveau d'intervention | Cible fonctionnelle | Leviers technologiques (CogWar militaire / hybride) | Parallèle dans le psychopouvoir commercial | Sens de propagation systémique |
-| --- | --- | --- | --- | --- |
-| Biologique | Manipuler la *capacité* | NeuroS/T agissant sur le système nerveux, l'éveil et le filtrage attentionnel | Rétention nocturne, flux rapide, stimulation répétée | *Bottom-up* : modulation physiologique altérant la suggestibilité[@cognitive-warfare-2026-nato-s-chief] |
-| Psychologique | Manipuler l'*interprétation* | IA adaptative ciblant cadrages, affects et vulnérabilités | Microciblage pub., LLM conversationnels, bots compagnons | *Middle-out* : orientation individuelle affectant le collectif[@cognitive-warfare-2026-nato-s-chief] |
-| Social | Manipuler la *cohésion* | Récits de division, chaos épistémique, défiance fabriquée | Polarisation d'engagement, externalités négatives | Effet agrégé : dislocation du « nous » en panique (Stiegler)[@bernard-stiegler-philomonaco] |
+## La carte montre surtout la lampe
 
-Défensivement, l'objectif consiste ainsi à protéger l'état de préparation des forces et la résilience sociétale contre l'exploitation narrative, l'induction de stress, la saturation attentionnelle, la démoralisation et la défiance fabriquée (*engineered distrust*)[@cognitive-warfare-2026-nato-s-chief].
+**88 %** des détections européennes viennent de X. Les Russes n'y sont pas forcément neuf fois sur dix. Le rapport l'explique : les faux comptes y sont faciles à créer, et les données y restent plus accessibles, quand la plupart des autres plateformes ferment les leurs.[@4th-eeas-report-on-foreign-information]
 
-## Trois vecteurs signalés en 2025
+On cherche ses clés sous le réverbère. La conséquence est absurde : la plateforme qui se laisse observer paraît la plus infectée, et la plus opaque semble propre.
 
-L'infolettre *CogWar* de l'OTAN ACT (novembre 2025) documente trois vecteurs opérationnels symptomatiques de cette convergence civile-militaire[@cogwar-newsletter-novembre-2025-nato-allied]. Le premier est la pollution des modèles de langage (LLM) attribuée à l'injection de contenus issus du réseau pro-Kremlin *Pravda* : selon l'analyse relayée par l'Alliance, la part d'informations fausses ou trompeuses reprises par dix chatbots majeurs a presque doublé en un an, passant de 18 % en 2024 à 35 % en 2025[@cogwar-newsletter-novembre-2025-nato-allied].
+## L'effet : l'étude que l'on cite trop peu
 
-Le deuxième est la campagne *Operation Overload* (documentée par *CheckFirst* à l'été 2025), caractérisée par plus de 700 courriels ciblés et 600 contenus désinformatifs uniques diffusés depuis septembre 2024 via Telegram, X, Bluesky et TikTok pour saturer journalistes, vérificateurs et chercheurs[@cogwar-newsletter-novembre-2025-nato-allied]. Le troisième est la « gamification de l'amour » et la requalification des jeux vidéo en technologies à double usage : l'alliance de mécaniques addictives et d'intimité parasociale (compagnons virtuels, univers en ligne) est explicitement traitée comme un enjeu de sécurité nationale capable d'attiser des fractures politiques lorsqu'une plateforme ou une norme culturelle est modifiée[@cogwar-newsletter-novembre-2025-nato-allied].
+En 2016, l'Internet Research Agency russe inonde Twitter pendant la campagne américaine. L'équipe de Gregory Eady a relié ce que 1 496 Américains avaient réellement vu à leurs réponses à une enquête, avant et après.[@eady-2023]
 
-Sur le plan académique, des chercheurs (*Frontiers in Big Data*, 2024) rappellent toutefois que le concept reste « vivement contesté » et qu'il devra démontrer une utilité analytique propre face à la notion antérieure de « menaces hybrides », afin de ne pas servir de simple rhétorique légitimant des politiques militaires ou de recherche[@cognitive-warfare-a-conceptual-analysis-of].
+- **1 %** des participants concentraient 70 % de l'exposition. C'étaient surtout des républicains convaincus.
+- Les messages russes étaient noyés : environ 4 par jour, contre 106 de médias et 35 de responsables politiques américains.
+- Aucun lien décelable avec un changement d'opinion, de polarisation ou de vote.
 
-## Les opérations : le rapport européen de 2026
+L'étude est observationnelle et ne porte que sur Twitter. Elle ne dit rien du piratage de courriels la même année, dont la presse, elle, a parlé des semaines. Elle indique tout de même une règle : on touche d'abord **ceux qui sont déjà d'accord**.
 
-Le *4e rapport annuel sur les menaces FIMI* (*Foreign Information Manipulation and Interference*), publié par le Service européen pour l'action extérieure (SEAE / EEAS) le 12 mars 2026 sur la base des incidents documentés durant l'année 2025, mesure l'industrialisation des ingérences informationnelles étrangères[@4th-eeas-report-on-foreign-information]. L'institution a recensé 10 500 canaux uniques (sites d'information fabriqués, comptes sociaux, blogs — dont environ 3 000 actifs les plus récurrents cartographiés en graphes) et 43 000 observables (textes, audios, vidéos) sur 19 plateformes[@4th-eeas-report-on-foreign-information]. La Russie et la Chine y figurent comme principaux acteurs étatiques examinés, avec une adaptation régionale marquée : Telegram domine pour les campagnes visant l'Ukraine et l'Europe orientale, tandis que les groupes et pages Facebook sont privilégiés vers certains pays africains[@4th-eeas-report-on-foreign-information].
+La Sûreté de l'État belge arrive à la même conclusion par un autre chemin. Ces opérations exploitent les clivages existants plus qu'elles n'en créent.[@vsse-2025]
 
-Deux évolutions majeures marquent 2025. D'une part, un incident FIMI détecté sur quatre (25 %) a eu recours à des outils d'IA pour produire ou diffuser du contenu[@4th-eeas-report-on-foreign-information]. D'autre part, les lignes se brouillent entre manipulation cognitive et actions cinétiques ou sécuritaires hybrides : des actes de sabotage ou des incursions de drones sont adossés à des campagnes d'information fabriquées destinées à altérer la perception du réel[@4th-eeas-report-on-foreign-information]. Pour y répondre, le SEAE introduit le *FIMI Deterrence Playbook*, visant à passer de la réaction à l'anticipation afin de perturber les infrastructures et les incitations qui soutiennent ces opérations[@4th-eeas-report-on-foreign-information].
+## Le bénéfice du doute
 
-Un chiffre exige toutefois une mise en garde méthodologique contre les biais d'observation : 88 % des instances détectées étaient concentrées sur la plateforme X[@4th-eeas-report-on-foreign-information]. Le SEAE attribue explicitement ce poids à trois facteurs conjoints : l'activité de réseaux coordonnés inauthentiques (CIB), la facilité de création de faux comptes, mais aussi un accès plus direct aux données sur X, là où la majorité des autres grandes plateformes restreignent l'accès indispensable pour mesurer l'ampleur réelle des manipulations[@4th-eeas-report-on-foreign-information]. La carte du risque cognitif reflète donc autant l'opacité des plateformes que la distribution objective des attaques.
+Alors, pourquoi continuer ? Parce qu'une opération peut réussir sans persuader. Si l'on croit que l'adversaire manipule les foules, on soupçonne son voisin d'être un robot, l'élection d'être volée, la manifestation d'être téléguidée. L'effet passe par la **croyance en l'effet**.
 
-## Vu de Bruxelles
+La CIA l'avait compris au [Guatemala](/cas/guatemala/) en 1954 : une petite radio y a surtout servi à faire croire à une grande armée. Les services visés, les entreprises de cybersécurité et les médias qui annoncent chaque année une menace sans précédent contribuent, sans le vouloir, à la publicité de l'agresseur.
 
-Le rapport 2025 de la Sûreté de l'État belge décrit une désinformation russe qui exploite les clivages existants plutôt qu'elle n'en crée, notamment autour du dossier Euroclear, et qui recrute des agents « jetables ». Il appelle à une réponse de toute la société.[@vsse-2025] Le détail figure dans le [dossier Belgique](/angles-morts/belgique/).
+## Répondre sans se transformer en adversaire
+
+| Réponse | Ce qu'elle vaut | Son risque |
+| --- | --- | --- |
+| Révéler les opérations | Prive les faux médias de crédit | Les faire connaître |
+| Ouvrir les données des plateformes | Permet enfin de mesurer | Vie privée, à protéger |
+| Sanctionner les infrastructures | Touche ceux qui en vivent | Contournement rapide |
+| Annuler un scrutin | Dernier recours : voir [Roumanie](/cas/roumanie/) | Donner raison à ceux qui parlent d'élections truquées |
+| Réduire les clivages réels | Assèche le terrain | Lent, et c'est de la politique ordinaire |
+
+La dernière ligne est la moins spectaculaire, et sans doute la plus efficace. Une société où les gens se font assez confiance offre peu de prise. On ne l'obtient pas avec une doctrine.
 
 ::: note
 Le site frère [Noopolitique](https://ouaisfieu.github.io/noopolitique/) traite en profondeur les doctrines et leurs auteurs.[@noopolitique]

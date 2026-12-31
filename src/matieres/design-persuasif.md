@@ -2,31 +2,60 @@
 title: "Le design persuasif"
 nav: Design persuasif
 ordre: 7
-chapo: "De la captologie de Stanford aux machines à sous de Las Vegas : comment l'on fabrique une habitude, et comment ses inventeurs l'ont parfois regretté."
+chapo: "Une récompense qui n'arrive pas à chaque fois, une page qui n'a pas de fin. Les recettes sont publiques depuis vingt ans. Une étude a enfin mesuré ce qu'elles nous prennent malgré nous : près d'un tiers du temps."
 voir: [/cas/tiktok/, /cas/dark-patterns/, /angles-morts/jeux-d-argent/, /matieres/droit-europeen/]
 ---
 ::: essentiel
 - La boucle type : déclencheur, action, **récompense variable**, investissement.
-- Le défilement infini, inventé en 2006, supprime le point d'arrêt.
-- L'Europe a commencé à traiter ces choix de conception comme un risque à corriger, et non comme un simple style.
+- Chez 2 000 adultes américains, environ **31 % de l'usage** relevait d'un problème de maîtrise de soi, et non d'un choix.
+- Beaucoup paieraient pour que **tout le monde** quitte la plateforme, alors qu'ils exigent d'être payés pour la quitter seuls.
 :::
 
 ## Une généalogie
 
-La transition entre la télévision de Le Lay et l'application mobile moderne a été formalisée dans la Silicon Valley au croisement des sciences comportementales et du design industriel. En 2003, le chercheur de Stanford B.J. Fogg forge le terme de captologie (*computers as persuasive technologies*) dans *Persuasive Technology*, identifiant des leviers comme l'effet tunnel, la preuve sociale et les programmes de récompense qui irriguent le design d'applications[@fogg-2002].
+En 2003, B.J. Fogg, chercheur à Stanford, nomme « captologie » l'étude des ordinateurs comme technologies persuasives. Il y décrit l'effet tunnel, la preuve sociale et les programmes de récompense.[@fogg-2002] En 2014, Nir Eyal en fait un manuel de produit, *Hooked* : déclencheur, action, récompense variable, investissement.[@eyal-hooked]
 
-L'ethnographie des machines à sous de Las Vegas publiée par Natasha Dow Schüll (*Addiction by Design*, 2012) révèle un principe analogue : la captation dans la « zone machine », modélisée dans la littérature de design critique à travers la vitesse, l'enchaînement sans fond (*bottomlessness*), l'incertitude des récompenses (*teasing*) et l'absence de points d'arrêt naturels[@schull-2012; @darkbadge-bibliotheque-de-design-critique]. En 2014, Nir Eyal codifie cette boucle en manuel produit dans *Hooked* (*déclencheur → action → récompense variable → investissement*), conçue pour transformer l'usage en habitude automatique[@eyal-hooked].
+Entre les deux, l'anthropologue Natasha Dow Schüll a passé des années auprès des machines à sous de Las Vegas. Elle décrit la « **zone** », un état où l'on ne joue plus pour gagner mais pour continuer.[@schull-2012] Le détail change la compréhension de l'attrait : le joueur n'est pas excité, il est absent.
 
-L'un de ses rouages emblématiques, le défilement infini (*infinite scroll*), fut inventé en 2006 par Aza Raskin, devenu depuis l'un de ses principaux critiques et cofondateur du *Center for Humane Technology* (auquel est également associée la critique de la captation menée par Tristan Harris)[@systemically-important-platforms-cornell]. Pour la psychiatre Anna Lembke (*Dopamine Nation*, 2021 ; *Radical Surrender*, 2026), cette économie relève désormais davantage d'une « économie de l'addiction » que d'une simple économie de l'attention[@darkbadge-bibliotheque-de-design-critique].
+Le défilement infini, inventé en 2006 par Aza Raskin, réalise la zone sans casino. Il ne persuade de rien. Il **retire le moment où l'on aurait décidé** d'arrêter. Raskin en est devenu l'un des critiques.[@systemically-important-platforms-cornell]
 
-## Quatre dispositifs, quatre logiques
+Le mot « persuasif » est donc trompeur. Persuader, c'est donner des raisons, bonnes ou mauvaises. Ces dispositifs font l'économie des raisons.
 
-| Dispositif | Mécanique de captation dominante | Chiffres clés documentés | Limite ou contre-preuve empirique |
-| --- | --- | --- | --- |
-| Télévision hertzienne (TF1, 2004)[@le-lay-an] | Programmation de masse synchronisée | Formule de vente du « temps de cerveau humain disponible »[@le-lay-an] | Pas d'individualisation ni de boucle de rétroaction en temps réel |
-| TikTok (2024–2026)[@tiktok-hit-with-record-1-91bn-dsa-fine-over] | Défilement infini, *autoplay*, flux *For You* à récompense variable | Habitude en 260 vidéos (<35 min) selon une plainte citant la recherche interne[@inside-the-tiktok-documents-stripping-teens] ; 15 % des mineurs >4 h/jour ; amende UE d'1,91 Md€[@tiktok-hit-with-record-1-91bn-dsa-fine-over] | Appel en cours ; débats sur le « temps passé » comme mesure directe du préjudice[@tiktok-hit-with-record-1-91bn-dsa-fine-over] |
-| Meta — FB/IG (2020–2026)[@tiktok-hit-with-record-1-91bn-dsa-fine-over] | Algorithme MSI, repartages, comparaison visuelle | 1 ado fille sur 3 déclarant une aggravation de son image corporelle (vs 22 % amélioration)[@social-media-is-harming-adolescents-at-a-2] ; XCheck 5,8 M comptes[@facebook-files-internal-harm-revealed] ; +73 % vs +37 % de temps (algo vs chrono)[@first-findings-from-us-2020-facebook] | Liens faibles/mixtes sur la santé mentale selon Odgers/Orben[@odgers-2024] ; 63 changements *break-glass* altérant l'étude 2020[@social-media-algorithms-can-curb] |
+## Choix ou habitude ? Une mesure
 
-## Du laboratoire de Skinner à l'écran
+On objecte toujours la même chose : si les gens restent, c'est que cela leur plaît. Les économistes Hunt Allcott, Matthew Gentzkow et Lena Song ont mis l'argument à l'épreuve auprès d'environ 2 000 adultes américains, en 2020.[@allcott-addiction]
 
-Le modèle de la « récompense variable » vient de la psychologie comportementale. Il faut s'en servir avec prudence : le behaviorisme a été sévèrement critiqué pour avoir étendu à toute conduite humaine des résultats de laboratoire. La page [Behaviorisme](/angles-morts/behaviorisme/) expose cette controverse, utile à qui veut éviter de parler trop vite de « dopamine » ou de « conditionnement ».
+Ils ont proposé un outil pour limiter soi-même son temps d'écran. Une personne qui fait ce qu'elle veut n'en a pas besoin. Or 89 % l'ont utilisé. Ils ont aussi payé certains participants pour réduire leur usage. L'effet a **duré après la fin du paiement**, signe d'une habitude et non d'un simple goût. Leur modèle attribue 31 % de l'usage, environ 48 minutes par jour, à ces difficultés de maîtrise.[@allcott-addiction]
+
+Le chiffre se lit dans les deux sens. Un tiers du temps nous échappe, ce qui est énorme. Les deux tiers restants sont voulus, ou du moins assumés, ce qui interdit de parler d'usagers hypnotisés.
+
+## Le piège collectif
+
+Leonardo Bursztyn et ses collègues ont demandé à un millier d'étudiants leur prix pour quitter une plateforme pendant quatre semaines.[@bursztyn-pieges]
+
+| Situation | TikTok | Instagram |
+| --- | --- | --- |
+| Quitter **seul** | Il faut leur verser 59 $ | Il faut leur verser 47 $ |
+| Que **tout le campus** quitte | Ils paieraient 28 $ | Ils paieraient 10 $ |
+
+Aucune des deux réponses n'est irrationnelle. Partir seul coûte des amis, des nouvelles, des invitations. Partir ensemble ne coûte rien. On reste donc sur un service dont on préférerait **qu'il n'existe pas**.
+
+Ce résultat ruine l'argument du marché, selon lequel l'usage prouve la valeur. Il ruine aussi une partie du discours sur la discipline personnelle. Aucun réglage individuel ne résout un problème de coordination. Il faut une école, une loi, un groupe de parents ou un accord entre amis.
+
+## Le laboratoire de Skinner n'explique pas tout
+
+La récompense variable vient de la psychologie comportementale. Un pigeon à qui l'on donne du grain de façon imprévisible appuie davantage. Le passage du pigeon à l'adolescente est un raccourci. La page [Behaviorisme](/angles-morts/behaviorisme/) expose cette controverse, et la prudence qu'elle impose devant les mots « dopamine » et « conditionnement ». La psychiatre Anna Lembke parle d'« économie de l'addiction ».[@darkbadge-bibliotheque-de-design-critique] D'autres, comme les économistes cités plus haut, préfèrent « habitude ».
+
+Les mécanismes sociaux comptent sans doute autant. Une série de messages à ne pas rompre avec un ami ne tient pas par l'aléa, mais par la **crainte de blesser**. C'est une relation que l'on a mise en otage.
+
+## Qui pourrait changer la machine ?
+
+| Niveau | Exemple | Pourquoi cela ne suffit pas |
+| --- | --- | --- |
+| L'usager | Limite de temps, téléphone en gris | Se bat contre des équipes entières |
+| Le concepteur | Points d'arrêt, fil fini | Perd face au concurrent qui s'en abstient |
+| Le régulateur | [Décision TikTok](/cas/tiktok/) de décembre 2026 | Arrive après des années d'usage |
+
+Le deuxième niveau est le vrai nœud. Une entreprise qui ajoute une pause fait partir ses utilisateurs ailleurs. La règle commune ne vient donc pas brider l'innovation. Elle est ce qui permet à un concepteur scrupuleux de **le rester**.
+
+Pour les techniques qui piègent un achat ou un consentement, voir [Dark patterns](/cas/dark-patterns/). Pour les jeux, voir [Coffres à butin](/cas/loot-boxes/).

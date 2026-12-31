@@ -10,23 +10,53 @@ cible: "Électeurs américains et britanniques"
 modele: "Conseil politique"
 effet: "Collecte illicite avérée ; effet électoral non démontré"
 preuve: conteste
-chapo: "Le scandale est réel, la superarme ne l'est pas."
+chapo: "On a volé les données de dizaines de millions de personnes pour percer leur âme. Il aurait suffi, selon les meilleures études, de savoir pour quel parti elles votent."
 voir: [/matieres/encheres-et-donnees/, /matieres/ia-persuasive/, /idees-recues/]
 ---
+::: essentiel
+- La collecte illicite est établie, et a coûté très cher à Facebook.
+- La « superarme psychologique » n'a jamais été démontrée. L'enquête britannique y a vu des **méthodes courantes** et beaucoup de vantardise.
+- Des essais montrent que cibler aide un peu, mais qu'**une seule information** suffit. Les milliers de détails intimes n'ajoutent rien.
+:::
+
 ## Les faits
 
-Révélé d'abord fin 2015 par *The Guardian* (Harry Davies), puis mondialement en mars 2018 par *The Observer* (Carole Cadwalladr) et le lanceur d'alerte Christopher Wylie, le scandale Cambridge Analytica a cristallisé la crainte d'un piratage psychométrique de la démocratie[@cambridge-analytica-and-micro-targeting]. Selon le rapport de la commission parlementaire britannique dédiée au numérique, à la culture, aux médias et au sport (session 2017–2019), la firme — fondée en 2012 à partir du cabinet SCL Group, qui avait développé des opérations de communication psychologique militaire à l'étranger — était majoritairement financée par le milliardaire américain Robert Mercer[@cambridge-analytica-and-micro-targeting].
+Une application de tests de personnalité recueille les données de ses utilisateurs et celles de **leurs amis**, qui n'ont rien accepté. Elles passent à Cambridge Analytica, issue du cabinet SCL et financée surtout par le milliardaire Robert Mercer. *The Guardian* le révèle en 2015 sans grand écho, puis le lanceur d'alerte Christopher Wylie en 2018, dans le monde entier.[@cambridge-analytica-and-micro-targeting]
 
-Wylie a témoigné que ce montage contournait les lois sur le financement électoral : Mercer pouvait injecter 15 millions de dollars pour bâtir une capacité de données et ne la facturer que 50 000 dollars à une campagne[@cambridge-analytica-and-micro-targeting]. Steve Bannon, ancien vice-président de Cambridge Analytica et président exécutif de *Breitbart News* avant de diriger la campagne générale de Donald Trump, mit aussi la société en contact avec Arron Banks et *Leave.EU*, une facture adressée à UKIP ayant été domicilée à l'adresse de sa société *Glittering Steel*[@cambridge-analytica-and-micro-targeting].
+Le montage contournait aussi les règles électorales, selon Wylie : un mécène pouvait dépenser 15 millions pour bâtir l'outil et n'en facturer que 50 000 dollars à une campagne.[@cambridge-analytica-and-micro-targeting] Cette partie, la plus solide politiquement, est presque oubliée. Un financement caché passionne moins qu'un piratage des cerveaux.
 
-## L'efficacité
+## Ce que valait l'arme
 
-Bien que certaines analyses universitaires ou médiatiques attribuent un rôle décisif à ces tactiques dans la victoire présidentielle américaine de 2016[@the-power-of-data-analytics-and], aucune mesure indépendante établie ne permet d'isoler l'efficacité électorale nette du profilage psychologique propre à Cambridge Analytica. Plus largement, la recherche expérimentale invite à relativiser le mythe d'un microciblage tout-puissant. En juin 2023, Ben Tappin, Chloe Wittenberg, Luke Hewitt, Adam Berinsky et David Rand publient dans *PNAS* (vol. 120, n° 25) une comparaison systématique du microciblage par apprentissage automatique face à deux stratégies alternatives de messagerie, à travers de vastes essais randomisés portant notamment sur la réforme de la citoyenneté américaine (*n* = 17 013 ; 26 arguments face à un groupe témoin) et le revenu universel de base (*n* = 6 408 ; 10 arguments face à un témoin)[@quantifying-the-potential-persuasive].
+L'autorité britannique des données a saisi les serveurs et lu les courriels. Elle conclut en 2020 à des procédés connus et à des outils du commerce. Des salariés s'inquiétaient eux-mêmes de ce que leur direction promettait. Aucun rôle significatif dans le référendum sur le Brexit : les données Facebook en cause n'ont pas pu y servir.[@ico-2020]
 
-Leur verdict est mesuré : l'avantage persuasif du microciblage dépend étroitement du contexte[@a-case-for-regulating-political]. La préoccupation des régulateurs se déporte néanmoins vers le couplage entre ciblage par traits de personnalité et grands modèles de langage, capables de générer de manière automatisée des messages politiques adaptés à chaque profil (*PNAS Nexus*, 2023 ; *PMC*, 2024)[@evaluating-the-persuasive-influence-of].
+Reste la question générale. Le ciblage psychologique marche-t-il ? L'équipe de Ben Tappin et David Rand l'a testé en 2023, dans de vastes essais randomisés.[@quantifying-the-potential-persuasive]
 
-L'enquête de l'autorité britannique des données conclut elle aussi que les méthodes de l'entreprise relevaient de procédés connus et d'outils du commerce, et que son personnel s'inquiétait de ce que la direction en disait. Elle n'a pas trouvé de rôle significatif dans le référendum sur le Brexit : les données Facebook en cause n'ont pas pu y servir[@ico-2020]. Voir [l'étude critique](/concept/critique/).
+| Situation | Message ciblé | Meilleur message unique |
+| --- | --- | --- |
+| Convaincre sur **une** question (moyenne de deux sujets) | 5,96 points | 3,48 points |
+| Choisir parmi **plusieurs** questions | 12,30 points | 15,42 points (écart non significatif) |
 
-## Les suites judiciaires
+Cibler aide donc dans certains cas. Mais les auteurs ajoutent un résultat qui aurait dû faire les titres : connaître **davantage** de caractéristiques n'améliore rien. Une seule, comme l'appartenance politique, suffit.[@quantifying-the-potential-persuasive]
 
-L'affaire n'est pas close. Le 21 octobre 2026, un juge du Nouveau-Mexique a condamné Meta à 25 milliards de dollars de pénalité civile pour avoir trompé le public sur la protection de ses données, en comptant environ 43 millions d'infractions. Meta a annoncé un appel[@nm-cambridge-2026]. La sanction porte sur la tromperie, pas sur un effet électoral.
+Toute la dramaturgie de l'affaire s'effondre là. Personne n'avait besoin de votre névrose. Votre appartenance politique, que les partis connaissent souvent déjà, faisait aussi bien.
+
+## Pourquoi nous y avons cru
+
+La croyance arrangeait tout le monde.
+
+- **L'entreprise** vendait sa puissance.
+- **Les vaincus** de 2016 tenaient une explication qui ne mettait pas en cause leur campagne.
+- **Facebook** passait pour un outil d'une efficacité redoutable, ce qui est le rêve d'une régie.
+- **Les critiques**, dont nous sommes, avaient enfin leur preuve.
+
+Le pouvoir attribué aux données a servi de paravent au pouvoir réel, celui d'une entreprise privée de **laisser partir** des données sans prévenir personne.
+
+## Les suites
+
+Le 21 octobre 2026, un juge du Nouveau-Mexique condamne Meta à 25 milliards de dollars pour avoir trompé le public sur la protection de ses données. Il compte environ 43 millions d'infractions. Meta fait appel.[@nm-cambridge-2026] La décision est exemplaire dans son raisonnement : elle punit un **mensonge**, sans avoir à prouver qu'une élection en a dépendu.
+
+## Ce que le cas démontre
+
+Un tort n'a pas besoin d'un effet pour exister. Prendre les données de quelqu'un pour essayer de le manipuler est une faute, même si l'essai échoue. En cherchant à prouver que la manipulation avait **réussi**, beaucoup ont affaibli une accusation qui tenait déjà.
+
+La suite de l'histoire se joue avec l'[IA persuasive](/matieres/ia-persuasive/), où l'on retrouve la même surprise : le profil compte moins que l'argument. Voir aussi [l'étude critique](/concept/critique/).

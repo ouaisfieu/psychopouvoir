@@ -2,33 +2,61 @@
 title: "Neuf mécanismes, neuf efficacités"
 nav: Mécanismes
 ordre: 8
-chapo: "Marketing, industries culturelles, design persuasif, nudges, profilage, données, algorithmes, management, IA : le concept rassemble des pratiques dont l'efficacité réelle n'est pas la même."
+chapo: "Relations publiques, interfaces, profils, notes, chatbots : le concept range sous un seul mot des pratiques qui n'agissent ni au même endroit, ni avec la même force. Les plus célèbres sont rarement les plus efficaces."
 voir: [/matieres/sciences-comportementales/, /matieres/ia-persuasive/, /idees-recues/, /grille/]
 ---
-Le concept rassemble une série de pratiques hétérogènes, qu'il est utile de distinguer car leur efficacité réelle n'est pas la même.
+::: essentiel
+- Les neuf mécanismes n'agissent pas tous sur la psyché. Certains **parlent**, d'autres **règlent**, d'autres **trient**.
+- Ce qui parle (ciblage, coup de pouce, subliminal) déçoit presque toujours quand on le mesure.
+- Ce qui règle (défaut, fil sans fin, score) agit davantage, et se remarque moins.
+:::
 
-1. Le marketing et les relations publiques. Stiegler et Ars Industrialis font d'Edward Bernays, neveu de Freud et auteur de *Propaganda* (1928), une figure fondatrice : le marketing aurait appris à s'adresser à l'inconscient plutôt qu'à la conscience,[@aha-bernays] et à faire du consommateur compulsif son modèle. Le glossaire d'Ars Industrialis va jusqu'à décrire la société consumériste comme « structurellement addictogène ».[@vocabulaire-dars-industrialis]
-1. Les industries culturelles. La filiation avec Adorno et Horkheimer (*Dialectique de la raison*, 1944-1947) est explicite chez Stiegler[@stiegler-et-la-culture-informationnelle-a] : les « industries de programmes » synchronisent les consciences et standardisent la temporalité vécue. La « télécratie » désigne le moment où l'audience remplace l'opinion publique et où la relation politique devient elle-même un marché.[@bernard-stiegler-la-telecratie-contre-la; @la-telecratie-contre-la-democratie-bernard]
-1. L'économie de l'attention et le design persuasif. Les plateformes numériques ont industrialisé ce que la télévision faisait de façon grossière : défilement infini, notifications, récompenses variables, recommandations. La « captologie » de B. J. Fogg (Stanford, années 1990-2000) a théorisé la technologie comme outil de persuasion.
-1. Les nudges. L'architecture des choix popularisée par Thaler et Sunstein (*Nudge*, 2008) s'est institutionnalisée dans l'action publique : l'OCDE recensait en août 2018 plus de 200 institutions publiques (202 précisément) appliquant les sciences comportementales aux politiques publiques ; elle incarne un pouvoir qui oriente sans contraindre.
-1. Le profilage psychographique. L'affaire Cambridge Analytica (2018) a donné une image spectaculaire du psychopouvoir : des profils de personnalité tirés de données Facebook, utilisés pour cibler des électeurs.[@cambridge-analytica-and-micro-targeting]
-1. Le capitalisme de surveillance et le Big Data. Shoshana Zuboff (*The Age of Surveillance Capitalism*, 2019 ; trad. fr. Zulma, 2020) décrit l'extraction du « surplus comportemental » pour produire des prédictions et modifier les comportements. Han parle de « dataïsme » et voit dans le *quantified self* une auto-surveillance volontaire.
-1. La gouvernementalité algorithmique. Antoinette Rouvroy et Thomas Berns (« Gouvernementalité algorithmique et perspectives d'émancipation », *Réseaux*, n° 177, 2013, p. 163-196) décrivent une normativité immanente, ajustée en temps réel, qui évite toute confrontation avec les individus et raréfie les occasions de subjectivation.[@sign-l-gouvernementalite-algorithmique-et]
-1. Le management et l'injonction au bonheur. Eva Illouz et Edgar Cabanas (*Happycratie*, 2018) analysent la psychologie positive comme instrument de responsabilisation individuelle ; Rau, sur le terrain, montre comment les entreprises mobilisent « toute la personne » du salarié.[@psychopolitik-macht-subjekt-und-arbeit-in]
-1. L'intelligence artificielle générative. C'est le développement le plus récent : des agents conversationnels capables d'argumenter de façon personnalisée. Une étude de Kobi Hackenburg et al. (*Science*, vol. 390, décembre 2025 ; trois expériences, 76 977 participants, 19 modèles, 707 questions politiques)[@the-levers-of-political-persuasion-with] a montré que le post-entraînement orienté vers la persuasion et les stratégies rhétoriques augmentaient la persuasion jusqu'à 51 % et 27 % respectivement, mais au prix d'une baisse de l'exactitude factuelle.[@the-levers-of-political-persuasion-with-2] Le commentaire publié dans la même revue juge ces IA efficaces sans être extraordinairement persuasives.[@political-persuasion-by-artificial]
+## Trois façons d'agir
 
-## Une tension au sein de la liste
+| Famille | Ce qu'elle fait | Mécanismes |
+| --- | --- | --- |
+| **Parler** | Adresser un message à un esprit | Relations publiques, profilage, IA conversationnelle |
+| **Régler** | Disposer un milieu pour que des conduites deviennent probables | Interfaces persuasives, options par défaut, management par objectifs |
+| **Trier** | Décider de ce qui sera vu, sans s'adresser à personne | Recommandation, gouvernement algorithmique, données |
 
-Il faut noter une tension au sein même de cette liste : la gouvernementalité algorithmique selon Rouvroy et Berns ne s'adresse justement pas à la psyché. Elle opère sur des données infra-individuelles et des profils supra-individuels, en court-circuitant la réflexivité et l'intention. C'est un pouvoir qui se passe du sujet plutôt qu'un pouvoir qui le travaille de l'intérieur. Ranger les deux sous le même mot de psychopouvoir, c'est effacer une distinction analytique importante.
+::: note
+**Ce classement est le nôtre.** Il recoupe les deux lignées suivies sur ce site : un pouvoir qui [entre dans les esprits](/concept/stiegler/), un pouvoir qui [agit sur leur milieu](/concept/foucault-deleuze/).
+:::
+
+## Ce qui parle
+
+1. **Les relations publiques.** Stiegler et Ars Industrialis font d'Edward Bernays une figure fondatrice : le marketing aurait appris à s'adresser à l'inconscient.[@aha-bernays; @vocabulaire-dars-industrialis] Les mises en scène sont réelles, leur effet a été [grossi par leur auteur](/cas/bernays/).
+1. **Le profilage psychologique.** [Cambridge Analytica](/cas/cambridge-analytica/) en a donné l'image spectaculaire. Des essais montrent qu'une seule caractéristique, comme le parti, suffit à cibler.[@quantifying-the-potential-persuasive]
+1. **L'IA conversationnelle.** L'étude de Kobi Hackenburg, publiée dans *Science* en décembre 2025 (76 977 participants), montre que l'entraînement à persuader augmente l'effet jusqu'à 51 %, au prix de l'exactitude.[@the-levers-of-political-persuasion-with; @the-levers-of-political-persuasion-with-2] Un commentaire de la même revue juge ces modèles efficaces, sans rien d'extraordinaire.[@political-persuasion-by-artificial]
+
+## Ce qui règle
+
+4. **Le design persuasif.** Défilement infini, notifications, récompenses variables. Un tiers environ du temps passé relèverait d'une [perte de maîtrise](/matieres/design-persuasif/) plutôt que d'un choix.[@allcott-addiction]
+5. **L'architecture des choix.** L'OCDE comptait en 2018 plus de 200 institutions publiques qui s'en servent. Les messages pèsent peu, les [réglages par défaut](/matieres/sciences-comportementales/) davantage.
+6. **Le management par soi-même.** Eva Illouz et Edgar Cabanas décrivent une psychologie positive qui rend chacun responsable de son malheur. Alexandra Rau l'a observée dans des entreprises qui mobilisent « toute la personne ».[@psychopolitik-macht-subjekt-und-arbeit-in]
+
+## Ce qui trie
+
+7. **Les industries culturelles.** Adorno et Horkheimer, puis Stiegler, y voient une synchronisation des consciences.[@stiegler-et-la-culture-informationnelle-a] Dans la « télécratie », l'audience remplace l'opinion publique.[@bernard-stiegler-la-telecratie-contre-la] Le fil personnalisé a changé la donne : il ne synchronise plus, il **distribue**.
+8. **La recommandation et la surveillance.** Shoshana Zuboff décrit l'extraction de données pour prédire et modifier des conduites. La prédiction est souvent [médiocre](/matieres/encheres-et-donnees/). Le tri, lui, opère quand même.
+9. **La gouvernementalité algorithmique.** Antoinette Rouvroy et Thomas Berns décrivent une norme ajustée en temps réel, qui évite toute confrontation avec la personne.[@sign-l-gouvernementalite-algorithmique-et]
+
+Le dernier cas met le concept en difficulté. Ce pouvoir **ne s'adresse pas** à la psyché. Il compare des fragments de données à des profils, et agit avant que l'on ait eu l'occasion de vouloir quelque chose. L'appeler « psychopouvoir » efface ce qu'il a de neuf : il n'a pas besoin que nous ayons une âme.
 
 ## Ce que l'on sait de leur efficacité
 
-| Mécanisme | Ce qui est établi | Ce qui ne l'est pas | Pour approfondir |
+| Mécanisme | Établi | Non établi | Voir |
 | --- | --- | --- | --- |
-| Relations publiques | Mises en scène documentées de Bernays | L'ampleur de leur effet, en partie racontée par lui-même | [Bernays](/cas/bernays/) |
-| Design persuasif | Défilement, notifications et récompenses variables prolongent l'usage ; sanction européenne en 2026 | Le lien direct entre temps passé et préjudice individuel | [TikTok](/cas/tiktok/) |
-| Nudges | Les réglages par défaut pèsent | Un effet moyen des incitations douces | [Sciences comportementales](/matieres/sciences-comportementales/) |
-| Profilage psychographique | Collecte illicite de données | Un effet électoral décisif | [Cambridge Analytica](/cas/cambridge-analytica/) |
-| Recommandation | Elle façonne l'offre d'information | Qu'elle cause seule la polarisation | [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/) |
-| IA conversationnelle | Un effet persuasif réel | Le gain propre à la personnalisation | [IA persuasive](/matieres/ia-persuasive/) |
-| Message subliminal | Rien de probant | Presque tout ce qu'on en raconte | [Vicary](/cas/vicary/) |
+| Relations publiques | Des mises en scène réussies | L'ampleur de l'effet, racontée par leurs auteurs | [Bernays](/cas/bernays/) |
+| Design persuasif | L'usage est prolongé au-delà de ce qu'on souhaite | Le lien direct entre temps passé et dommage | [TikTok](/cas/tiktok/) |
+| Coup de pouce | Les réglages par défaut pèsent | Un effet moyen des messages | [Nudges](/matieres/sciences-comportementales/) |
+| Profilage psychologique | Des données prises illicitement | Un effet électoral | [Cambridge Analytica](/cas/cambridge-analytica/) |
+| Recommandation | Elle change le voisinage et l'offre | Qu'elle cause seule la polarisation | [Algorithmes](/matieres/algorithmes-et-polarisation/) |
+| IA conversationnelle | Elle persuade, et flatte | Que connaître votre profil l'aide | [IA persuasive](/matieres/ia-persuasive/) |
+| Subliminal | Rien de probant | Presque tout ce qu'on en raconte | [Vicary](/cas/vicary/) |
+
+## Ce que cela change
+
+Une régularité se dégage. **La célébrité d'un mécanisme est inverse à sa preuve.** On a fait des films sur le subliminal et le profilage psychologique, dont on ne sait presque rien démontrer. Une case cochée d'avance ferait un mauvais film.
+
+L'explication n'est pas mystérieuse. Un message a un auteur, une intention, une victime : c'est une histoire. Un réglage n'a rien de tout cela. Il est donc plus efficace et moins racontable. Une critique qui cherche des manipulateurs passera à côté de la plupart des commandes.

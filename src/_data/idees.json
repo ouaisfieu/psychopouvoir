@@ -37,7 +37,7 @@
  {
   "enonce": "« L’algorithme de YouTube radicalise les gens. »",
   "statut": "conteste",
-  "texte": "Les études de navigation montrent surtout des publics déjà convaincus. En moyenne, la recommandation tend même à modérer.[@the-youtube-algorithm-isn-t-radicalizing]",
+  "texte": "Dans une étude sur 1 181 Américains, 0,6 % des participants font 80 % du temps passé sur les chaînes extrémistes, et plus de la moitié des vues viennent d’abonnés.[@chen-2023] La descente involontaire existe, mais elle est très rare.",
   "nuance": "Une minorité reste exposée à des contenus extrêmes en profondeur du fil.[@auditing-youtube-s-recommendation-system]",
   "lien": "/cas/youtube/"
  },

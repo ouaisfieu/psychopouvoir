@@ -9,6 +9,7 @@ voir: [/concept/foucault-deleuze/, /angles-morts/genre/, /angles-morts/pharmacop
 - La psychiatrie est le lieu où le concept naît, et le grand absent de ses usages numériques.
 - Elle a servi à enfermer des opposants, en URSS par milliers, en Chine jusqu'à une période récente.
 - En Belgique, les admissions forcées ont augmenté de 39,2 % entre 2011 et 2020. Une réforme s'applique depuis janvier 2025.
+- Dans un essai anglais, six mois de soins contraints à domicile n'ont **pas réduit** les réhospitalisations.
 :::
 
 ## Pourquoi c'est un angle mort
@@ -16,6 +17,14 @@ voir: [/concept/foucault-deleuze/, /angles-morts/genre/, /angles-morts/pharmacop
 Les synthèses contemporaines vont vite de Foucault aux plateformes. Elles oublient que le mot « psychopolitique » désigne d'abord, chez Peter Sedgwick, la **politique de la maladie mentale** : qui est déclaré fou, qui soigne, qui paie, qui contraint.[@peter-sedgwick-psycho-politics-laing] Ce pouvoir-là dispose de murs, de médicaments et de la force publique.
 
 Sedgwick reste aussi un garde-fou. Il critiquait l'antipsychiatrie parce qu'à force de dénoncer le soin comme contrôle, elle risquait de laisser les malades sans secours.[@peter-sedgwick-psycho-politics-laing] Critiquer le pouvoir psychiatrique ne signifie pas nier la souffrance.
+
+## Peut-on distinguer le fou du sain ?
+
+En 1973, David Rosenhan publie dans *Science* l'une des expériences les plus citées de la psychologie. Huit personnes en bonne santé se présentent à l'hôpital en disant entendre des voix. Toutes sont internées. L'article conclut que la psychiatrie ne sait pas reconnaître la raison.
+
+En 2019, la journaliste Susannah Cahalan a cherché les huit. Elle n'en a retrouvé qu'un. Le brouillon de Rosenhan et les archives ne concordent pas : l'article lui attribue sept jours dans un hôpital de 8 000 patients, les dossiers en indiquent huit dans un hôpital de 1 500. Cahalan ne peut pas prouver la fraude. Elle a tout de même intitulé son livre *The Great Pretender*.[@rosenhan-nature]
+
+L'affaire est embarrassante pour les deux camps. La critique de la psychiatrie a tenu pour sa meilleure preuve un récit qu'elle n'a pas vérifié, **parce qu'il lui donnait raison**. Cela ne réhabilite pas les diagnostics de l'époque. Cela rappelle que dénoncer un pouvoir ne dispense pas de la rigueur qu'on lui reproche de ne pas avoir.
 
 ## Quand la dissidence devient un symptôme : l'URSS
 
@@ -44,6 +53,12 @@ L'épisode montre deux choses à la fois. Une classification médicale peut port
 Depuis le 1er janvier 2025, la « mise en observation » est devenue la **mesure d'observation protectrice**. En urgence, une évaluation clinique de 48 heures au plus doit éclairer le procureur du Roi. Une voie intermédiaire apparaît : le **traitement volontaire sous conditions**.[@droits-quotidiens-psy]
 
 Cette dernière formule mérite l'attention de qui étudie le psychopouvoir. Un traitement « volontaire » dont le refus expose à une mesure contrainte est exactement le type de zone que les mots *contrainte* et *consentement* saisissent mal.
+
+### La contrainte douce est-elle efficace ?
+
+L'Angleterre a mis à l'épreuve un dispositif voisin, l'obligation de soins hors de l'hôpital. L'essai OCTET a réparti au hasard 333 patients atteints de psychose. Un groupe passait en moyenne six mois sous contrainte, l'autre un peu plus d'une semaine. Un an plus tard, **36 % avaient été réhospitalisés dans chacun des deux**. Son responsable, Tom Burns, demande un réexamen urgent de leur usage.[@octet-2013]
+
+Un essai ne clôt pas le débat, et la formule belge n'est pas identique. Mais il déplace la charge de la preuve. Une restriction de liberté ne peut pas se justifier par l'intuition qu'elle doit bien servir à quelque chose. La réforme belge gagnerait à prévoir **dès maintenant** la mesure de ses effets.
 
 ## Ce que recommandent l'OMS et l'ONU
 
