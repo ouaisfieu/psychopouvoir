@@ -59,7 +59,7 @@ La loi du 7 juillet 2023 n'a jamais été appliquée, faute d'être compatible a
 
 Les motifs dessinent une méthode. L'interdiction ignorait les **risques propres à chaque service**, ne laissait aucune place aux parents, et obligeait tous les adultes à prouver leur âge sans garanties suffisantes pour leur vie privée.[@bruxelles-autorise-la-france-a-interdire; @lcp-censure] Le dernier point est le plus fort. Pour écarter un enfant, il faut contrôler **tout le monde**. Une mesure de protection des mineurs est toujours aussi une mesure sur l'anonymat des majeurs.
 
-Le nouveau texte ne vise que les réseaux dotés d'une fonction jugée risquée et permet l'accès dès 13 ans avec un accord parental révocable. La Commission l'a admis en décembre 2026. Il s'effacera devant le règlement européen, au plus tard le 31 décembre 2028.[@bruxelles-autorise-la-france-a-interdire]
+Le nouveau texte ne vise que les réseaux dotés d'une fonction jugée risquée et permet l'accès dès 13 ans avec un accord parental révocable. La Commission l'a admis en décembre 2026.[@bruxelles-autorise-la-france-a-interdire] Le projet de loi, présenté le 17 décembre, imposerait de vérifier l'âge pour tout nouveau compte dès le 1er avril 2027, et pour **tous** les comptes existants au 1er août. Il s'effacerait devant le règlement européen, au plus tard le 31 décembre 2028.[@projet-mineurs-france] L'Assemblée doit en débattre les 18 et 19 janvier 2027.[@localtis-janvier-2027]
 
 ::: nuance
 **Correction.** Plusieurs textes écrivent que le Conseil a « validé » l'interdiction du téléphone au lycée. Il n'était saisi que de l'article sur les réseaux sociaux et ne s'est pas prononcé sur le lycée.[@lcp-censure; @decision-911dc]
@@ -89,8 +89,8 @@ La Flandre a aussi annoncé en avril 2026 un seuil de 13 ans, avec une liste off
 | --- | --- | --- |
 | Australie | En vigueur depuis le 10 décembre 2025 | Pas de compte avant 16 ans[@social-media-age-restrictions-esafety] |
 | Brésil | En vigueur depuis le 17 mars 2026 | Avant 16 ans, compte lié à un parent ; amendes jusqu'à 10 % du chiffre d'affaires local ; défilement infini interdit[@bresil-eca; @from-australia-to-europe-countries-move-to] |
-| Grèce | En vigueur au 1er janvier 2027 | Interdit avant 15 ans ; jusqu'à 6 % du chiffre d'affaires mondial ; application *Kids Wallet*[@bruxelles-autorise-la-france-a-interdire] |
-| France | Texte révisé admis par la Commission | Interdit avant 15 ans sur les réseaux risqués, dès 13 ans avec accord parental[@bruxelles-autorise-la-france-a-interdire] |
+| Grèce | Loi 5350/2026, en vigueur au 1er janvier 2027 | Interdit aux enfants nés en 2013 ou après, même avec l'accord des parents ; jusqu'à 6 % du chiffre d'affaires mondial ; application *Kids Wallet*[@grece-5350] |
+| France | Projet de loi présenté le 17 décembre 2026 | Interdit avant 15 ans sur les réseaux risqués, dès 13 ans avec accord parental[@projet-mineurs-france] |
 | Portugal, Italie, Allemagne | Voté ou en vigueur | Accord parental entre 13 et 16 ans (Portugal, Allemagne), avant 14 ans (Italie)[@from-australia-to-europe-countries-move-to] |
 | Espagne, Autriche | Annoncé | 16 ans et 14 ans[@from-australia-to-europe-countries-move-to] |
 | Danemark, Pologne, Slovénie | Projets | 15 ans, avec exception dès 13 ans au Danemark[@from-australia-to-europe-countries-move-to] |

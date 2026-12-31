@@ -111,12 +111,16 @@ Les dossiers dressaient eux-mêmes la liste de leurs zones grises. La voici, ave
 
 Nous y ajoutons :
 
-- l'état de la transposition belge de la directive sur le travail de plateforme ;
+- la loi belge qui doit transposer la directive sur le travail de plateforme : annoncée en juillet 2026, [introuvable à l'échéance](/matieres/travail-et-management/) ;
 - le contenu de la thèse sur les 5e bureaux, dont nous n'avons lu que la notice ;
 - le rapport 2025 de la Commission des jeux de hasard, cité ici d'après un site affilié aux opérateurs, faute d'avoir trouvé l'original en ligne ;
 - la répartition de l'amende de TikTok entre évaluation et atténuation des risques (317 M€ et 1,59 Md€), connue par des analyses spécialisées ;
 - les chiffres d'usage mondiaux de DataReportal, eux-mêmes compilés à partir de données commerciales non publiques ;
 - les sources en arabe, en chinois, en russe, en portugais et en birman, presque absentes.
+
+## Comment le site reste à jour [#veille]
+
+Une fois par mois, un assistant d'IA relit la [liste des sujets qui bougent](https://github.com/ouaisfieu/psychopouvoir/blob/main/veille/suivi.json) : lois en discussion, appels, échéances. Il cherche ce qui a changé, contrôle les liens de la bibliographie et propose des corrections sourcées. **Rien n'est publié sans validation humaine.** Le [journal de la veille](https://github.com/ouaisfieu/psychopouvoir/blob/main/veille/journal.md) garde la trace de chaque passage, y compris de ce qui n'a pas pu être vérifié.
 
 ## Si vous voulez en faire un livre
 

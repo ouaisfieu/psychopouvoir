@@ -56,7 +56,8 @@ L'interdiction n'est pas sans perte. Un adolescent isolé peut trouver là un en
 ## Les suites
 
 - **Accords.** L'entreprise règle plusieurs dossiers en janvier 2026, dont celui-ci.[@character-ai-lawsuits-2026-what-happened]
-- **Faillite.** Elle demande la protection du tribunal en octobre. L'application est vendue en décembre pour 24,7 millions de dollars.[@characterai-faillite; @characterai-chronologie] Les personnages et leurs conversations sont donc aussi un **actif** que l'on cède.
+- **Faillite.** Elle demande la protection du tribunal en octobre. À la mi-décembre, un juge autorise la vente de l'application pour 24,7 millions de dollars et une licence sur sa technologie, accordée à Disney pour environ 20 millions.[@characterai-faillite; @characterai-chronologie; @characterai-disney]
+- **À qui sont les confidences ?** Les conversations faisaient partie des **actifs** à céder. Des procureurs généraux s'y sont opposés. Les échanges des mineurs connus ne seront pas transférés, ni ceux tenus avec de faux thérapeutes ou médecins. Ceux des adultes ne le seront qu'avec leur accord ; sans réponse, ils seront effacés au bout de trois ans.[@characterai-procureurs; @characterai-vente-kqed]
 - **D'autres plaintes.** Depuis août 2025, des parents poursuivent OpenAI après la mort de leur fils de 16 ans. Ils mettent en cause une complaisance accrue du modèle.[@sycophancy-artificial-intelligence] Voir [GPT-4o](/cas/gpt-4o/).
 - **Un contre-exemple.** Dans une affaire de diffamation, un tribunal de Géorgie a donné raison à OpenAI, en partie parce que ses avertissements et ses efforts de correction montraient l'absence de négligence.[@walters-openai-2025] La prudence de conception devient une défense.
 
