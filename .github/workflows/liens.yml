@@ -6,6 +6,8 @@ on:
       - src/_data/sources.json
       - scripts/liens.mjs
   workflow_dispatch:
+  schedule:
+    - cron: "23 5 14 * *" # la veille mensuelle lit ce résultat le 15
 
 permissions:
   contents: read

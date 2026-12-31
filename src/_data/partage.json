@@ -1,0 +1,42 @@
+{
+  "/": { "titre": "Qui gouverne votre attention ?", "surligne": "votre attention", "accroche": "Le mot est utile. Il est aussi contesté, parfois exagéré. Ce site montre les deux, sources à l'appui." },
+
+  "/concept/comparaison/": { "surligne": "Stiegler et Han" },
+  "/concept/critique/": { "accroche": "Huit objections, puis la défense la plus forte." },
+  "/concept/foucault-deleuze/": { "surligne": "thèse de la succession", "accroche": "Le psychopouvoir viendrait après le biopouvoir ? Les textes racontent autre chose." },
+  "/concept/genealogie/": { "surligne": "qui a introduit le mot", "accroche": "Aucun inventeur unique. Et le problème est plus ancien que le mot." },
+  "/concept/mecanismes/": { "accroche": "Les plus célèbres sont rarement les plus efficaces." },
+  "/concept/notions-voisines/": { "accroche": "Des mots se disputent le même terrain. Pour choisir, il suffit de demander quelle action chacun rend pensable." },
+  "/concept/pharmacologie/": { "surligne": "pharmakon", "accroche": "Trois pièces dans la boîte à outils de Stiegler. Chacune éclaire beaucoup, et chacune peut servir à ne rien vérifier." },
+  "/concept/usage-rigoureux/": { "surligne": "avec rigueur" },
+
+  "/matieres/ages-et-mineurs/": { "surligne": "L'épreuve du réel" },
+  "/matieres/algorithmes-et-polarisation/": { "surligne": "polarisation", "accroche": "L'effet existe, mais dans un seul sens : on ne revient pas en arrière en appuyant sur un bouton." },
+  "/matieres/attention-et-cognition/": { "surligne": "les faits et les mythes" },
+  "/matieres/droit-europeen/": { "surligne": "droit européen", "accroche": "Le mot n'est dans aucun texte. L'idée, elle, est entrée dans le droit par une porte inattendue." },
+  "/matieres/guerre-cognitive/": { "accroche": "Des opérations nombreuses, coûteuses, et des effets que l'on peine à trouver." },
+  "/matieres/ia-persuasive/": { "accroche": "Une IA convainc surtout en accumulant des arguments, parfois faux. Et nous préférons celle qui nous donne raison." },
+  "/matieres/sante-mentale-adolescents/": { "surligne": "un débat ouvert" },
+  "/matieres/sciences-comportementales/": { "accroche": "Il ne reste presque rien des messages, et presque tout des réglages par défaut." },
+  "/matieres/temps-capte/": { "accroche": "Seize milliards d'heures par jour, selon l'industrie qui vend ces heures." },
+  "/matieres/travail-et-management/": { "surligne": "management algorithmique" },
+
+  "/cas/cambridge-analytica/": { "accroche": "On a volé des données pour percer les âmes. Savoir pour quel parti chacun vote aurait suffi, selon les meilleures études." },
+  "/cas/changemyview/": { "surligne": "IA infiltrées" },
+  "/cas/contagion-emotionnelle/": { "surligne": "contagion émotionnelle" },
+  "/cas/doppelganger/": { "surligne": "Doppelgänger" },
+  "/cas/mk-ultra/": { "accroche": "Onze ans de recherche secrète. Le résultat scientifique est presque nul, les victimes sont réelles." },
+  "/cas/myanmar/": { "surligne": "les Rohingyas" },
+  "/cas/nudge-covid/": { "surligne": "nudge d'État", "accroche": "Une idée psychologique sans preuve a servi à attendre." },
+  "/cas/roumanie/": { "surligne": "élection annulée" },
+  "/cas/uber-deliveroo/": { "surligne": "patron algorithmique" },
+  "/cas/vicary/": { "surligne": "message subliminal" },
+  "/cas/youtube/": { "accroche": "En observant les écrans de 1 181 personnes, des chercheurs ont trouvé une histoire moins effrayante, et plus gênante." },
+
+  "/angles-morts/foules-et-propagande/": { "surligne": "Foules et propagande", "accroche": "Toute-puissante, la propagande ? Depuis dix ans, on sait la mesurer." },
+  "/angles-morts/genre/": { "surligne": "genre" },
+  "/angles-morts/jeux-d-argent/": { "surligne": "laboratoire oublié" },
+  "/angles-morts/liberte-de-pensee/": { "accroche": "Un droit de l'homme que rien ne permet de restreindre, et que presque personne n'invoque." },
+  "/angles-morts/psychiatrie/": { "surligne": "premier psychopouvoir" },
+  "/angles-morts/publicite-et-espace-public/": { "surligne": "espace public" }
+}

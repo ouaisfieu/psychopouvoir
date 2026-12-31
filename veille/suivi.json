@@ -1,0 +1,310 @@
+{
+ "sujets": [
+  {
+   "id": "grece-15-ans",
+   "sujet": "Grèce : interdiction aux moins de 15 ans",
+   "pages": [
+    "/matieres/ages-et-mineurs/",
+    "/droit/",
+    "/chronologie/"
+   ],
+   "etat": "Loi 5350/2026 publiée le 26 octobre 2026, effet au 1er janvier 2027.",
+   "echeance": "2027-01-01",
+   "attendu": "Passer le statut à « En vigueur » ; désactivation des comptes existants attendue d'ici fin février 2027.",
+   "officiel": [],
+   "recherche": "Greece under-15 social media ban deactivated accounts",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "france-15-ans",
+   "sujet": "France : projet de loi sur les moins de 15 ans",
+   "pages": [
+    "/matieres/ages-et-mineurs/",
+    "/droit/",
+    "/chronologie/"
+   ],
+   "etat": "Projet présenté le 17 décembre 2026, déposé au Parlement.",
+   "echeance": "2027-01-19",
+   "attendu": "Débat à l'Assemblée les 18 et 19 janvier 2027, puis Sénat ; vérification de l'âge prévue au 1er avril et au 1er août 2027.",
+   "officiel": [
+    "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux"
+   ],
+   "recherche": "projet de loi accès des mineurs aux réseaux sociaux Assemblée vote",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "belgique-loterie",
+   "sujet": "Belgique : jeux en ligne de la Loterie nationale",
+   "pages": [
+    "/angles-morts/jeux-d-argent/",
+    "/droit/"
+   ],
+   "etat": "Arrêts 165/2025 et 45/2026 ; aucune loi corrective trouvée.",
+   "echeance": "2026-12-31",
+   "attendu": "Loi alignant la Loterie sur l'âge de 21 ans, EPIS, les bonus et la publicité. Seconde échéance pour les cafés : 31 décembre 2027.",
+   "officiel": [
+    "https://www.lachambre.be/",
+    "https://www.ejustice.just.fgov.be/",
+    "https://fr.const-court.be/"
+   ],
+   "recherche": "Loterie nationale loi jeux en ligne 21 ans EPIS",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "belgique-plateformes",
+   "sujet": "Belgique : transposition de la directive 2024/2831",
+   "pages": [
+    "/matieres/travail-et-management/",
+    "/cas/uber-deliveroo/",
+    "/angles-morts/belgique/",
+    "/droit/",
+    "/methode/"
+   ],
+   "etat": "Travaux en cours selon le ministre le 15 juillet 2026 ; délai expiré le 2 décembre 2026.",
+   "echeance": null,
+   "attendu": "Projet de loi, loi, ou mise en demeure de la Commission ; position sur la convention OIT n° 193 due au Parlement avant le 12 juin 2027.",
+   "officiel": [
+    "https://www.lachambre.be/",
+    "https://www.ejustice.just.fgov.be/"
+   ],
+   "recherche": "Belgique transposition directive travail de plateforme projet de loi",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "belgique-age",
+   "sujet": "Belgique et Flandre : seuil d'âge pour les réseaux",
+   "pages": [
+    "/angles-morts/belgique/",
+    "/matieres/ages-et-mineurs/",
+    "/droit/"
+   ],
+   "etat": "Seuil flamand de 13 ans annoncé en avril 2026 ; aucun texte adopté trouvé.",
+   "echeance": null,
+   "attendu": "Décret flamand ou loi fédérale.",
+   "officiel": [
+    "https://www.lachambre.be/",
+    "https://www.ejustice.just.fgov.be/"
+   ],
+   "recherche": "Vlaanderen decreet sociale media 13 jaar Van Achter",
+   "verifie": null
+  },
+  {
+   "id": "tiktok-dsa",
+   "sujet": "TikTok : décision DSA du 17 décembre 2026",
+   "pages": [
+    "/cas/tiktok/",
+    "/matieres/droit-europeen/",
+    "/droit/",
+    "/chronologie/"
+   ],
+   "etat": "1,91 Md€ ; recours annoncé, aucun dépôt trouvé.",
+   "echeance": "2027-05-31",
+   "attendu": "Dépôt du recours au Tribunal de l'UE (deux mois et dix jours après la notification) ; plan d'action audité fin mai 2027.",
+   "officiel": [
+    "https://curia.europa.eu/",
+    "https://digital-strategy.ec.europa.eu/"
+   ],
+   "recherche": "TikTok General Court action annulment DSA addictive design",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "meta-dsa",
+   "sujet": "Instagram et Facebook : constats préliminaires du DSA",
+   "pages": [
+    "/cas/facebook-files/",
+    "/cas/tiktok/",
+    "/matieres/droit-europeen/"
+   ],
+   "etat": "Constats du 10 juillet 2026 ; aucune décision finale trouvée.",
+   "echeance": null,
+   "attendu": "Décision finale ou engagements.",
+   "officiel": [
+    "https://digital-strategy.ec.europa.eu/"
+   ],
+   "recherche": "Commission Meta DSA addictive design decision Instagram Facebook",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "kids-act",
+   "sujet": "KIDS Act, COM(2026) 681",
+   "pages": [
+    "/matieres/droit-europeen/",
+    "/matieres/ages-et-mineurs/",
+    "/droit/",
+    "/glossaire/"
+   ],
+   "etat": "Proposition du 17 septembre 2026, examen en cours au Parlement et au Conseil.",
+   "echeance": null,
+   "attendu": "Rapport de commission, orientation générale du Conseil, trilogue.",
+   "officiel": [
+    "https://oeil.europarl.europa.eu/",
+    "https://data.consilium.europa.eu/"
+   ],
+   "recherche": "KIDS Act Parliament committee report Council general approach",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "digital-fairness-act",
+   "sujet": "Digital Fairness Act, COM(2026) 1100",
+   "pages": [
+    "/matieres/droit-europeen/",
+    "/cas/dark-patterns/",
+    "/droit/",
+    "/glossaire/"
+   ],
+   "etat": "Proposition du 11 novembre 2026.",
+   "echeance": null,
+   "attendu": "Attribution en commission, rapporteur, calendrier.",
+   "officiel": [
+    "https://oeil.europarl.europa.eu/",
+    "https://www.europarl.europa.eu/legislative-train/theme-protecting-our-democracy-upholding-our-values/file-digital-fairness-act"
+   ],
+   "recherche": "Digital Fairness Act rapporteur IMCO timeline",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "ai-act",
+   "sujet": "AI Act : lignes directrices et échéances",
+   "pages": [
+    "/matieres/droit-europeen/",
+    "/droit/",
+    "/chronologie/"
+   ],
+   "etat": "Deux interdictions ajoutées au 2 décembre 2026 ; haut risque reporté au 2 décembre 2027.",
+   "echeance": "2027-12-02",
+   "attendu": "Premières sanctions au titre de l'article 5 ; nouvelles lignes directrices.",
+   "officiel": [
+    "https://digital-strategy.ec.europa.eu/"
+   ],
+   "recherche": "AI Act Article 5 enforcement first fine manipulation",
+   "verifie": null
+  },
+  {
+   "id": "coffres-a-butin",
+   "sujet": "CJUE, affaire C-47/25 (coffres à butin, Apple)",
+   "pages": [
+    "/cas/loot-boxes/"
+   ],
+   "etat": "Questions préjudicielles pendantes ; ni conclusions ni arrêt trouvés.",
+   "echeance": null,
+   "attendu": "Conclusions de l'avocat général, puis arrêt.",
+   "officiel": [
+    "https://curia.europa.eu/"
+   ],
+   "recherche": "C-47/25 Apple loot boxes Advocate General opinion judgment",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "character-ai",
+   "sujet": "Character.AI : faillite, vente et plaintes",
+   "pages": [
+    "/cas/character-ai/",
+    "/matieres/contentieux-americains/",
+    "/matieres/ia-persuasive/",
+    "/droit/"
+   ],
+   "etat": "Vente de l'application et licence à Disney autorisées les 16 et 17 décembre 2026.",
+   "echeance": null,
+   "attendu": "Clôture de la vente ; accord des utilisateurs pour leurs conversations ; nouvelles plaintes.",
+   "officiel": [
+    "https://www.courtlistener.com/docket/74951888/character-technologies-inc/"
+   ],
+   "recherche": "Character.AI Smirks Pangs closing users opt-in conversations",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "openai-proces",
+   "sujet": "Plaintes contre OpenAI et Google (chatbots)",
+   "pages": [
+    "/cas/gpt-4o/",
+    "/cas/character-ai/",
+    "/matieres/contentieux-americains/"
+   ],
+   "etat": "Plaintes en cours ; aucun verdict trouvé.",
+   "echeance": null,
+   "attendu": "Date de procès, décision au fond ou accord dans Raine c. OpenAI.",
+   "officiel": [],
+   "recherche": "Raine v. OpenAI trial date ruling settlement",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "kgm-meta",
+   "sujet": "K.G.M. c. Meta et procès tests de Los Angeles",
+   "pages": [
+    "/matieres/contentieux-americains/",
+    "/matieres/sante-mentale-adolescents/",
+    "/droit/",
+    "/chronologie/"
+   ],
+   "etat": "Verdict du 25 mars 2026 ; appels déposés en juillet.",
+   "echeance": "2027-03-16",
+   "attendu": "Arrêt d'appel ; nouveau procès test le 16 mars 2027.",
+   "officiel": [
+    "https://courts.ca.gov/"
+   ],
+   "recherche": "KGM v Meta appeal Los Angeles social media trial March 2027",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "nouveau-mexique-meta",
+   "sujet": "Nouveau-Mexique c. Meta (deux volets)",
+   "pages": [
+    "/matieres/contentieux-americains/",
+    "/cas/cambridge-analytica/",
+    "/droit/"
+   ],
+   "etat": "375 M$ et 567 M$ (mineurs), 25 Md$ (Cambridge Analytica) ; appels annoncés.",
+   "echeance": null,
+   "attendu": "Dépôt et issue des appels.",
+   "officiel": [],
+   "recherche": "Meta appeal New Mexico $25 billion Cambridge Analytica",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "accord-etats-meta",
+   "sujet": "Accord entre Meta et 51 procureurs généraux",
+   "pages": [
+    "/matieres/contentieux-americains/",
+    "/droit/"
+   ],
+   "etat": "Signé le 26 août 2026 ; approbation du tribunal non trouvée.",
+   "echeance": null,
+   "attendu": "Approbation judiciaire, premiers versements, nomination du contrôleur.",
+   "officiel": [],
+   "recherche": "Meta multistate settlement court approval monitor",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "cour-supreme-230",
+   "sujet": "Cour suprême : Doe c. Meta (n° 26-773), section 230",
+   "pages": [
+    "/cas/myanmar/",
+    "/matieres/contentieux-americains/"
+   ],
+   "etat": "Requête inscrite le 18 décembre 2026.",
+   "echeance": "2027-01-19",
+   "attendu": "Réponse de Meta due le 19 janvier 2027, puis décision d'examiner ou non l'affaire.",
+   "officiel": [
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-773.html"
+   ],
+   "recherche": "Supreme Court Doe v. Meta 26-773 certiorari Section 230",
+   "verifie": "2026-12-31"
+  },
+  {
+   "id": "australie",
+   "sujet": "Australie : seuil de 16 ans, bilans et sanctions",
+   "pages": [
+    "/matieres/ages-et-mineurs/",
+    "/droit/"
+   ],
+   "etat": "En vigueur depuis le 10 décembre 2025 ; usage peu modifié.",
+   "echeance": null,
+   "attendu": "Nouveaux suivis d'eSafety, amendes.",
+   "officiel": [
+    "https://www.esafety.gov.au/"
+   ],
+   "recherche": "eSafety social media minimum age penalty evaluation",
+   "verifie": null
+  }
+ ]
+}

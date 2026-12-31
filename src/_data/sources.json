@@ -1679,6 +1679,30 @@
    "d3"
   ]
  },
+ "projet-mineurs-france": {
+  "title": "Projet de loi encadrant l'accès des mineurs aux réseaux sociaux (Vie publique, 18 décembre 2026)",
+  "url": "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "localtis-janvier-2027": {
+  "title": "Réseaux sociaux : une nouvelle interdiction pour les moins de 15 ans débattue en janvier 2027 (Localtis, 16 décembre 2026)",
+  "url": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/reseaux-sociaux-une-nouvelle-interdiction-pour-les-moins-de-15-ans-debattue-en-janvier-2027",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "grece-5350": {
+  "title": "Greece’s Social Media Ban for Under-15s, loi 5350/2026 (Greek Reporter, 27 décembre 2026)",
+  "url": "https://greekreporter.com/2026/12/27/greece-social-media-ban/",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
  "how-would-belgium-enforce-a-social-media": {
   "title": "How would Belgium enforce a social media ban on young people",
   "url": "https://www.brusselstimes.com/2240717/if-ratified-how-will-social-media-ban-for-15s-actually-work-in-belgium",
@@ -4834,6 +4858,30 @@
    "r"
   ]
  },
+ "characterai-procureurs": {
+  "title": "Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy (procureure générale de New York, 17 décembre 2026)",
+  "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "characterai-vente-kqed": {
+  "title": "Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns (KQED, 17 décembre 2026)",
+  "url": "https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
+ "characterai-disney": {
+  "title": "Disney wins approval for its $20M Character.AI licence as the sale clears (The Next Web, décembre 2026)",
+  "url": "https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs",
+  "type": "presse",
+  "origin": [
+   "r"
+  ]
+ },
  "floride-openai-2026": {
   "title": "Action de la Floride contre OpenAI (procureur général de Floride, juin 2026)",
   "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo",
@@ -5181,6 +5229,14 @@
  "directive-2024-2831": {
   "title": "Directive (UE) 2024/2831 sur le travail via une plateforme (EUR-Lex)",
   "url": "https://eur-lex.europa.eu/eli/dir/2024/2831/oj/fra",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "chambre-plateformes-2026": {
+  "title": "Chambre des représentants de Belgique, commission des Affaires sociales, questions et réponses sur le travail de plateforme (compte rendu du 15 juillet 2026)",
+  "url": "https://www.lachambre.be/doc/CCRI/pdf/56/ic427x.pdf",
   "type": "primaire",
   "origin": [
    "r"
@@ -5781,6 +5837,14 @@
  "cc-45-2026": {
   "title": "Arrêt n° 45/2026 du 16 avril 2026 (Cour constitutionnelle de Belgique)",
   "url": "https://fr.const-court.be/public/f/2026/2026-045f.pdf",
+  "type": "primaire",
+  "origin": [
+   "r"
+  ]
+ },
+ "loterie-note-2026": {
+  "title": "Note de politique générale, Loterie Nationale (Chambre des représentants, DOC 56 1282/015, 21 janvier 2026)",
+  "url": "https://www.lachambre.be/FLWB/PDF/56/1282/56K1282015.pdf",
   "type": "primaire",
   "origin": [
    "r"

@@ -3,7 +3,7 @@ layout: layouts/page.njk
 title: "Grille d'analyse"
 nav: Grille
 chapo: "Onze questions pour examiner un service, un média, une campagne ou un assistant d'IA. Six portent sur l'objet, cinq sur votre propre raisonnement."
-voir: [/concept/usage-rigoureux/, /concept/mecanismes/, /idees-recues/]
+voir: [/kit/, /concept/usage-rigoureux/, /concept/mecanismes/, /idees-recues/]
 section: ressources
 ---
 {% include "grille-formulaire.njk" %}
