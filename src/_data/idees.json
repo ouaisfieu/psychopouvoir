@@ -2,6 +2,7 @@
  {
   "enonce": "« Notre attention est tombée à 8 secondes, moins qu’un poisson rouge. »",
   "statut": "refute",
+  "courte": true,
   "texte": "Le chiffre vient d’un rapport marketing de Microsoft Canada (2015) qui citait un site sans étude. La BBC a remonté la piste en 2017 : rien.[@bbc-poisson-rouge]",
   "nuance": "Les poissons rouges servent justement de modèle en apprentissage, car ils se souviennent pendant des jours.[@gee-1994]",
   "lien": "/matieres/attention-et-cognition/"
@@ -16,6 +17,7 @@
  {
   "enonce": "« Le temps passé sur un écran avant d’en changer est tombé à 47 secondes. »",
   "statut": "etabli",
+  "courte": true,
   "texte": "C’est mesuré par Gloria Mark et retrouvé par d’autres équipes, au travail sur ordinateur.[@mark-chi-2016; @mark-apa]",
   "nuance": "Cela décrit une habitude de bascule, à moitié spontanée, et non une capacité perdue.[@mark-apa]",
   "lien": "/matieres/attention-et-cognition/"
@@ -23,6 +25,7 @@
  {
   "enonce": "« Les réseaux sociaux causent l’épidémie d’anxiété des adolescents. »",
   "statut": "conteste",
+  "courte": true,
   "texte": "Des usages problématiques en hausse et des associations négatives existent. Mais l’usage numérique expliquerait au plus 0,4 % de la variation du bien-être dans une grande étude.[@technology-use-explains-at-most-0-4-of]",
   "nuance": "Les effets varient selon les personnes, les usages et les pays. Le débat scientifique reste ouvert.[@executive-summary-happiness-and-social-media]",
   "lien": "/matieres/sante-mentale-adolescents/"
@@ -65,6 +68,7 @@
  {
   "enonce": "« Un message subliminal peut vous faire acheter. »",
   "statut": "refute",
+  "courte": true,
   "texte": "L’expérience fondatrice de 1957 a été reconnue sans valeur par son auteur.[@rogers-1992; @vicary-wp]",
   "nuance": "Il existe de petits effets de laboratoire, brefs et dépendants d’un besoin déjà présent.[@subliminal-sciam]",
   "lien": "/cas/vicary/"
@@ -107,6 +111,7 @@
  {
   "enonce": "« TikTok a été condamné pour avoir rendu des enfants malades. »",
   "statut": "trompeur",
+  "courte": true,
   "texte": "La Commission sanctionne une conception addictive et l’insuffisance de l’évaluation et de la réduction des risques. Elle ne juge pas un dommage médical individuel.[@commission-fines-tiktok-1-91-billion-for]",
   "nuance": "",
   "lien": "/cas/tiktok/"
@@ -114,6 +119,7 @@
  {
   "enonce": "« Interdire les réseaux aux moins de 16 ans, ça marche. »",
   "statut": "conteste",
+  "courte": true,
   "texte": "En Australie, l’usage réel des 10-15 ans est passé de 85,9 % à 81,5 %. La part des parents qui ignorent ce que fait leur enfant a augmenté.[@81-5-of-australian-kids-still-use-social]",
   "nuance": "L’évaluation officielle, sur deux ans, n’est pas terminée.[@bruxelles-autorise-la-france-a-interdire]",
   "lien": "/matieres/ages-et-mineurs/"
@@ -142,6 +148,7 @@
  {
   "enonce": "« Si vous êtes accro, c’est une question de volonté. »",
   "statut": "trompeur",
+  "courte": true,
   "texte": "Les messages de responsabilité individuelle détournent souvent de solutions collectives plus efficaces.[@the-i-frame-and-the-s-frame-how-focusing-on]",
   "nuance": "Un réglage par défaut fait plus qu’une bonne résolution.",
   "lien": "/matieres/soin-et-communs/"
@@ -149,6 +156,7 @@
  {
   "enonce": "« On ne peut pas interdire la publicité. »",
   "statut": "refute",
+  "courte": true,
   "texte": "Le Québec l’interdit aux moins de 13 ans, avec l’accord de la Cour suprême. São Paulo et Amsterdam l’ont retirée de leurs rues, en tout ou en partie.[@irwin-toy; @cidade-limpa; @euronews-pub]",
   "nuance": "",
   "lien": "/angles-morts/publicite-et-espace-public/"

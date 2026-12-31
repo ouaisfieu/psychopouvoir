@@ -1,6 +1,6 @@
 # Psychopouvoir
 
-Atlas critique et sourcé du gouvernement des esprits : le concept, dix-huit matières transversales, vingt-trois études de cas, dix-sept angles morts et des outils (grille d'analyse, glossaire, chronologie, idées reçues, suivi du droit, bibliographie).
+Atlas critique et sourcé du gouvernement des esprits : le concept, dix-huit matières transversales, vingt-trois études de cas, dix-sept angles morts et des outils (grille d'analyse, glossaire, chronologie, idées reçues, kit d'atelier, suivi du droit, bibliographie).
 
 Site publié : <https://ouaisfieu.github.io/psychopouvoir/>
 
@@ -14,6 +14,7 @@ Dans **Settings → Pages**, choisir **Source : GitHub Actions**. Chaque envoi s
 npm ci
 npm run dev        # http://localhost:8080/psychopouvoir/ (sans la recherche)
 npm run build      # site complet dans _site/, index de recherche compris
+npm run kit        # PDF du kit d'atelier seul, après une construction
 npm run verifier   # liens internes, ancres, sources, balisage
 npm run liens      # liens externes de la bibliographie (accès réseau requis)
 ```
@@ -21,6 +22,10 @@ npm run liens      # liens externes de la bibliographie (accès réseau requis)
 Node 20 ou plus récent. Générateur : [Eleventy](https://www.11ty.dev/). Recherche : [Pagefind](https://pagefind.app/).
 
 Sur GitHub, l’action « Contrôler les liens externes » fait le même contrôle à chaque proposition qui modifie les sources, et à la demande. Elle ne bloque pas la publication.
+
+## Kit d'atelier
+
+La page `/kit/imprimer/` (`src/kit/imprimer.njk`, `src/assets/kit.css`) reprend `idees.json` et `grille.json`. Chaque construction en tire le PDF avec Chrome ou Chromium, donc corriger les données suffit à mettre le kit à jour. Si le navigateur n'est pas trouvé, indiquer son chemin dans `CHROME_PATH`. Dans `idees.json`, `"courte": true` place un énoncé sur la première planche de cartes, celle de la séance courte : il en faut huit.
 
 ## Écrire
 

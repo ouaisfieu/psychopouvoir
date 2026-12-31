@@ -7,7 +7,8 @@
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "eleventy --serve",
-    "build": "eleventy && pagefind --site _site",
+    "build": "eleventy && pagefind --site _site && npm run kit",
+    "kit": "node scripts/kit-pdf.mjs",
     "verifier": "node scripts/verifier.mjs",
     "liens": "node scripts/liens.mjs"
   },
