@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+---
+<article class="page page-section">
+  <header class="page-tete">
+    <h1>{{ title | typo }}</h1>
+    <p class="chapo">{{ chapo | typo }}</p>
+  </header>
+  <ol class="entrees">
+    {%- for p in collections[section] %}
+    <li><a href="{{ p.url }}"><h2>{{ p.data.title | mdi | safe }}</h2><p>{{ p.data.chapo | sansMd | typo }}</p></a></li>
+    {%- endfor %}
+  </ol>
+  {% if content | trim %}<div class="texte texte-section">
+{{ content | safe }}
+  {% include "sources-page.njk" %}</div>{% endif %}
+  {% include "fin.njk" %}
+</article>

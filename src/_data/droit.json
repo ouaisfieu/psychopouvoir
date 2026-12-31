@@ -1,0 +1,292 @@
+[
+ {
+  "lieu": "Union européenne",
+  "texte": "RGPD",
+  "statut": "vigueur",
+  "date": "25 mai 2018",
+  "objet": "Données, profilage",
+  "resume": "Encadre le profilage, protège les données sensibles, ouvre des droits face aux décisions automatisées.",
+  "reserve": "",
+  "lien": "/matieres/encheres-et-donnees/"
+ },
+ {
+  "lieu": "Union européenne",
+  "texte": "Digital Services Act",
+  "statut": "vigueur",
+  "date": "17 février 2024",
+  "objet": "Interfaces trompeuses, risques systémiques",
+  "resume": "Quatre amendes, 2,78 Md€ : X, Temu, AliExpress, TikTok.[@this-is-fine-what-2026-s-2-66bn-in-dsa]",
+  "reserve": "",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "lieu": "Union européenne",
+  "texte": "AI Act, article 5",
+  "statut": "vigueur",
+  "date": "2 février 2025",
+  "objet": "Manipulation par IA, reconnaissance des émotions",
+  "resume": "Interdit les techniques manipulatrices causant un préjudice important.[@c-2025-5052-guideline-prohibited-practices] Deux interdictions ajoutées au 2 décembre 2026.[@orrick-omnibus]",
+  "reserve": "",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "lieu": "Union européenne",
+  "texte": "Directive (UE) 2024/2831, travail de plateforme",
+  "statut": "vigueur",
+  "date": "à transposer au 2 décembre 2026",
+  "objet": "Management algorithmique",
+  "resume": "Présomption de salariat, supervision humaine.[@platform-work-and-algorithmic-management]",
+  "reserve": "Transposition belge non établie.",
+  "lien": "/matieres/travail-et-management/"
+ },
+ {
+  "lieu": "Union européenne",
+  "texte": "KIDS Act, COM(2026) 681",
+  "statut": "projet",
+  "date": "proposé le 17 septembre 2026",
+  "objet": "Mineurs, design addictif",
+  "resume": "Trois paliers : avant 13 ans, 13-14 ans, dès 15 ans.[@the-kids-act-explained-shaping-europe-s]",
+  "reserve": "",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "lieu": "Union européenne",
+  "texte": "Digital Fairness Act, COM(2026) 1100",
+  "statut": "projet",
+  "date": "proposé le 11 novembre 2026",
+  "objet": "Interfaces trompeuses",
+  "resume": "Dix pratiques interdites en toutes circonstances.[@the-digital-fairness-act-proposal-in-depth]",
+  "reserve": "",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "lieu": "Belgique",
+  "texte": "Loi du 13 juillet 2023, féminicides et contrôle coercitif",
+  "statut": "vigueur",
+  "date": "1er octobre 2023",
+  "objet": "Emprise",
+  "resume": "Définit les comportements coercitifs, sans infraction nouvelle.[@unamur-feminicide]",
+  "reserve": "",
+  "lien": "/angles-morts/emprise/"
+ },
+ {
+  "lieu": "Belgique",
+  "texte": "Interdiction des pratiques de conversion",
+  "statut": "vigueur",
+  "date": "votée le 20 juillet 2023",
+  "objet": "Contrainte psychique",
+  "resume": "Jusqu’à 2 ans de prison et 2 400 € d’amende.[@rtbf-conversion]",
+  "reserve": "",
+  "lien": "/angles-morts/genre/"
+ },
+ {
+  "lieu": "Belgique",
+  "texte": "Réforme de l’observation protectrice",
+  "statut": "vigueur",
+  "date": "1er janvier 2025",
+  "objet": "Psychiatrie",
+  "resume": "Évaluation de 48 h, traitement volontaire sous conditions.[@droits-quotidiens-psy]",
+  "reserve": "",
+  "lien": "/angles-morts/psychiatrie/"
+ },
+ {
+  "lieu": "Belgique",
+  "texte": "Loi du 18 février 2024 sur les jeux de hasard",
+  "statut": "vigueur",
+  "date": "validée pour l’essentiel le 11 décembre 2025",
+  "objet": "Jeux d’argent",
+  "resume": "Seuil de 21 ans, publicité et bonus interdits.[@cc-165-2025]",
+  "reserve": "Discrimination à corriger avant le 31 décembre 2026.",
+  "lien": "/angles-morts/jeux-d-argent/"
+ },
+ {
+  "lieu": "Belgique",
+  "texte": "Téléphones interdits à l’école",
+  "statut": "vigueur",
+  "date": "rentrée 2025",
+  "objet": "Mineurs, attention",
+  "resume": "Dans les trois Communautés.[@are-phones-banned-in-belgian-schools-before]",
+  "reserve": "",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Belgique (Flandre)",
+  "texte": "Seuil de 13 ans",
+  "statut": "projet",
+  "date": "annoncé le 3 avril 2026",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Liste de réseaux nocifs, sanctions possibles.[@flandre-13]",
+  "reserve": "Aucun texte adopté trouvé.",
+  "lien": "/angles-morts/belgique/"
+ },
+ {
+  "lieu": "France",
+  "texte": "Loi du 10 mai 2024, dérives sectaires",
+  "statut": "vigueur",
+  "date": "10 mai 2024",
+  "objet": "Emprise",
+  "resume": "Délit de sujétion psychologique ou physique.[@loi-derives-2024]",
+  "reserve": "",
+  "lien": "/angles-morts/emprise/"
+ },
+ {
+  "lieu": "France",
+  "texte": "Interdiction générale aux moins de 15 ans",
+  "statut": "censure",
+  "date": "censurée le 14 août 2026",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Décision n° 2026-911 DC : atteinte disproportionnée.[@decision-911dc]",
+  "reserve": "",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "France",
+  "texte": "Texte ciblé, moins de 15 ans",
+  "statut": "projet",
+  "date": "feu vert de Bruxelles le 14 décembre 2026",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Réseaux à fonctions risquées ; accord parental dès 13 ans.[@bruxelles-autorise-la-france-a-interdire]",
+  "reserve": "",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Grèce",
+  "texte": "Interdiction aux moins de 15 ans",
+  "statut": "venir",
+  "date": "1er janvier 2027",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Jusqu’à 6 % du chiffre d’affaires mondial.[@social-media-ban-for-children-starts-new]",
+  "reserve": "",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Australie",
+  "texte": "Social Media Minimum Age Act",
+  "statut": "vigueur",
+  "date": "10 décembre 2025",
+  "objet": "Mineurs, réseaux sociaux",
+  "resume": "Moins de 16 ans, dix plateformes.[@social-media-age-restrictions-esafety]",
+  "reserve": "Contournement élevé.",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Brésil",
+  "texte": "ECA Digital",
+  "statut": "vigueur",
+  "date": "mars-avril 2026",
+  "objet": "Mineurs, design addictif",
+  "resume": "Comptes liés à un tuteur ; défilement infini interdit pour les mineurs.[@from-australia-to-europe-countries-move-to]",
+  "reserve": "Date d’effet divergente selon les sources.",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "lieu": "Québec",
+  "texte": "Loi sur la protection du consommateur",
+  "statut": "vigueur",
+  "date": "validée le 27 avril 1989",
+  "objet": "Publicité et enfants",
+  "resume": "Publicité commerciale interdite aux moins de 13 ans.[@irwin-toy]",
+  "reserve": "",
+  "lien": "/angles-morts/publicite-et-espace-public/"
+ },
+ {
+  "lieu": "Chine",
+  "texte": "Mode Mineur",
+  "statut": "vigueur",
+  "date": "29 avril 2025",
+  "objet": "Mineurs, temps d’écran",
+  "resume": "Verrou sur les appareils, applications et boutiques.[@guidelines-for-the-establishment-of-minors]",
+  "reserve": "",
+  "lien": "/matieres/controle-etatique/"
+ },
+ {
+  "lieu": "Chili",
+  "texte": "Loi 21.383 et arrêt *Girardi*",
+  "statut": "vigueur",
+  "date": "octobre 2021 ; 9 août 2023",
+  "objet": "Neurodonnées",
+  "resume": "Protection constitutionnelle de l’activité cérébrale.[@even-chile-s-neurorights-leave-inferred]",
+  "reserve": "Inférences mal couvertes.",
+  "lien": "/matieres/neurotechnologies/"
+ },
+ {
+  "lieu": "Monde",
+  "texte": "Recommandation de l’UNESCO sur les neurotechnologies",
+  "statut": "souple",
+  "date": "12 novembre 2025",
+  "objet": "Neurodonnées",
+  "resume": "Première norme mondiale, non contraignante.[@ethics-of-neurotechnology-unesco-adopts-the]",
+  "reserve": "",
+  "lien": "/matieres/neurotechnologies/"
+ },
+ {
+  "lieu": "Monde",
+  "texte": "Article 18 du Pacte civil et politique",
+  "statut": "vigueur",
+  "date": "23 mars 1976",
+  "objet": "Liberté de pensée",
+  "resume": "Droit absolu, très peu invoqué.[@shaheed-2021]",
+  "reserve": "",
+  "lien": "/angles-morts/liberte-de-pensee/"
+ },
+ {
+  "lieu": "États-Unis (Californie)",
+  "texte": "SB 243, chatbots compagnons",
+  "statut": "vigueur",
+  "date": "1er janvier 2026",
+  "objet": "IA compagne",
+  "resume": "Protocoles de crise et droit d’agir en justice.[@deaths-linked-to-chatbots]",
+  "reserve": "",
+  "lien": "/matieres/ia-persuasive/"
+ },
+ {
+  "lieu": "États-Unis",
+  "texte": "*New Mexico v. Meta*",
+  "statut": "proces",
+  "date": "24 mars 2026",
+  "objet": "Mineurs",
+  "resume": "375 M$ de pénalités et 567 M$ de fonds.[@social-media-addiction-trial-verdicts-and]",
+  "reserve": "Appel annoncé.",
+  "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "lieu": "États-Unis",
+  "texte": "*K.G.M. v. Meta et al.*",
+  "statut": "proces",
+  "date": "25 mars 2026",
+  "objet": "Design addictif",
+  "resume": "6 M$, partagés entre Meta et YouTube.[@social-media-addiction-trial-verdicts-and]",
+  "reserve": "Appels déposés en juillet 2026.",
+  "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "lieu": "États-Unis",
+  "texte": "Accord de Meta avec plus de 40 États",
+  "statut": "proces",
+  "date": "26 août 2026",
+  "objet": "Mineurs",
+  "resume": "Jusqu’à 17 Md$, sans aveu.[@social-media-addiction-trial-verdicts-and]",
+  "reserve": "",
+  "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "lieu": "États-Unis",
+  "texte": "*Garcia v. Character Technologies*",
+  "statut": "proces",
+  "date": "mai 2025 ; accord janvier 2026",
+  "objet": "IA compagne",
+  "resume": "Le chatbot peut être traité comme un produit.[@character-ai-lawsuits-2026-what-happened]",
+  "reserve": "Pas de jugement au fond.",
+  "lien": "/cas/character-ai/"
+ },
+ {
+  "lieu": "États-Unis (Colorado, Californie, Montana, Connecticut, Vermont)",
+  "texte": "Lois sur les neurodonnées",
+  "statut": "vigueur",
+  "date": "2024-2028",
+  "objet": "Neurodonnées",
+  "resume": "Définitions divergentes d’un État à l’autre.[@defining-neural-data-in-u-s-state-privacy]",
+  "reserve": "Vermont : effet en 2028.",
+  "lien": "/matieres/neurotechnologies/"
+ }
+]

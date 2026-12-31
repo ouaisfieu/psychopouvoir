@@ -1,0 +1,156 @@
+[
+ {
+  "enonce": "« Notre attention est tombée à 8 secondes, moins qu’un poisson rouge. »",
+  "statut": "refute",
+  "texte": "Le chiffre vient d’une diapositive marketing de Microsoft Canada (2015) qui citait un site sans étude. La BBC a remonté la piste en 2017 : rien.[@attention-span-statistics-2026-goldfish]",
+  "nuance": "Les poissons rouges servent justement de modèle en apprentissage, car ils se souviennent pendant des jours.[@attention-span-statistics-2026-90-facts-and]",
+  "lien": "/matieres/attention-et-cognition/"
+ },
+ {
+  "enonce": "« Après une interruption, il faut 23 minutes pour retrouver sa concentration. »",
+  "statut": "trompeur",
+  "texte": "Le chiffre de 23 minutes et 15 secondes désigne le délai avant de **reprendre une tâche**, après en avoir fait environ deux autres. Pas le temps de se reconcentrer.[@average-human-attention-span-the-real]",
+  "nuance": "",
+  "lien": "/matieres/attention-et-cognition/"
+ },
+ {
+  "enonce": "« Le temps passé sur un écran avant d’en changer est tombé à 47 secondes. »",
+  "statut": "etabli",
+  "texte": "C’est mesuré par Gloria Mark et retrouvé par d’autres équipes, au travail sur ordinateur.[@attention-span-statistics-2026-goldfish]",
+  "nuance": "Cela décrit une habitude de bascule, à moitié spontanée, et non une capacité perdue.[@short-form-content-and-attention-span-what]",
+  "lien": "/matieres/attention-et-cognition/"
+ },
+ {
+  "enonce": "« Les réseaux sociaux causent l’épidémie d’anxiété des adolescents. »",
+  "statut": "conteste",
+  "texte": "Des usages problématiques en hausse et des associations négatives existent. Mais l’usage numérique expliquerait au plus 0,4 % de la variation du bien-être dans une grande étude.[@technology-use-explains-at-most-0-4-of]",
+  "nuance": "Les effets varient selon les personnes, les usages et les pays. Le débat scientifique reste ouvert.[@executive-summary-happiness-and-social-media]",
+  "lien": "/matieres/sante-mentale-adolescents/"
+ },
+ {
+  "enonce": "« Cambridge Analytica a fait élire Trump et gagner le Brexit. »",
+  "statut": "refute",
+  "texte": "Aucune preuve convaincante d’un effet décisif. L’autorité britannique décrit des outils courants et des promesses exagérées.[@microtargeting-voters-in-the-2016-u-s]",
+  "nuance": "La collecte illicite des données, elle, est établie.[@cambridge-analytica-and-micro-targeting]",
+  "lien": "/cas/cambridge-analytica/"
+ },
+ {
+  "enonce": "« L’algorithme de YouTube radicalise les gens. »",
+  "statut": "conteste",
+  "texte": "Les études de navigation montrent surtout des publics déjà convaincus. En moyenne, la recommandation tend même à modérer.[@the-youtube-algorithm-isn-t-radicalizing]",
+  "nuance": "Une minorité reste exposée à des contenus extrêmes en profondeur du fil.[@auditing-youtube-s-recommendation-system]",
+  "lien": "/cas/youtube/"
+ },
+ {
+  "enonce": "« Les nudges permettent de piloter les foules. »",
+  "statut": "refute",
+  "texte": "Après correction du biais de publication, aucune preuve d’un effet moyen ne subsiste.[@no-evidence-for-nudging-after-adjusting-for]",
+  "nuance": "Les options par défaut et les obstacles à la sortie, eux, pèsent réellement.[@a-meta-analysis-put-nudges-at-d-0-43]",
+  "lien": "/matieres/sciences-comportementales/"
+ },
+ {
+  "enonce": "« En Chine, chaque citoyen a une note de crédit social. »",
+  "statut": "refute",
+  "texte": "Il n’existe pas de score unique. Le système est fait de registres dispersés, tournés vers les entreprises autant que vers les personnes.[@social-credit-system; @the-social-credit-system-in-china]",
+  "nuance": "Cela n’exclut ni la surveillance ni la répression.",
+  "lien": "/matieres/controle-etatique/"
+ },
+ {
+  "enonce": "« Le neuromarketing a trouvé le bouton d’achat du cerveau. »",
+  "statut": "refute",
+  "texte": "Une même zone du cerveau sert à plusieurs fonctions. En déduire une envie d’acheter est un sophisme connu, l’inférence inverse.[@inferring-mental-states-from-neuroimaging; @criticism-of-neuromarketing-ethical]",
+  "nuance": "",
+  "lien": "/cas/neuromarketing/"
+ },
+ {
+  "enonce": "« Un message subliminal peut vous faire acheter. »",
+  "statut": "refute",
+  "texte": "L’expérience fondatrice de 1957 a été reconnue sans valeur par son auteur.[@vicary-wp]",
+  "nuance": "Il existe de petits effets de laboratoire, brefs et dépendants d’un besoin déjà présent.[@subliminal-sciam]",
+  "lien": "/cas/vicary/"
+ },
+ {
+  "enonce": "« La CIA a su contrôler les esprits. »",
+  "statut": "refute",
+  "texte": "MK-Ultra a duré vingt ans. L’Agence elle-même reconnaissait que ces essais avaient peu de sens scientifique.[@senat-mkultra]",
+  "nuance": "Les expériences sur des personnes non informées, elles, sont prouvées.",
+  "lien": "/cas/mk-ultra/"
+ },
+ {
+  "enonce": "« Une IA persuade mieux qu’un humain parce qu’elle connaît votre profil. »",
+  "statut": "conteste",
+  "texte": "Une IA dotée de données personnelles fait mieux qu’un humain en débat. Mais, depuis un rectificatif de 2026, on ne peut plus affirmer que c’est grâce à la personnalisation.[@author-correction-on-the-conversational]",
+  "nuance": "",
+  "lien": "/matieres/ia-persuasive/"
+ },
+ {
+  "enonce": "« Les “Torches de la liberté” ont fait fumer les Américaines du jour au lendemain. »",
+  "statut": "trompeur",
+  "texte": "La mise en scène est réelle. L’ampleur de son succès est en partie une légende entretenue par Bernays.[@edward-bernays-propaganda-1928-what-it-says]",
+  "nuance": "",
+  "lien": "/cas/bernays/"
+ },
+ {
+  "enonce": "« Le psychopouvoir a remplacé le biopouvoir. »",
+  "statut": "conteste",
+  "texte": "Foucault décrit un pouvoir psychiatrique **avant** d’élaborer la biopolitique. Le Covid-19 a rappelé que le gouvernement des corps n’a pas disparu.[@foucault-and-the-birth-of-psychopolitics]",
+  "nuance": "",
+  "lien": "/concept/foucault-deleuze/"
+ },
+ {
+  "enonce": "« Byung-Chul Han a inventé la psychopolitique. »",
+  "statut": "refute",
+  "texte": "Alexandra Rau publie *Psychopolitik* en 2010, quatre ans avant lui. Peter Sedgwick employait le mot en 1982.[@psychopolitik-macht-subjekt-und-arbeit-in; @peter-sedgwick-psycho-politics-laing]",
+  "nuance": "",
+  "lien": "/concept/genealogie/"
+ },
+ {
+  "enonce": "« TikTok a été condamné pour avoir rendu des enfants malades. »",
+  "statut": "trompeur",
+  "texte": "La Commission sanctionne une conception addictive et l’insuffisance de l’évaluation et de la réduction des risques. Elle ne juge pas un dommage médical individuel.[@commission-fines-tiktok-1-91-billion-for]",
+  "nuance": "",
+  "lien": "/cas/tiktok/"
+ },
+ {
+  "enonce": "« Interdire les réseaux aux moins de 16 ans, ça marche. »",
+  "statut": "conteste",
+  "texte": "En Australie, l’usage réel des 10-15 ans est passé de 85,9 % à 81,5 %. La part des parents qui ignorent ce que fait leur enfant a augmenté.[@81-5-of-australian-kids-still-use-social]",
+  "nuance": "L’évaluation officielle, sur deux ans, n’est pas terminée.[@bruxelles-autorise-la-france-a-interdire]",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "enonce": "« Nous devenons moins intelligents à cause des écrans. »",
+  "statut": "conteste",
+  "texte": "Certains scores baissent, d’autres montent. Les causes sont environnementales, mais la responsabilité des écrans n’est pas démontrée.[@flynn-effect-and-its-reversal-are-both; @social-media-use-and-the-reverse-flynn]",
+  "nuance": "",
+  "lien": "/matieres/attention-et-cognition/"
+ },
+ {
+  "enonce": "« Deux semaines sans internet mobile rajeunissent le cerveau de dix ans. »",
+  "statut": "trompeur",
+  "texte": "L’essai existe et l’effet sur l’attention est réel mais modeste (d = 0,24). Les « dix ans » sont une comparaison avec le déclin moyen lié à l’âge.[@castelo-2025]",
+  "nuance": "Un quart seulement des participants a respecté la consigne.[@castelo-2025]",
+  "lien": "/matieres/attention-et-cognition/"
+ },
+ {
+  "enonce": "« La publicité ciblée est d’une précision redoutable. »",
+  "statut": "trompeur",
+  "texte": "Moins de la moitié des dépenses programmatiques suivies aux États-Unis atteignent des impressions de qualité.[@programmatic-advertising-statistics-2026]",
+  "nuance": "La fuite de données est massive, l’efficacité beaucoup moins.",
+  "lien": "/matieres/encheres-et-donnees/"
+ },
+ {
+  "enonce": "« Si vous êtes accro, c’est une question de volonté. »",
+  "statut": "trompeur",
+  "texte": "Les messages de responsabilité individuelle détournent souvent de solutions collectives plus efficaces.[@the-i-frame-and-the-s-frame-how-focusing-on]",
+  "nuance": "Un réglage par défaut fait plus qu’une bonne résolution.",
+  "lien": "/matieres/soin-et-communs/"
+ },
+ {
+  "enonce": "« On ne peut pas interdire la publicité. »",
+  "statut": "refute",
+  "texte": "Le Québec l’interdit aux moins de 13 ans, avec l’accord de la Cour suprême. São Paulo et Amsterdam l’ont retirée de leurs rues, en tout ou en partie.[@irwin-toy; @cidade-limpa; @euronews-pub]",
+  "nuance": "",
+  "lien": "/angles-morts/publicite-et-espace-public/"
+ }
+]

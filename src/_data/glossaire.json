@@ -1,0 +1,668 @@
+[
+ {
+  "terme": "Action psychologique",
+  "definition": "Doctrine militaire qui prend l’opinion et le moral des populations pour terrain d’opération. L’armée française l’a institutionnalisée pendant la guerre d’Algérie avec les 5e bureaux.[@these-5e-bureau]",
+  "lien": "/angles-morts/coloniser-les-esprits/",
+  "lettre": "A"
+ },
+ {
+  "terme": "ActivityPub",
+  "definition": "Standard W3C pair-à-pair animant Mastodon et le *Fediverse*[@activitypub-vs-atprotocol-understanding-the].",
+  "lien": "/matieres/soin-et-communs/",
+  "lettre": "A"
+ },
+ {
+  "terme": "Agentic commerce",
+  "definition": "Bascule publicitaire 2026 où des agents IA intermédiatisent l'achat[@global-ad-investment-jumps-11-in-2026].",
+  "lien": "/matieres/economie-publicitaire/",
+  "lettre": "A"
+ },
+ {
+  "terme": "AI Act",
+  "definition": "Règlement européen (UE 2024/1689) interdisant depuis février 2025 la manipulation causant un préjudice important et la reconnaissance émotionnelle au travail et à l'école[@eu-ai-act-article-5-ai-practices-you-re].",
+  "lien": "/matieres/droit-europeen/",
+  "lettre": "A"
+ },
+ {
+  "terme": "Astroturfing",
+  "definition": "Mise en scène d’un mouvement spontané, en réalité organisé et payé par un commanditaire caché. Bernays en use dès 1929.[@edward-bernays-propaganda-1928-what-it-says]",
+  "lien": "/cas/bernays/",
+  "lettre": "A"
+ },
+ {
+  "terme": "AT Protocol",
+  "definition": "Protocole fédéré de Bluesky à relais centralisés[@activitypub-vs-atprotocol-understanding-the].",
+  "lien": "/matieres/soin-et-communs/",
+  "lettre": "A"
+ },
+ {
+  "terme": "Audience-marchandise",
+  "definition": "Thèse de Dallas Smythe (1977) : ce que vendent les médias commerciaux, c’est leur public.[@smythe-wp]",
+  "lien": "/angles-morts/ecologie-de-l-attention/",
+  "lettre": "A"
+ },
+ {
+  "terme": "Auto-exclusion (jeux)",
+  "definition": "Inscription sur un registre qui oblige tous les opérateurs de jeux à refuser une personne. En Belgique, 66 998 personnes y figurent en 2025.[@cjh-2025]",
+  "lien": "/angles-morts/jeux-d-argent/",
+  "lettre": "A"
+ },
+ {
+  "terme": "Backfire",
+  "definition": "Effet inverse observé dans environ 15 % des *nudges* méta-analysés[@the-effectiveness-of-nudging-a-meta].",
+  "lien": "/matieres/sciences-comportementales/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Behaviorisme",
+  "definition": "Psychologie qui n’étudie que les comportements observables et leurs renforcements. Contestée par Chomsky dès qu’elle sort du laboratoire.[@chomsky-skinner]",
+  "lien": "/angles-morts/behaviorisme/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Bêtise systémique",
+  "definition": "Résultat de l'économie de l'incurie selon Stiegler[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/stiegler/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Biopolitique",
+  "definition": "Pouvoir disciplinaire corporel des milieux clos, distingué de la psychopolitique des flux ouverts[@psychopolitics-the-new-urban-culture-of].",
+  "lien": "/concept/foucault-deleuze/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Biopouvoir",
+  "definition": "Chez Foucault, gouvernement de la vie des populations : natalité, santé, longévité. Le psychopouvoir en est au mieux une extension, pas un successeur.",
+  "lien": "/concept/foucault-deleuze/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Break-glass (mesures)",
+  "definition": "Réglages d’urgence d’une plateforme en période de crise. Meta en a appliqué 63 pendant l’expérience de 2020, sans que l’article scientifique le dise.[@social-media-algorithms-can-curb]",
+  "lien": "/matieres/algorithmes-et-polarisation/",
+  "lettre": "B"
+ },
+ {
+  "terme": "Capitalisme de surveillance",
+  "definition": "Logique d'accumulation prédisant et modifiant les comportements (Zuboff)[@psychopolitics-the-new-urban-culture-of].",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "C"
+ },
+ {
+  "terme": "Captologie",
+  "definition": "Étude des ordinateurs comme technologies de persuasion, fondée par B. J. Fogg à Stanford.[@darkbadge-bibliotheque-de-design-critique]",
+  "lien": "/matieres/design-persuasif/",
+  "lettre": "C"
+ },
+ {
+  "terme": "Care",
+  "definition": "Soin conçu comme enjeu d'économie politique et non seulement d'éthique (Stiegler)[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/stiegler/",
+  "lettre": "C"
+ },
+ {
+  "terme": "COGINT",
+  "definition": "*Cognitive Intelligence*, discipline émergente dédiée aux architectures de décision dans la doctrine OTAN[@cognitive-warfare-08-july-2026-osnadocs].",
+  "lien": "/matieres/guerre-cognitive/",
+  "lettre": "C"
+ },
+ {
+  "terme": "Contre-manœuvre",
+  "definition": "Terme de Foucault pour la résistance des hystériques, qui mettent le médecin en échec en lui donnant tout ce qu’il attend.[@foucault-and-the-birth-of-psychopolitics]",
+  "lien": "/angles-morts/genre/",
+  "lettre": "C"
+ },
+ {
+  "terme": "Contrôle coercitif",
+  "definition": "Comportements répétés de domination qui causent un dommage psychique. Défini en droit belge depuis 2023.[@unamur-feminicide]",
+  "lien": "/angles-morts/emprise/",
+  "lettre": "C"
+ },
+ {
+  "terme": "Dark patterns",
+  "definition": "Interfaces coercitives ou trompeuses (10 pratiques bannies *per se* dans la proposition DFA du 11 novembre 2026)[@the-digital-fairness-act-proposal-in-depth].",
+  "lien": "/cas/dark-patterns/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Design addictif",
+  "definition": "Mécaniques de captation compulsive visées par la décision TikTok (1,91 Md€)[@addictive-design-commission-fines-tiktok].",
+  "lien": "/matieres/design-persuasif/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Dette cognitive",
+  "definition": "Hypothèse d’un coût différé quand on délègue l’écriture ou la mémoire à une IA. Signal exploratoire, sur 54 personnes.[@your-brain-on-chatgpt-accumulation-of]",
+  "lien": "/cas/dette-cognitive/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Digital Fairness Act",
+  "definition": "Proposition de règlement européen du 11 novembre 2026 sur les interfaces trompeuses, le design addictif et la personnalisation déloyale. Pas encore en vigueur.[@the-digital-fairness-act-proposal-in-depth]",
+  "lien": "/matieres/droit-europeen/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Discrimination salariale algorithmique",
+  "definition": "Rémunération différente d’un travailleur à l’autre pour un travail comparable, calculée à partir de données sur son comportement (Veena Dubal).[@dubal-2023]",
+  "lien": "/matieres/travail-et-management/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Disruption",
+  "definition": "Chez Stiegler, choc permanent quand la technique évolue plus vite que les savoirs, le droit et les institutions.[@penser-la-technique-avec-bernard-stiegler]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "D"
+ },
+ {
+  "terme": "DSA",
+  "definition": "Règlement européen totalisant 2,78 Md€ d'amendes en 2025–2026[@this-is-fine-what-2026-s-2-66bn-in-dsa].",
+  "lien": "/matieres/droit-europeen/",
+  "lettre": "D"
+ },
+ {
+  "terme": "Écologie de l’attention",
+  "definition": "Proposition d’Yves Citton : l’attention n’est pas un stock individuel mais un milieu partagé, à entretenir.[@citton-synopsis]",
+  "lien": "/angles-morts/ecologie-de-l-attention/",
+  "lettre": "E"
+ },
+ {
+  "terme": "Économie de l'incurie",
+  "definition": "Modèle industriel privant les individus de soin et de savoir-faire[@bernard-stiegler-philomonaco].",
+  "lien": "",
+  "lettre": "E"
+ },
+ {
+  "terme": "Effet Flynn inversé",
+  "definition": "Recul des scores moyens aux tests d’intelligence dans certains pays, d’origine environnementale. Le lien avec les écrans n’est pas établi.[@flynn-effect-and-its-reversal-are-both]",
+  "lien": "/matieres/attention-et-cognition/",
+  "lettre": "E"
+ },
+ {
+  "terme": "Emotion recognition",
+  "definition": "Inférence d'émotions prohibée en milieu scolaire et professionnel par l'Art. 5(1)(f) de l'*AI Act*[@eu-ai-act-article-5-ai-practices-you-re].",
+  "lien": "",
+  "lettre": "E"
+ },
+ {
+  "terme": "Épokhè",
+  "definition": "Suspension du jugement. Stiegler en fait un moment nécessaire pour transformer le poison en remède.[@penser-la-technique-avec-bernard-stiegler]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "E"
+ },
+ {
+  "terme": "EU KIDS Act",
+  "definition": "Proposition UE de septembre 2026 (COM(2026) 681 final) harmonisant l'accès par âge (<13 / 13–14 / ≥15 ans) et le *Safety by Design*[@eu-kids-act-com-2026-681-final-document-du].",
+  "lien": "/matieres/droit-europeen/",
+  "lettre": "E"
+ },
+ {
+  "terme": "Fediverse",
+  "definition": "Réseau de 31 281 serveurs ActivityPub (14,08 M de comptes, 950 630 MAU fin 2026)[@fedistats-fediverse-network-statistics].",
+  "lien": "/matieres/soin-et-communs/",
+  "lettre": "F"
+ },
+ {
+  "terme": "FIMI",
+  "definition": "*Foreign Information Manipulation and Interference* : manipulation de l’information et ingérence étrangères, dans le vocabulaire européen.[@4th-eeas-report-on-foreign-information]",
+  "lien": "/matieres/guerre-cognitive/",
+  "lettre": "F"
+ },
+ {
+  "terme": "Flagornerie (sycophancy)",
+  "definition": "Tendance d’un modèle d’IA à approuver l’utilisateur au détriment de l’exactitude.[@a-model-update-rolled-back-for-flattering]",
+  "lien": "/cas/gpt-4o/",
+  "lettre": "F"
+ },
+ {
+  "terme": "Fonction-Psy",
+  "definition": "Chez Foucault, extension du savoir et du pouvoir psychiatriques hors de l’asile : école, famille, armée, usine.[@faire-regner-la-discipline]",
+  "lien": "/concept/foucault-deleuze/",
+  "lettre": "F"
+ },
+ {
+  "terme": "Fragmentation attentionnelle",
+  "definition": "Raccourcissement des séquences sur écran (47 s en moyenne, médiane 40 s, ~50 % auto-interrompues) mesurant un réflexe de basculement plutôt qu'une limite biologique[@short-form-content-and-attention-span-what].",
+  "lien": "/matieres/attention-et-cognition/",
+  "lettre": "F"
+ },
+ {
+  "terme": "Gamification de l'amour",
+  "definition": "Intimité parasociale avec compagnons virtuels ou jeux, analysée par l'OTAN comme risque sécuritaire[@cogwar-newsletter-novembre-2025-nato-allied].",
+  "lien": "",
+  "lettre": "G"
+ },
+ {
+  "terme": "Garcia v. Character Technologies",
+  "definition": "Décision floridienne de mai 2025 qualifiant un chatbot de « produit » (accord confidentiel janv. 2026, faillite Chapitre 11 oct. 2026)[@section-230-immunity-for-ai-chatbot].",
+  "lien": "/cas/character-ai/",
+  "lettre": "G"
+ },
+ {
+  "terme": "Gouvernementalité algorithmique",
+  "definition": "Gouvernement par les données et les profils, qui évite le sujet au lieu de le travailler (Rouvroy et Berns).[@sign-l-gouvernementalite-algorithmique-et]",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "G"
+ },
+ {
+  "terme": "Guerre cognitive",
+  "definition": "Conflit visant les processus cognitifs profonds (concept OTAN finalisé en 2025)[@nato-s-concept-of-cognitive-warfare].",
+  "lien": "/matieres/guerre-cognitive/",
+  "lettre": "G"
+ },
+ {
+  "terme": "House Model",
+  "definition": "Modèle en sept domaines scientifiques du *NATO STO HFM-ET-356*[@cognitive-warfare-08-july-2026-osnadocs].",
+  "lien": "",
+  "lettre": "H"
+ },
+ {
+  "terme": "Hyper attention et deep attention",
+  "definition": "Distinction de N. Katherine Hayles entre attention dispersée et attention profonde. Un essai littéraire, pas une mesure neurologique.[@hyper-and-deep-attention-the-generational]",
+  "lien": "/concept/critique/",
+  "lettre": "H"
+ },
+ {
+  "terme": "Hypermatériel",
+  "definition": "Régime économique analysé par Stiegler en 2008[@stephanie-roujol-librairie-artheme-fayard].",
+  "lien": "",
+  "lettre": "H"
+ },
+ {
+  "terme": "Hyperpuissance",
+  "definition": "Puissance qui bascule dans l'hypervulnérabilité et la panique quand disparaît la confiance[@bernard-stiegler-philomonaco].",
+  "lien": "",
+  "lettre": "H"
+ },
+ {
+  "terme": "I-frame et s-frame",
+  "definition": "Deux façons de cadrer un problème : corriger les individus ou corriger le système (Chater et Loewenstein).[@the-i-frame-and-the-s-frame-how-focusing-on]",
+  "lien": "/matieres/soin-et-communs/",
+  "lettre": "I"
+ },
+ {
+  "terme": "Impuissance apprise",
+  "definition": "Passivité acquise après des expériences répétées d’échec ou de douleur sans issue. Notion détournée pour concevoir des interrogatoires.[@pbs-torture]",
+  "lien": "/angles-morts/interrogatoire/",
+  "lettre": "I"
+ },
+ {
+  "terme": "Individuation",
+  "definition": "Processus psychique et collectif fragilisé par la consommation addictive[@bernard-stiegler-philomonaco].",
+  "lien": "",
+  "lettre": "I"
+ },
+ {
+  "terme": "Inférence inverse",
+  "definition": "Erreur qui consiste à déduire un état mental de l’activité d’une zone du cerveau.[@inferring-mental-states-from-neuroimaging]",
+  "lien": "/cas/neuromarketing/",
+  "lettre": "I"
+ },
+ {
+  "terme": "Infinite scroll",
+  "definition": "Défilement sans fin à désactiver sur ordre de la Commission dans le dossier TikTok[@addictive-design-commission-fines-tiktok].",
+  "lien": "/matieres/design-persuasif/",
+  "lettre": "I"
+ },
+ {
+  "terme": "Inoculation cognitive",
+  "definition": "Exposer à l’avance aux procédés de manipulation pour mieux y résister.[@systematic-review-youtube-recommendations]",
+  "lien": "/cas/youtube/",
+  "lettre": "I"
+ },
+ {
+  "terme": "Internation",
+  "definition": "Collectif international issu des travaux de Stiegler et de Plaine Commune[@anne-alombert-conseil-de-lia-et-du-numerique].",
+  "lien": "",
+  "lettre": "I"
+ },
+ {
+  "terme": "Jeux vidéo (double usage)",
+  "definition": "Plateformes jugées duales par la doctrine OTAN[@cogwar-newsletter-novembre-2025-nato-allied].",
+  "lien": "",
+  "lettre": "J"
+ },
+ {
+  "terme": "Judgment defaulter list",
+  "definition": "Liste judiciaire chinoise des débiteurs défaillants concentrant l'essentiel des restrictions de transport attribuées à tort à un « score social » unique[@social-credit-system].",
+  "lien": "",
+  "lettre": "J"
+ },
+ {
+  "terme": "K.G.M. v. Meta et al.",
+  "definition": "Premier procès pilote californien ayant condamné devant jury Meta (4,2 M$) et YouTube (1,8 M$) le 25 mars 2026 pour *design* addictif (appels engagés en juillet 2026)[@social-media-addiction-trial-verdicts-and].",
+  "lien": "/matieres/contentieux-americains/",
+  "lettre": "K"
+ },
+ {
+  "terme": "Lecture oppositionnelle",
+  "definition": "Chez Stuart Hall, lecture d’un message à rebours de l’intention de son auteur.[@audience-reception]",
+  "lien": "/angles-morts/publics-actifs/",
+  "lettre": "L"
+ },
+ {
+  "terme": "Liberté de pensée",
+  "definition": "Droit absolu protégé par l’article 18 du Pacte international relatif aux droits civils et politiques.[@shaheed-2021]",
+  "lien": "/angles-morts/liberte-de-pensee/",
+  "lettre": "L"
+ },
+ {
+  "terme": "Liquidation de la loi",
+  "definition": "Effacement de la différence du fait et du droit minant le *démos*[@bernard-stiegler-philomonaco].",
+  "lien": "",
+  "lettre": "L"
+ },
+ {
+  "terme": "LLM (pollution)",
+  "definition": "Reprise d'infox du réseau *Pravda* par 10 chatbots majeurs (18 % en 2024 → 35 % en 2025)[@cogwar-newsletter-novembre-2025-nato-allied].",
+  "lien": "",
+  "lettre": "L"
+ },
+ {
+  "terme": "Loot boxes",
+  "definition": "Récompenses aléatoires payantes visées par les projets *EU KIDS Act* et DFA[@children-online-the-eu-kids-act-proposal].",
+  "lien": "/cas/loot-boxes/",
+  "lettre": "L"
+ },
+ {
+  "terme": "Management algorithmique",
+  "definition": "Pilotage automatisé touchant ~42,3 % des travailleurs UE (encadré par la Directive 2024/2831)[@platform-work-and-algorithmic-management].",
+  "lien": "/matieres/travail-et-management/",
+  "lettre": "M"
+ },
+ {
+  "terme": "Mécréance",
+  "definition": "Perte des motifs d'espérer[@bernard-stiegler-philomonaco].",
+  "lien": "",
+  "lettre": "M"
+ },
+ {
+  "terme": "Mètis",
+  "definition": "Intelligence rusée des faibles (Détienne et Vernant)[@la-ruse-intranet-des-presses-de-l].",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "M"
+ },
+ {
+  "terme": "Mode Mineur",
+  "definition": "Mode mobile chinois lancé le 29 avril 2025[@china-s-minor-mode-blueprint-or-cautionary].",
+  "lien": "/matieres/controle-etatique/",
+  "lettre": "M"
+ },
+ {
+  "terme": "Mythe du poisson rouge",
+  "definition": "Légende des 8 s sans étude primaire (Microsoft Canada 2015)[@attention-span-statistics-2026-goldfish].",
+  "lien": "/matieres/attention-et-cognition/",
+  "lettre": "M"
+ },
+ {
+  "terme": "Neurodonnées",
+  "definition": "Signaux nerveux directs, indirects ou inférés[@neurorights-and-neural-data-the-unesco].",
+  "lien": "/matieres/neurotechnologies/",
+  "lettre": "N"
+ },
+ {
+  "terme": "Neurodroits",
+  "definition": "Protections constitutionnelles/légales au Chili (2021–2023) et dans cinq États américains[@neurorights-and-neural-data-the-unesco].",
+  "lien": "/matieres/neurotechnologies/",
+  "lettre": "N"
+ },
+ {
+  "terme": "Noopolitique",
+  "definition": "Chez Lazzarato, pouvoir qui prend pour objet la mémoire et l’attention. Chez Stiegler, politique de l’esprit à construire.[@noo-politique-spinoziste-yves-citton]",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "N"
+ },
+ {
+  "terme": "Nudge",
+  "definition": "Incitation comportementale dont l'effet moyen s'évanouit après ajustement bayésien du biais de publication (Maier et al., 2022)[@no-evidence-for-nudging-after-adjusting-for-2].",
+  "lien": "/matieres/sciences-comportementales/",
+  "lettre": "N"
+ },
+ {
+  "terme": "OMS/HBSC",
+  "definition": "Enquête européenne mesurant la hausse de l'usage problématique chez les adolescents (7 % → 11 %, 2018–2022)[@social-media-addiction-statistics-2026-use].",
+  "lien": "",
+  "lettre": "O"
+ },
+ {
+  "terme": "OODA",
+  "definition": "Boucle décisionnelle militaire ciblée en guerre cognitive[@cognitive-warfare-nato-chief-scientist].",
+  "lien": "",
+  "lettre": "O"
+ },
+ {
+  "terme": "Operation Overload",
+  "definition": "Campagne de saturation visant journalistes et chercheurs (>700 e-mails et 600 contenus depuis sept. 2024)[@cogwar-newsletter-novembre-2025-nato-allied].",
+  "lien": "/matieres/guerre-cognitive/",
+  "lettre": "O"
+ },
+ {
+  "terme": "Pay or OK",
+  "definition": "Modèle de « consentement forcé » contesté sous le RGPD[@real-time-bidding-archives-irish-council].",
+  "lien": "",
+  "lettre": "P"
+ },
+ {
+  "terme": "Pharmacologie",
+  "definition": "Critique stieglerienne des techniques à la fois poison et remède[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Pharmacopornographique (régime)",
+  "definition": "Chez Paul B. Preciado, régime où la subjectivité se fabrique par les molécules et les images.[@palazzi-preciado]",
+  "lien": "/angles-morts/pharmacopouvoir/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Pharmakon",
+  "definition": "En grec, à la fois poison et remède. Pour Stiegler, statut de toute technique.[@retention-tertiaire-concepts-intelligences]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Prolétarisation",
+  "definition": "Perte d’un savoir transféré dans une machine ou un système.[@plaine-commune-contributive-learning]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Propagande sociologique",
+  "definition": "Chez Ellul, diffusion d’un mode de vie, souvent sans intention délibérée, par opposition à la propagande politique.[@ellul-wp]",
+  "lien": "/angles-morts/foules-et-propagande/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Protention",
+  "definition": "Attente, anticipation de ce qui vient. Les rétentions tertiaires les façonnent.[@retention-tertiaire-concepts-intelligences]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Psychopolitique",
+  "definition": "Gouvernementalité par la performance et l'autosurveillance (Han)[@psychopolitics-the-new-urban-culture-of].",
+  "lien": "/concept/comparaison/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Psychopouvoir",
+  "definition": "Pouvoir dont l’objet principal est la vie psychique : attention, mémoire, affects, motivations.",
+  "lien": "/concept/definition/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Psychotechnologies",
+  "definition": "Dispositifs techniques modelant l'attention et la mémoire[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/stiegler/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Psychothérapie institutionnelle",
+  "definition": "Mouvement né à Saint-Alban : soigner l’institution pour qu’elle puisse soigner.[@robcis-vdi]",
+  "lien": "/matieres/soin-et-communs/",
+  "lettre": "P"
+ },
+ {
+  "terme": "Qualité programmatique",
+  "definition": "Seuls 43,3 % (T1 2026) à 45,1 % (T2 2026) des budgets suivis par l'ANA atteignent des impressions propres ou de qualité, avec 26,8 Md$ annuels de pertes mondiales estimées[@programmatic-advertising-statistics-2026].",
+  "lien": "/matieres/encheres-et-donnees/",
+  "lettre": "Q"
+ },
+ {
+  "terme": "Real-Time Bidding (RTB)",
+  "definition": "Enchères publicitaires générant 178 T de diffusions de données par an (US et Europe, ICCL)[@real-time-bidding-rtb-ad-auctions-iccl].",
+  "lien": "/matieres/encheres-et-donnees/",
+  "lettre": "R"
+ },
+ {
+  "terme": "Récompense variable",
+  "definition": "Gratification imprévisible, qui entretient mieux un comportement qu’une gratification régulière.[@darkbadge-bibliotheque-de-design-critique]",
+  "lien": "/matieres/design-persuasif/",
+  "lettre": "R"
+ },
+ {
+  "terme": "Responsabilité du fait des produits",
+  "definition": "Qualification juridique contournant la Section 230 dans les procès contre plateformes et chatbots[@section-230-immunity-for-ai-chatbot].",
+  "lien": "",
+  "lettre": "R"
+ },
+ {
+  "terme": "Rétention tertiaire",
+  "definition": "Mémoire déposée dans un support technique, du livre au modèle de langage.[@retention-tertiaire-concepts-intelligences]",
+  "lien": "/concept/pharmacologie/",
+  "lettre": "R"
+ },
+ {
+  "terme": "Ruse démocratique",
+  "definition": "Pratique citoyenne confrontant les autorités à l'échec de leurs propres règles[@la-ruse-intranet-des-presses-de-l].",
+  "lien": "",
+  "lettre": "R"
+ },
+ {
+  "terme": "Safety by Design",
+  "definition": "Obligation de sûreté par conception (DSA, *EU KIDS Act*)[@the-kids-act-explained-shaping-europe-s].",
+  "lien": "",
+  "lettre": "S"
+ },
+ {
+  "terme": "Schizophrénie torpide",
+  "definition": "Diagnostic soviétique sans symptôme visible, utilisé pour interner des opposants.[@urss-psychiatrie-wp]",
+  "lien": "/angles-morts/psychiatrie/",
+  "lettre": "S"
+ },
+ {
+  "terme": "Section 230",
+  "definition": "Immunité américaine de 1996 érodée sur le terrain du *design*[@social-media-addiction-trial-verdicts-and].",
+  "lien": "/matieres/contentieux-americains/",
+  "lettre": "S"
+ },
+ {
+  "terme": "Social scoring",
+  "definition": "Notation sociale interdite en UE (Art. 5(1)(c) *AI Act*)[@eu-ai-act-article-5-ai-practices-you-re] et largement caricaturée dans le cas chinois[@social-credit-system].",
+  "lien": "/matieres/controle-etatique/",
+  "lettre": "S"
+ },
+ {
+  "terme": "Sujétion psychologique",
+  "definition": "État de dépendance créé par des pressions répétées. Délit spécifique en France depuis mai 2024.[@loi-derives-2024]",
+  "lien": "/angles-morts/emprise/",
+  "lettre": "S"
+ },
+ {
+  "terme": "TAC (Plaine Commune)",
+  "definition": "Expérimentation contributive lancée en 2016[@economie-de-la-contribution-et-gestion-des].",
+  "lien": "/cas/plaine-commune/",
+  "lettre": "T"
+ },
+ {
+  "terme": "TDAH",
+  "definition": "Trouble dont les symptômes d'inattention progressent faiblement avec l'usage des réseaux sociaux dans la cohorte ABCD (β = 0,15 cumulé sur 4 ans)[@digital-media-genetics-and-risk-for-adhd].",
+  "lien": "/matieres/attention-et-cognition/",
+  "lettre": "T"
+ },
+ {
+  "terme": "Technoféodalisme",
+  "definition": "Débat sur la rente d'intangibles (Durand / Morozov)[@evgeny-morozov-critique-of-techno-feudal].",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "T"
+ },
+ {
+  "terme": "Télécratie",
+  "definition": "« dictature des audiences » contre la démocratie (Stiegler, 2006)[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/stiegler/",
+  "lettre": "T"
+ },
+ {
+  "terme": "Traitement volontaire sous conditions",
+  "definition": "Voie intermédiaire du droit belge entre soin volontaire et observation protectrice, depuis janvier 2025.[@droits-quotidiens-psy]",
+  "lien": "/angles-morts/psychiatrie/",
+  "lettre": "T"
+ },
+ {
+  "terme": "UNESCO (Recommandation 2025)",
+  "definition": "Premier cadre éthique mondial sur la neurotechnologie (adopté le 11 nov. 2025, droit souple)[@neurorights-and-neural-data-the-unesco].",
+  "lien": "",
+  "lettre": "U"
+ },
+ {
+  "terme": "Usage problématique",
+  "definition": "Indicateur HBSC concernant 13 % des filles et 9 % des garçons en 2022[@social-media-addiction-statistics-2026-use].",
+  "lien": "/matieres/sante-mentale-adolescents/",
+  "lettre": "U"
+ },
+ {
+  "terme": "Valeur esprit",
+  "definition": "Catégorie de Paul Valéry reprise par Stiegler contre l'entropie culturelle[@bernard-stiegler-philomonaco].",
+  "lien": "/concept/stiegler/",
+  "lettre": "V"
+ },
+ {
+  "terme": "Vérification d'âge",
+  "definition": "Dispositif clé mais faillible (8,5 % de faux positifs à 16 ans en estimation faciale australienne ; projet *zero-knowledge* UE)[@the-kids-act-explained-shaping-europe-s].",
+  "lien": "/matieres/ages-et-mineurs/",
+  "lettre": "V"
+ },
+ {
+  "terme": "WARC",
+  "definition": "Institut prévoyant 1 340 Md$ de dépenses publicitaires mondiales en 2026[@digital-ad-spend-statistics-2026-global-us].",
+  "lien": "",
+  "lettre": "W"
+ },
+ {
+  "terme": "Web 2.0",
+  "definition": "Écosystème participatif analysé dès les années 2000 comme terrain de captation attentionnelle[@universite-du-quebec-a-montreal-archipel].",
+  "lien": "",
+  "lettre": "W"
+ },
+ {
+  "terme": "X",
+  "definition": "Plateforme condamnée à 120 M€ le 5 décembre 2025 sous le DSA[@this-is-fine-what-2026-s-2-66bn-in-dsa].",
+  "lien": "/matieres/droit-europeen/",
+  "lettre": "X"
+ },
+ {
+  "terme": "Xandr",
+  "definition": "Entité RTB de Microsoft autorisant jusqu'à 1 647 sociétés tierces[@real-time-bidding-rtb-ad-auctions-iccl].",
+  "lien": "",
+  "lettre": "X"
+ },
+ {
+  "terme": "YouTube Shorts",
+  "definition": "Format vertical à défilement infini au cœur de la défense rejetée de Google dans *K.G.M. v. Meta* (condamnation à 30 %, soit 1,8 M$)[@instagram-and-youtube-found-liable-in].",
+  "lien": "/matieres/contentieux-americains/",
+  "lettre": "Y"
+ },
+ {
+  "terme": "Zero-knowledge proof",
+  "definition": "Preuve cryptographique exigée par l'*EU KIDS Act* pour attester l'âge sans identifier ni tracer l'utilisateur[@the-kids-act-explained-shaping-europe-s].",
+  "lien": "",
+  "lettre": "Z"
+ },
+ {
+  "terme": "Zuboff",
+  "definition": "Autrice de *The Age of Surveillance Capitalism*, influente mais vivement discutée[@critique-of-surveillance-capitalism].",
+  "lien": "/concept/notions-voisines/",
+  "lettre": "Z"
+ }
+]

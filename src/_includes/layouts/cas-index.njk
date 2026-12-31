@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+---
+{% import "macros.njk" as m %}
+<article class="page page-section">
+  <header class="page-tete">
+    <h1>{{ title | typo }}</h1>
+    <p class="chapo">{{ chapo | typo }}</p>
+  </header>
+  <form class="filtres" data-filtre="#liste-cas" hidden>
+    <label>Chercher <input type="search" name="q"></label>
+    <label>Domaine <select name="categorie"><option value="">Tous</option>{% for c in collections.cas | distincts("categorie") | sort %}<option>{{ c }}</option>{% endfor %}</select></label>
+    <label>Preuve de l’effet <select name="preuve"><option value="">Toutes</option>{% for cle, p in site.preuves %}<option value="{{ cle }}">{{ p.nom }}</option>{% endfor %}</select></label>
+    <output></output>
+  </form>
+  <ol class="entrees entrees-cas" id="liste-cas">
+    {%- for p in collections.cas %}
+    <li data-categorie="{{ p.data.categorie }}" data-preuve="{{ p.data.preuve }}"><a href="{{ p.url }}"><p class="cas-tete"><span>{{ p.data.periode | typo }}</span><span>{{ p.data.categorie }}</span>{{ m.badge(site.preuves, p.data.preuve) }}</p><h2>{{ p.data.title | mdi | safe }}</h2><p>{{ p.data.chapo | sansMd | typo }}</p></a></li>
+    {%- endfor %}
+  </ol>
+  <section class="comparatif">
+    <h2 id="tableau-comparatif">Tableau comparatif</h2>
+    <div class="tableau" tabindex="0" role="region" aria-labelledby="tableau-comparatif"><table>
+      <thead><tr><th scope="col">Cas</th><th scope="col">Acteur</th><th scope="col">Mécanisme</th><th scope="col">Cible</th><th scope="col">Modèle</th><th scope="col">Effet</th><th scope="col">Preuve</th></tr></thead>
+      <tbody>{% for p in collections.cas %}<tr><th scope="row"><a href="{{ p.url }}">{{ p.data.nav | typo }}</a><br><small>{{ p.data.periode | typo }}</small></th><td>{{ p.data.acteur | typo }}</td><td>{{ p.data.mecanisme | typo }}</td><td>{{ p.data.cible | typo }}</td><td>{{ p.data.modele | typo }}</td><td>{{ p.data.effet | typo }}</td><td>{{ m.badge(site.preuves, p.data.preuve) }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+  {% include "fin.njk" %}
+</article>

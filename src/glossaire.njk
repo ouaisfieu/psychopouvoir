@@ -1,0 +1,18 @@
+---
+layout: layouts/page.njk
+title: Glossaire
+nav: Glossaire
+chapo: "Les mots du site, avec leurs sources et la page qui les développe."
+section: ressources
+permalink: /glossaire/
+sansSommaire: true
+voir: [/concept/notions-voisines/, /chronologie/]
+---
+<form class="filtres" data-filtre="#liste-glossaire" hidden><label>Chercher un terme <input type="search" name="q"></label><output></output></form>
+{% set lettres = glossaire | groupes("lettre") %}
+<nav class="lettres" aria-label="Lettres">{% for g in lettres %}<a href="#lettre-{{ g.nom }}">{{ g.nom }}</a> {% endfor %}</nav>
+<div id="liste-glossaire">
+{% for g in lettres %}<section data-groupe><h2 id="lettre-{{ g.nom }}">{{ g.nom }}</h2>
+<dl class="glossaire">{% for t in g.elements %}<div data-item id="{{ t.terme | sansMd | slug }}"><dt>{{ t.terme | mdi | safe }}</dt> <dd>{{ t.definition | mdi | safe }}{% if t.lien %} <a class="suite" href="{{ t.lien }}">{{ (collections.all | trouver(t.lien)).data.nav | typo }}</a>{% endif %}</dd></div>{% endfor %}</dl></section>
+{% endfor %}
+</div>

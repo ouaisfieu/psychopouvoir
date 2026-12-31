@@ -1,0 +1,11 @@
+{% set liste = page | sourcesDe %}
+{% if liste.length %}
+<section class="sources" aria-labelledby="sources-titre" data-pagefind-ignore>
+  <h2 id="sources-titre">Sources <span class="compte">{{ liste.length }}</span></h2>
+  <ol>
+    {%- for s in liste %}
+    <li id="source-{{ loop.index }}"><a class="source-titre" href="{{ s.url }}">{{ s.title | typo }}</a> <span class="source-meta">{{ s.url | domaine }} · {{ site.types[s.type] }}</span> <a class="retour" href="#appel-{{ loop.index }}" aria-label="Revenir à l’appel {{ loop.index }}">↑</a> <a class="retour" href="/bibliographie/#{{ s.cle }}" aria-label="Voir la source {{ loop.index }} dans la bibliographie">§</a></li>
+    {%- endfor %}
+  </ol>
+</section>
+{% endif %}

@@ -1,0 +1,16 @@
+---
+layout: layouts/page.njk
+title: Bibliographie
+nav: Bibliographie
+chapo: "Toutes les sources du site, avec leur type et les pages qui les citent."
+section: ressources
+permalink: /bibliographie/
+sansSommaire: true
+voir: [/lectures/, /methode/]
+---
+{% set liste = sources | alpha %}
+<p>{{ liste.length }} sources. « Consultée » signale une source présente dans la bibliographie des dossiers de départ, mais sans appel direct dans une page. Le type est attribué d’après l’éditeur, comme expliqué dans la <a href="/methode/#lire-les-sources">méthode</a>. Vous pouvez aussi <a href="/donnees/sources.json">télécharger la liste</a>.</p>
+<form class="filtres" data-filtre="#liste-biblio" hidden><label>Chercher un titre ou un site <input type="search" name="q"></label><label>Type <select name="type"><option value="">Tous</option>{% for cle, t in site.types %}<option value="{{ cle }}">{{ t }}</option>{% endfor %}</select></label><label>Origine <select name="origine"><option value="">Toutes</option><option value="d">Dossiers fournis</option><option value="r">Recherche complémentaire</option></select></label><output></output></form>
+<ul class="biblio" id="liste-biblio">
+{% for s in liste %}{% set l = retroliens[s.cle] %}<li data-item id="{{ s.cle }}" data-type="{{ s.type }}" data-origine="{{ 'r' if s.origin[0] == 'r' else 'd' }}"><a class="source-titre" href="{{ s.url }}">{{ s.title | typo }}</a> <span class="source-meta">{{ s.url | domaine }} · {{ site.types[s.type] }}</span><span class="cite-par">{% if l %}Citée dans {% for p in l %}<a href="{{ p.url }}">{{ p.titre | typo }}</a>{{ ", " if not loop.last }}{% endfor %}{% else %}Consultée{% endif %}</span></li>
+{% endfor %}</ul>

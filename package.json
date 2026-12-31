@@ -1,0 +1,24 @@
+{
+  "name": "psychopouvoir",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site statique, sourcé et sans traceur, sur le psychopouvoir et ses matières transversales.",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy && pagefind --site _site",
+    "verifier": "node scripts/verifier.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@fontsource-variable/literata": "^6.0.3",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.2",
+    "markdown-it": "^15.3.0",
+    "markdown-it-container": "^4.0.0",
+    "pagefind": "^1.6.0"
+  }
+}

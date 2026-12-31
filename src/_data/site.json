@@ -1,0 +1,169 @@
+{
+  "titre": "Psychopouvoir",
+  "sousTitre": "Atlas critique et sourcé du gouvernement des esprits",
+  "url": "https://ouaisfieu.github.io/psychopouvoir",
+  "depot": "https://github.com/ouaisfieu/psychopouvoir",
+  "noopolitique": "https://ouaisfieu.github.io/noopolitique/",
+  "sections": {
+    "concept": {
+      "titre": "Concept",
+      "url": "/concept/"
+    },
+    "matieres": {
+      "titre": "Matières",
+      "url": "/matieres/"
+    },
+    "cas": {
+      "titre": "Études de cas",
+      "url": "/cas/"
+    },
+    "angles-morts": {
+      "titre": "Angles morts",
+      "url": "/angles-morts/"
+    },
+    "outils": {
+      "titre": "Outils",
+      "url": "/outils/"
+    },
+    "ressources": {
+      "titre": "Outils",
+      "url": "/outils/"
+    }
+  },
+  "nav": [
+    "concept",
+    "matieres",
+    "cas",
+    "angles-morts",
+    "outils"
+  ],
+  "outils": [
+    {
+      "url": "/grille/",
+      "titre": "Grille d’analyse",
+      "texte": "Onze questions pour examiner un service, un média ou une IA."
+    },
+    {
+      "url": "/idees-recues/",
+      "titre": "Idées reçues",
+      "texte": "Du poisson rouge à la note chinoise, ce qui tient et ce qui ne tient pas."
+    },
+    {
+      "url": "/glossaire/",
+      "titre": "Glossaire",
+      "texte": "Plus de cent termes, de l’action psychologique à Zuboff."
+    },
+    {
+      "url": "/chronologie/",
+      "titre": "Chronologie",
+      "texte": "De la Salpêtrière aux échéances de 2028."
+    },
+    {
+      "url": "/droit/",
+      "titre": "Suivi du droit",
+      "texte": "Ce qui est en vigueur, en projet, censuré ou en procès."
+    },
+    {
+      "url": "/lectures/",
+      "titre": "Lectures commentées",
+      "texte": "Par où commencer, avec trois parcours."
+    },
+    {
+      "url": "/bibliographie/",
+      "titre": "Bibliographie",
+      "texte": "Toutes les sources, filtrables, avec les pages qui les citent."
+    },
+    {
+      "url": "/methode/",
+      "titre": "Méthode et limites",
+      "texte": "Comment ce site est fait, où ses sources se contredisent."
+    }
+  ],
+  "types": {
+    "primaire": "Primaire",
+    "academique": "Académique",
+    "presse": "Presse",
+    "reference": "Référence",
+    "secondaire": "Secondaire"
+  },
+  "preuves": {
+    "etabli": {
+      "nom": "Établi",
+      "signe": "●",
+      "aide": "Faits et mécanisme documentés"
+    },
+    "partiel": {
+      "nom": "Partiel",
+      "signe": "◐",
+      "aide": "Faits établis, ampleur de l’effet incertaine"
+    },
+    "conteste": {
+      "nom": "Contesté",
+      "signe": "◇",
+      "aide": "Désaccord entre spécialistes sur l’effet"
+    },
+    "allegue": {
+      "nom": "Allégué",
+      "signe": "○",
+      "aide": "Repose sur une plainte ou un procès non jugé au fond"
+    },
+    "refute": {
+      "nom": "Réfuté",
+      "signe": "✕",
+      "aide": "L’effet annoncé n’a pas été observé"
+    }
+  },
+  "verdicts": {
+    "refute": {
+      "nom": "Faux",
+      "signe": "✕"
+    },
+    "trompeur": {
+      "nom": "Trompeur",
+      "signe": "◐"
+    },
+    "conteste": {
+      "nom": "Contesté",
+      "signe": "◇"
+    },
+    "etabli": {
+      "nom": "Vrai",
+      "signe": "●"
+    }
+  },
+  "statuts": {
+    "vigueur": {
+      "nom": "En vigueur",
+      "signe": "●"
+    },
+    "venir": {
+      "nom": "Adopté, à venir",
+      "signe": "◑"
+    },
+    "projet": {
+      "nom": "En projet",
+      "signe": "○"
+    },
+    "souple": {
+      "nom": "Droit souple",
+      "signe": "◇"
+    },
+    "proces": {
+      "nom": "Contentieux",
+      "signe": "◐"
+    },
+    "censure": {
+      "nom": "Censuré",
+      "signe": "✕"
+    }
+  },
+  "themes": {
+    "idees": "Idées",
+    "psy": "Psychiatrie et propagande",
+    "cas": "Affaires",
+    "droit": "Droit",
+    "plateformes": "Plateformes",
+    "sciences": "Sciences",
+    "avenir": "Échéances"
+  }
+}

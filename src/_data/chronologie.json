@@ -1,0 +1,546 @@
+[
+ {
+  "annee": 1880,
+  "date": "années 1880",
+  "titre": "Leçons de Charcot à la Salpêtrière",
+  "texte": "L’hystérie est photographiée, exposée et enseignée. La « fabrique d’images » précède la théorie.[@panzer-hysterie]",
+  "theme": "psy",
+  "lien": "/angles-morts/genre/"
+ },
+ {
+  "annee": 1895,
+  "date": "1895",
+  "titre": "Gustave Le Bon, *Psychologie des foules*",
+  "texte": "La foule suggestible entre dans le vocabulaire politique.[@larousse-lebon]",
+  "theme": "idees",
+  "lien": "/angles-morts/foules-et-propagande/"
+ },
+ {
+  "annee": 1922,
+  "date": "1922",
+  "titre": "Walter Lippmann, *Public Opinion*",
+  "texte": "La « fabrication du consentement » reçoit son nom.[@manufacturing-consent-wp]",
+  "theme": "idees",
+  "lien": "/angles-morts/foules-et-propagande/"
+ },
+ {
+  "annee": 1928,
+  "date": "1928",
+  "titre": "Edward Bernays, *Propaganda*",
+  "texte": "Le métier s’expose à visage découvert.[@edward-bernays-propaganda-1928-what-it-says]",
+  "theme": "idees",
+  "lien": "/cas/bernays/"
+ },
+ {
+  "annee": 1929,
+  "date": "31 mars 1929",
+  "titre": "Les « Torches de la liberté »",
+  "texte": "Un cigarettier emprunte le langage de l’émancipation.[@edward-bernays-propaganda-1928-what-it-says]",
+  "theme": "cas",
+  "lien": "/cas/bernays/"
+ },
+ {
+  "annee": 1932,
+  "date": "1932",
+  "titre": "Tchakhotine et les Trois Flèches",
+  "texte": "La psychologie des masses au service de l’antifascisme.[@diehl-chakhotin]",
+  "theme": "idees",
+  "lien": "/angles-morts/foules-et-propagande/"
+ },
+ {
+  "annee": 1938,
+  "date": "1938-1939",
+  "titre": "Blida et l’école d’Alger",
+  "texte": "La psychiatrie coloniale fixe sa doctrine du « primitivisme ».[@vaughan-lrb]",
+  "theme": "psy",
+  "lien": "/angles-morts/coloniser-les-esprits/"
+ },
+ {
+  "annee": 1939,
+  "date": "1939",
+  "titre": "Paul Valéry et la « valeur esprit »",
+  "texte": "Il constate sa baisse face à la montée du nazisme. Stiegler reprendra l’expression.[@bernard-stiegler-philomonaco]",
+  "theme": "idees",
+  "lien": "/concept/stiegler/"
+ },
+ {
+  "annee": 1953,
+  "date": "1953",
+  "titre": "Lancement de MK-Ultra",
+  "texte": "149 sous-projets, des sujets parfois non informés.[@senat-mkultra]",
+  "theme": "cas",
+  "lien": "/cas/mk-ultra/"
+ },
+ {
+  "annee": 1953,
+  "date": "1953",
+  "titre": "Frantz Fanon, médecin-chef à Blida",
+  "texte": "Il réforme le service, puis retourne l’analyse contre la colonie.[@robcis-vdi]",
+  "theme": "psy",
+  "lien": "/angles-morts/coloniser-les-esprits/"
+ },
+ {
+  "annee": 1954,
+  "date": "juin 1954",
+  "titre": "Coup d’État au Guatemala",
+  "texte": "Précédé par une campagne de presse de Bernays pour United Fruit.[@edward-bernays-propaganda-1928-what-it-says]",
+  "theme": "cas",
+  "lien": "/cas/guatemala/"
+ },
+ {
+  "annee": 1957,
+  "date": "1957",
+  "titre": "Vicary annonce le message subliminal",
+  "texte": "Il reconnaîtra en 1962 que les données ne valaient rien.[@vicary-wp]",
+  "theme": "cas",
+  "lien": "/cas/vicary/"
+ },
+ {
+  "annee": 1962,
+  "date": "1962",
+  "titre": "Jacques Ellul, *Propagandes*",
+  "texte": "Il distingue propagande politique et sociologique.[@ellul-wp]",
+  "theme": "idees",
+  "lien": "/angles-morts/foules-et-propagande/"
+ },
+ {
+  "annee": 1971,
+  "date": "1971",
+  "titre": "Skinner, puis la réplique de Chomsky",
+  "texte": "Le gouvernement par le conditionnement est contesté sur le fond.[@chomsky-skinner]",
+  "theme": "idees",
+  "lien": "/angles-morts/behaviorisme/"
+ },
+ {
+  "annee": 1973,
+  "date": "1973-1974",
+  "titre": "Foucault, *Le Pouvoir psychiatrique*",
+  "texte": "La « fonction-Psy » : un psychopouvoir avant le mot.[@cdf-pouvoir-psy]",
+  "theme": "idees",
+  "lien": "/concept/foucault-deleuze/"
+ },
+ {
+  "annee": 1973,
+  "date": "décembre 1973",
+  "titre": "L’homosexualité sort du DSM",
+  "texte": "Une norme sociale perd son habit médical.[@drescher-2015]",
+  "theme": "psy",
+  "lien": "/angles-morts/psychiatrie/"
+ },
+ {
+  "annee": 1977,
+  "date": "1977",
+  "titre": "Dallas Smythe et l’audience-marchandise",
+  "texte": "Le vrai produit des médias est leur public.[@smythe-wp]",
+  "theme": "idees",
+  "lien": "/angles-morts/ecologie-de-l-attention/"
+ },
+ {
+  "annee": 1977,
+  "date": "1977",
+  "titre": "Condamnation mondiale de la psychiatrie politique soviétique",
+  "texte": "L’Association mondiale de psychiatrie se prononce, puis réitère.[@urss-psychiatrie-wp]",
+  "theme": "psy",
+  "lien": "/angles-morts/psychiatrie/"
+ },
+ {
+  "annee": 1982,
+  "date": "1982",
+  "titre": "Peter Sedgwick, *Psycho Politics*",
+  "texte": "Le mot existe, avec un autre sens : la politique de la maladie mentale.[@peter-sedgwick-psycho-politics-laing]",
+  "theme": "idees",
+  "lien": "/concept/genealogie/"
+ },
+ {
+  "annee": 1988,
+  "date": "1988",
+  "titre": "Herman et Chomsky, *Manufacturing Consent*",
+  "texte": "Un modèle de propagande sans censeur.[@manufacturing-consent-wp]",
+  "theme": "idees",
+  "lien": "/angles-morts/foules-et-propagande/"
+ },
+ {
+  "annee": 1989,
+  "date": "27 avril 1989",
+  "titre": "Arrêt *Irwin Toy* au Canada",
+  "texte": "L’interdiction québécoise de la publicité aux moins de 13 ans est validée.[@irwin-toy]",
+  "theme": "droit",
+  "lien": "/angles-morts/publicite-et-espace-public/"
+ },
+ {
+  "annee": 1990,
+  "date": "1990",
+  "titre": "Deleuze, « Post-scriptum sur les sociétés de contrôle »",
+  "texte": "Du confinement à la modulation continue.[@le-psychopouvoir-concept-philo-page]",
+  "theme": "idees",
+  "lien": "/concept/foucault-deleuze/"
+ },
+ {
+  "annee": 2003,
+  "date": "2003",
+  "titre": "B. J. Fogg, *Persuasive Technology*",
+  "texte": "La captologie devient un manuel.[@darkbadge-bibliotheque-de-design-critique]",
+  "theme": "plateformes",
+  "lien": "/matieres/design-persuasif/"
+ },
+ {
+  "annee": 2004,
+  "date": "2004",
+  "titre": "Lazzarato et la noopolitique ; Le Lay et le « temps de cerveau »",
+  "texte": "La même année, un philosophe et un patron de télévision nomment la chose.[@noo-politique-spinoziste-yves-citton; @interview-realisee-par-christophe-diprima]",
+  "theme": "idees",
+  "lien": "/cas/le-lay-tf1/"
+ },
+ {
+  "annee": 2005,
+  "date": "18 juin 2005",
+  "titre": "Fondation d’Ars Industrialis",
+  "texte": "Stiegler passe de l’analyse à l’association.[@vocabulaire-dars-industrialis]",
+  "theme": "idees",
+  "lien": "/concept/stiegler/"
+ },
+ {
+  "annee": 2006,
+  "date": "2006",
+  "titre": "« Psychopouvoir » attesté chez Stiegler ; invention du défilement infini",
+  "texte": "Aza Raskin en deviendra l’un des critiques.[@l-epoque-du-psychopouvoir-entre-la-honte-et; @systemically-important-platforms-cornell]",
+  "theme": "plateformes",
+  "lien": "/concept/genealogie/"
+ },
+ {
+  "annee": 2006,
+  "date": "2006",
+  "titre": "São Paulo adopte *Cidade Limpa*",
+  "texte": "Une métropole retire ses panneaux.[@cidade-limpa]",
+  "theme": "droit",
+  "lien": "/angles-morts/publicite-et-espace-public/"
+ },
+ {
+  "annee": 2008,
+  "date": "2008",
+  "titre": "Stiegler, *Prendre soin* ; Thaler et Sunstein, *Nudge*",
+  "texte": "Le concept est formulé l’année où l’incitation douce devient une politique.[@prendre-soin-1-de-bernard-stiegler-editions]",
+  "theme": "idees",
+  "lien": "/concept/stiegler/"
+ },
+ {
+  "annee": 2010,
+  "date": "2010",
+  "titre": "Alexandra Rau, *Psychopolitik*",
+  "texte": "Quatre ans avant Han, avec une enquête de terrain.[@psychopolitik-macht-subjekt-und-arbeit-in]",
+  "theme": "idees",
+  "lien": "/concept/genealogie/"
+ },
+ {
+  "annee": 2012,
+  "date": "janvier 2012",
+  "titre": "Expérience de contagion émotionnelle sur Facebook",
+  "texte": "Publiée en 2014, elle provoque un débat sur le consentement.[@kramer-2014]",
+  "theme": "cas",
+  "lien": "/cas/contagion-emotionnelle/"
+ },
+ {
+  "annee": 2014,
+  "date": "24 juillet 2014",
+  "titre": "Byung-Chul Han, *Psychopolitik*",
+  "texte": "Traduit en français en 2016.[@psychopolitik-byung-chul-han]",
+  "theme": "idees",
+  "lien": "/concept/comparaison/"
+ },
+ {
+  "annee": 2015,
+  "date": "juillet 2015",
+  "titre": "Rapport Hoffman sur l’APA",
+  "texte": "Collusion entre psychologues et administration sur les interrogatoires.[@apa-hoffman-2015]",
+  "theme": "psy",
+  "lien": "/angles-morts/interrogatoire/"
+ },
+ {
+  "annee": 2016,
+  "date": "2016-2017",
+  "titre": "Lancement de Plaine Commune, territoire apprenant contributif",
+  "texte": "Le soin, à l’échelle d’un territoire.[@plaine-commune-contributive-learning]",
+  "theme": "cas",
+  "lien": "/cas/plaine-commune/"
+ },
+ {
+  "annee": 2017,
+  "date": "2017",
+  "titre": "Violences de masse contre les Rohingyas",
+  "texte": "L’ONU jugera « significatif » le rôle des réseaux sociaux.[@opinio-myanmar]",
+  "theme": "cas",
+  "lien": "/cas/myanmar/"
+ },
+ {
+  "annee": 2018,
+  "date": "mars 2018",
+  "titre": "Affaire Cambridge Analytica",
+  "texte": "Un scandale de données, pas la preuve d’une arme psychologique.[@cambridge-analytica-and-micro-targeting]",
+  "theme": "cas",
+  "lien": "/cas/cambridge-analytica/"
+ },
+ {
+  "annee": 2018,
+  "date": "25 avril 2018",
+  "titre": "La Belgique qualifie les coffres à butin de jeux de hasard",
+  "texte": "[@enforcement-and-investigations-deceptive]",
+  "theme": "droit",
+  "lien": "/cas/loot-boxes/"
+ },
+ {
+  "annee": 2020,
+  "date": "août 2020",
+  "titre": "Mort de Bernard Stiegler",
+  "texte": "[@bernard-stiegler-1952-2020]",
+  "theme": "idees",
+  "lien": "/concept/stiegler/"
+ },
+ {
+  "annee": 2020,
+  "date": "2 octobre 2020",
+  "titre": "L’ICO clôt son enquête sur Cambridge Analytica",
+  "texte": "Des outils courants, des promesses exagérées.[@microtargeting-voters-in-the-2016-u-s]",
+  "theme": "droit",
+  "lien": "/cas/cambridge-analytica/"
+ },
+ {
+  "annee": 2021,
+  "date": "octobre 2021",
+  "titre": "Le Chili protège l’activité cérébrale",
+  "texte": "Première réforme constitutionnelle de ce type.[@even-chile-s-neurorights-leave-inferred]",
+  "theme": "droit",
+  "lien": "/matieres/neurotechnologies/"
+ },
+ {
+  "annee": 2021,
+  "date": "octobre 2021",
+  "titre": "Rapport de l’ONU sur la liberté de pensée",
+  "texte": "[@shaheed-2021]",
+  "theme": "droit",
+  "lien": "/angles-morts/liberte-de-pensee/"
+ },
+ {
+  "annee": 2021,
+  "date": "automne 2021",
+  "titre": "Les *Facebook Files*",
+  "texte": "[@facebook-files-internal-harm-revealed]",
+  "theme": "plateformes",
+  "lien": "/cas/facebook-files/"
+ },
+ {
+  "annee": 2022,
+  "date": "juillet 2022",
+  "titre": "Les nudges à l’épreuve du biais de publication",
+  "texte": "Maier et al. ne trouvent plus de preuve d’un effet moyen.[@no-evidence-for-nudging-after-adjusting-for]",
+  "theme": "sciences",
+  "lien": "/matieres/sciences-comportementales/"
+ },
+ {
+  "annee": 2023,
+  "date": "juillet 2023",
+  "titre": "Belgique : lois sur les féminicides et les pratiques de conversion",
+  "texte": "Le contrôle coercitif reçoit une définition légale.[@unamur-feminicide; @rtbf-conversion]",
+  "theme": "droit",
+  "lien": "/angles-morts/emprise/"
+ },
+ {
+  "annee": 2023,
+  "date": "9 août 2023",
+  "titre": "Arrêt *Girardi c. Emotiv* au Chili",
+  "texte": "Premier arrêt au monde sur les neurodonnées.[@even-chile-s-neurorights-leave-inferred]",
+  "theme": "droit",
+  "lien": "/matieres/neurotechnologies/"
+ },
+ {
+  "annee": 2024,
+  "date": "17 février 2024",
+  "titre": "Le DSA s’applique à toutes les plateformes",
+  "texte": "[@eu-digital-services-act-article-25-dark]",
+  "theme": "droit",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2024,
+  "date": "10 mai 2024",
+  "titre": "France : délit de sujétion psychologique",
+  "texte": "[@loi-derives-2024]",
+  "theme": "droit",
+  "lien": "/angles-morts/emprise/"
+ },
+ {
+  "annee": 2024,
+  "date": "6 décembre 2024",
+  "titre": "La Roumanie annule son premier tour présidentiel",
+  "texte": "[@the-great-data-standoff-researchers-vs]",
+  "theme": "cas",
+  "lien": "/cas/roumanie/"
+ },
+ {
+  "annee": 2025,
+  "date": "2 février 2025",
+  "titre": "Les interdictions de l’AI Act s’appliquent",
+  "texte": "Dont la reconnaissance des émotions au travail et à l’école.[@eu-ai-act-article-5-ai-practices-you-re]",
+  "theme": "droit",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2025,
+  "date": "avril 2025",
+  "titre": "GPT-4o, retiré pour flagornerie ; l’affaire r/changemyview",
+  "texte": "Deux façons de découvrir ce que peut une IA qui parle.[@a-model-update-rolled-back-for-flattering; @nbc-reddit]",
+  "theme": "cas",
+  "lien": "/cas/gpt-4o/"
+ },
+ {
+  "annee": 2025,
+  "date": "29 avril 2025",
+  "titre": "La Chine lance le « Mode Mineur »",
+  "texte": "[@china-s-minor-mode-blueprint-or-cautionary]",
+  "theme": "droit",
+  "lien": "/matieres/controle-etatique/"
+ },
+ {
+  "annee": 2025,
+  "date": "25 août 2025",
+  "titre": "École sans téléphone en Fédération Wallonie-Bruxelles",
+  "texte": "[@ufapec-2025]",
+  "theme": "droit",
+  "lien": "/angles-morts/belgique/"
+ },
+ {
+  "annee": 2025,
+  "date": "11 novembre 2025",
+  "titre": "L’UNESCO adopte la Recommandation sur les neurotechnologies",
+  "texte": "[@unesco-adopts-first-global-ethical-standard]",
+  "theme": "droit",
+  "lien": "/matieres/neurotechnologies/"
+ },
+ {
+  "annee": 2025,
+  "date": "5 décembre 2025",
+  "titre": "Première amende DSA : X, 120 M€",
+  "texte": "[@addictive-design-commission-fines-tiktok]",
+  "theme": "droit",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2025,
+  "date": "10 décembre 2025",
+  "titre": "L’Australie interdit les réseaux aux moins de 16 ans",
+  "texte": "[@social-media-age-restrictions-esafety]",
+  "theme": "droit",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "annee": 2025,
+  "date": "11 décembre 2025",
+  "titre": "La Cour constitutionnelle belge valide l’essentiel de la loi sur les jeux",
+  "texte": "[@cc-165-2025]",
+  "theme": "droit",
+  "lien": "/angles-morts/jeux-d-argent/"
+ },
+ {
+  "annee": 2026,
+  "date": "19 mars 2026",
+  "titre": "*World Happiness Report 2026*",
+  "texte": "Un chapitre accuse les réseaux, un autre nuance.[@world-happiness-report-2026-shows-a-complex]",
+  "theme": "sciences",
+  "lien": "/matieres/sante-mentale-adolescents/"
+ },
+ {
+  "annee": 2026,
+  "date": "24-25 mars 2026",
+  "titre": "Premiers verdicts contre Meta et YouTube",
+  "texte": "Appels en cours.[@social-media-addiction-trial-verdicts-and]",
+  "theme": "droit",
+  "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "annee": 2026,
+  "date": "1er mai 2026",
+  "titre": "Amsterdam bannit la publicité pour les fossiles et la viande",
+  "texte": "[@euronews-pub]",
+  "theme": "droit",
+  "lien": "/angles-morts/publicite-et-espace-public/"
+ },
+ {
+  "annee": 2026,
+  "date": "14 août 2026",
+  "titre": "Le Conseil constitutionnel censure l’interdiction aux moins de 15 ans",
+  "texte": "[@lcp-censure]",
+  "theme": "droit",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "annee": 2026,
+  "date": "3 septembre 2026",
+  "titre": "Rectificatif sur la persuasion par GPT-4",
+  "texte": "Le gain propre à la personnalisation n’est plus significatif.[@author-correction-on-the-conversational]",
+  "theme": "sciences",
+  "lien": "/matieres/ia-persuasive/"
+ },
+ {
+  "annee": 2026,
+  "date": "17 septembre 2026",
+  "titre": "Proposition du KIDS Act européen",
+  "texte": "[@proposal-for-the-eu-kids-act-keeping]",
+  "theme": "droit",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2026,
+  "date": "11 novembre 2026",
+  "titre": "Proposition du *Digital Fairness Act*",
+  "texte": "[@the-digital-fairness-act-proposal-in-depth]",
+  "theme": "droit",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2026,
+  "date": "17 décembre 2026",
+  "titre": "TikTok : 1,91 milliard d’euros d’amende",
+  "texte": "La conception addictive est sanctionnée en tant que telle.[@commission-fines-tiktok-1-91-billion-for]",
+  "theme": "droit",
+  "lien": "/cas/tiktok/"
+ },
+ {
+  "annee": 2027,
+  "date": "1er janvier 2027",
+  "titre": "La Grèce interdit les réseaux aux moins de 15 ans",
+  "texte": "[@bruxelles-autorise-la-france-a-interdire]",
+  "theme": "avenir",
+  "lien": "/matieres/ages-et-mineurs/"
+ },
+ {
+  "annee": 2027,
+  "date": "16 mars 2027",
+  "titre": "Nouvelle vague de procès tests à Los Angeles",
+  "texte": "[@social-media-addiction-trial-verdicts-and]",
+  "theme": "avenir",
+  "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "annee": 2027,
+  "date": "fin mai 2027",
+  "titre": "Plan d’action audité de TikTok",
+  "texte": "[@tiktok-hit-with-record-1-91bn-dsa-fine-over]",
+  "theme": "avenir",
+  "lien": "/cas/tiktok/"
+ },
+ {
+  "annee": 2027,
+  "date": "2 décembre 2027",
+  "titre": "AI Act : systèmes à haut risque de l’annexe III",
+  "texte": "[@orrick-omnibus]",
+  "theme": "avenir",
+  "lien": "/matieres/droit-europeen/"
+ },
+ {
+  "annee": 2028,
+  "date": "31 décembre 2028",
+  "titre": "Le KIDS Act devrait remplacer les lois nationales",
+  "texte": "S’il est adopté dans les délais.[@bruxelles-autorise-la-france-a-interdire]",
+  "theme": "avenir",
+  "lien": "/matieres/ages-et-mineurs/"
+ }
+]

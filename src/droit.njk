@@ -1,0 +1,18 @@
+---
+layout: layouts/page.njk
+title: Suivi du droit
+nav: Suivi du droit
+chapo: "Lois, projets et procès qui encadrent le pouvoir sur les esprits, au 31 décembre 2026."
+section: ressources
+permalink: /droit/
+sansSommaire: true
+large: true
+voir: [/matieres/droit-europeen/, /matieres/ages-et-mineurs/, /matieres/contentieux-americains/]
+---
+{% import "macros.njk" as m %}
+<p>Ce tableau informe, il ne remplace pas un conseil juridique. Les textes bougent vite : vérifiez toujours la version en vigueur.</p>
+<form class="filtres" data-filtre="#liste-droit" hidden><label>Chercher <input type="search" name="q"></label><label>Statut <select name="statut"><option value="">Tous</option>{% for cle, v in site.statuts %}<option value="{{ cle }}">{{ v.nom }}</option>{% endfor %}</select></label><output></output></form>
+<div class="tableau" tabindex="0" role="region" aria-label="Suivi du droit"><table>
+<thead><tr><th scope="col">Texte ou affaire</th><th scope="col">Statut</th><th scope="col">Date</th><th scope="col">Objet</th><th scope="col">Ce qu’il faut retenir</th></tr></thead>
+<tbody id="liste-droit">{% for d in droit %}<tr data-item data-statut="{{ d.statut }}"><th scope="row"><small>{{ d.lieu }}</small><br><a href="{{ d.lien }}">{{ d.texte | mdi | safe }}</a></th><td>{{ m.badge(site.statuts, d.statut) }}</td><td>{{ d.date | typo }}</td><td>{{ d.objet | typo }}</td><td>{{ d.resume | mdi | safe }}{% if d.reserve %} <em>{{ d.reserve | typo }}</em>{% endif %}</td></tr>
+{% endfor %}</tbody></table></div>

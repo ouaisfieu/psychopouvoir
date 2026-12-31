@@ -1,0 +1,14 @@
+---
+layout: layouts/base.njk
+title: Outils
+chapo: "Huit manières de se servir de ce site sans le lire en entier."
+section: outils
+permalink: /outils/
+---
+<article class="page page-section">
+  <header class="page-tete"><h1>{{ title }}</h1><p class="chapo">{{ chapo }}</p></header>
+  <ol class="entrees">{% for o in site.outils %}<li><a href="{{ o.url }}"><h2>{{ o.titre }}</h2><p>{{ o.texte | typo }}</p></a></li>{% endfor %}</ol>
+  <div class="texte texte-section"><h2>Données ouvertes</h2>
+  <p>Les données du site sont téléchargeables : <a href="/donnees/sources.json">sources</a>, <a href="/donnees/glossaire.json">glossaire</a> et <a href="/donnees/chronologie.json">chronologie</a>, au format JSON.</p></div>
+  {% include "fin.njk" %}
+</article>
