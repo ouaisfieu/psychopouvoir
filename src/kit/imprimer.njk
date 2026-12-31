@@ -1,0 +1,258 @@
+---
+title: "Kit d'atelier à imprimer"
+permalink: /kit/imprimer/
+noindex: true
+---
+{% import "macros.njk" as m -%}
+{% set cartes = (idees | selectattr("courte")).concat(idees | rejectattr("courte")) -%}
+{% set planches = cartes | batch(8) -%}
+{% set pZones = 5 %}{% set pCartes = 6 %}{% set pFiche = pCartes + planches.length %}{% set pExemple = pFiche + 2 %}{% set pCorrige = pExemple + 1 -%}
+{% set definitions = {
+  refute: "Les faits ou les études disent le contraire, ou rien ne soutient l'idée.",
+  trompeur: "Il y a un fait réel derrière, mais mal cité, exagéré ou sorti de son contexte.",
+  conteste: "Les preuves sont partagées, ou manquent encore. Les spécialistes en débattent.",
+  etabli: "C'est mesuré, et d'autres équipes l'ont retrouvé."
+} -%}
+{% macro tete(pour) %}<p class="pour pour-{{ "a" if pour == "animation" else "d" }}">{{ "Pour l’animation" if pour == "animation" else "À distribuer" }}</p>{% endmacro -%}
+{% macro cases(choisi) %}<span class="cases">{% for v in ["Oui", "En partie", "Non", "Je ne sais pas"] %}<span{% if v == choisi %} class="choisi"{% endif %}><i aria-hidden="true">{{ "✕" if v == choisi }}</i>{{ v }}{% if v == choisi %}<span class="vh"> (réponse choisie)</span>{% endif %}</span>{% endfor %}</span>{% endmacro -%}
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit d’atelier · Psychopouvoir</title>
+<meta name="description" content="Kit d’atelier à imprimer : cartes d’idées reçues, fiche de la grille d’analyse, déroulé et corrigé.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/kit.css">
+</head>
+<body class="kit">
+<nav class="barre-kit" aria-label="Kit"><a href="/kit/">Retour au site</a> <a class="bouton" href="/kit/kit-atelier-psychopouvoir.pdf">Télécharger le PDF</a></nav>
+<main>
+{% set corps %}
+<section class="feuille couverture">
+  <p class="marque"><span class="surligne">Psycho</span>pouvoir</p>
+  <h1>Kit d'atelier</h1>
+  <p class="chapo">Trier le vrai du faux sur la captation de l'attention, puis examiner soi-même une application, un jeu ou un assistant d'IA. Deux séances de 50 minutes, à partir de l'adolescence, pour une classe ou une association.</p>
+  <h2>Quoi imprimer</h2>
+  <table>
+    <thead><tr><th>Pages</th><th>Contenu</th><th>Combien</th></tr></thead>
+    <tbody>
+      <tr><td>1 à 4</td><td>Préparation et déroulé des séances</td><td>1 pour l'animation</td></tr>
+      <tr><td>{{ pZones }}</td><td>Séance 1 : les quatre zones de verdict, à découper</td><td>1 par groupe</td></tr>
+      <tr><td>{{ pCartes }}</td><td>Séance 1 : cartes 1 à 8, la sélection courte</td><td>1 par groupe</td></tr>
+      <tr><td>{{ pCartes + 1 }} à {{ pFiche - 1 }}</td><td>Séance 1 : cartes 9 à {{ cartes.length }} et cartes vierges</td><td>1 par groupe, si vous avez le temps</td></tr>
+      <tr><td>{{ pFiche }} et {{ pFiche + 1 }}</td><td>Séance 2 : fiche de la grille, recto verso</td><td>1 par personne</td></tr>
+      <tr><td>{{ pExemple }}</td><td>Séance 2 : un exemple rempli, TikTok</td><td>1 pour l'animation</td></tr>
+      <tr><td>{{ pCorrige }} et suivantes</td><td>Séance 1 : corrigé et sources</td><td>1 pour l'animation</td></tr>
+    </tbody>
+  </table>
+  <p>Tout reste lisible en noir et blanc. Pour les cartes, un papier épais tient mieux en main. Imprimez à 100 %, au format A4.</p>
+  <div class="bas">
+    <p><strong>{{ site.url | replace("https://", "") }}/kit/</strong><br>Textes sous licence CC BY-SA 4.0 : photocopiez, adaptez et partagez, en citant « Psychopouvoir » et en gardant la même licence. Rédaction assistée par IA. État des sources au {{ maj }}.</p>
+  </div>
+</section>
+
+<section class="feuille">
+  {{ tete("animation") }}
+  <h2>Avant de commencer</h2>
+  <h3>Choisir une formule</h3>
+  <table>
+    <thead><tr><th>Formule</th><th>Durée</th><th>Contenu</th></tr></thead>
+    <tbody>
+      <tr><td>Courte</td><td>50 min</td><td>Séance 1 avec les cartes 1 à 8</td></tr>
+      <tr><td>Approfondie</td><td>50 min</td><td>Séance 2 seule, si le groupe connaît déjà le sujet</td></tr>
+      <tr><td>Complète</td><td>2 h</td><td>Séance 1 (50 min), pause (10 min), séance 2 (50 min), clôture (10 min)</td></tr>
+    </tbody>
+  </table>
+  <p>Les durées sont des estimations : ce kit n'a pas encore été testé en groupe. Prévoyez de couper plutôt que de courir.</p>
+  <h3>Ce que l'on vise</h3>
+  <ul>
+    <li>Distinguer une idée fausse, une idée trompeuse et une question encore ouverte.</li>
+    <li>Demander d'où vient un chiffre avant de le répéter.</li>
+    <li>Séparer ce qu'une entreprise voulait, ce que son outil fait et l'effet mesuré sur les gens.</li>
+  </ul>
+  <h3>Le matériel</h3>
+  <p>Des ciseaux, des crayons, une table par groupe de trois à cinq personnes. Aucun écran n'est nécessaire. Lisez le corrigé une fois avant la séance.</p>
+  <h3>Quatre précautions</h3>
+  <ul>
+    <li><strong>Ne demandez pas de confidences.</strong> Personne n'a à annoncer son temps d'écran. On parle d'énoncés et d'objets.</li>
+    <li><strong>Ne faites pas la morale.</strong> « Posez votre téléphone » ramène tout à la volonté, ce que l'atelier met justement en question.</li>
+    <li><strong>Accueillez « je ne sais pas ».</strong> C'est une réponse complète quand la preuve manque.</li>
+    <li><strong>Lisez avant de projeter.</strong> Sur le site, les pages Character.AI, Facebook Files et Santé mentale parlent de suicide ou de mal-être.</li>
+  </ul>
+  <div class="encadre"><p>{{ "**Si quelqu'un va mal.** En Belgique : 103 (enfants et jeunes), 107 (Télé-Accueil), 0800 32 123 (prévention du suicide, jour et nuit).[@findahelpline-be] En France : 3114. En cas de danger immédiat : 112." | mdi | safe }}</p></div>
+</section>
+
+<section class="feuille">
+  {{ tete("animation") }}
+  <h2>Séance 1. Trier les idées reçues</h2>
+  <p>Chaque groupe reçoit les quatre zones (page {{ pZones }}) et la première planche de cartes (page {{ pCartes }}).</p>
+  <table class="deroule">
+    <thead><tr><th>Durée</th><th>Étape</th></tr></thead>
+    <tbody>
+      <tr><td>5 min</td><td><strong>Lancer.</strong> Lisez la carte 1 à voix haute. Qui l'a déjà entendue ? Qui y croit ? Comptez les mains, sans donner la réponse. Présentez les quatre zones.</td></tr>
+      <tr><td>15 min</td><td><strong>Trier.</strong> Chaque groupe place ses cartes dans les zones. Consigne : pour chaque carte, dire ce qui ferait changer d'avis. En cas de désaccord, la carte se pose entre deux zones.</td></tr>
+      <tr><td>20 min</td><td><strong>Comparer.</strong> Prenez les cartes une à une. Un groupe annonce son verdict et sa raison, les autres réagissent, puis vous lisez le corrigé. Comptez deux minutes et demie par carte.</td></tr>
+      <tr><td>10 min</td><td><strong>Revenir dessus.</strong> Quelle carte vous a trompés, et pourquoi ? Notez au tableau ce qui rendait l'idée crédible : un chiffre précis, une peur, une image, une autorité.</td></tr>
+    </tbody>
+  </table>
+  <h3>Pour relancer</h3>
+  <ul>
+    <li>D'où vient ce chiffre ? Qui l'a mesuré, et sur qui ?</li>
+    <li>L'énoncé dit-il « cause » là où l'on sait seulement que deux choses vont ensemble ?</li>
+    <li>À qui cette idée rend-elle service ?</li>
+    <li>De combien parle-t-on ? Un effet peut être réel et minuscule.</li>
+  </ul>
+  <h3>À savoir</h3>
+  <p>Les verdicts ne sont pas répartis à parts égales : le corrigé donne le compte en tête. Ne l'annoncez pas, sinon le groupe devinera au lieu de chercher. Si un groupe classe « trompeur » ce que nous classons « faux », la raison compte plus que l'étiquette.</p>
+  <p>Avec toutes les cartes, le temps ne suffit pas pour tout reprendre. Ne comparez alors que celles qui divisent les groupes.</p>
+  <h3>Pour aller plus loin</h3>
+  <p>Chacun écrit sur une carte vierge une idée entendue récemment sur les écrans, l'IA ou la publicité. Les groupes échangent leurs cartes et cherchent une source pour la prochaine fois.</p>
+</section>
+
+<section class="feuille">
+  {{ tete("animation") }}
+  <h2>Séance 2. Passer un objet à la grille</h2>
+  <p>Chaque personne reçoit la fiche (pages {{ pFiche }} et {{ pFiche + 1 }}). On travaille à deux ou trois sur le même objet.</p>
+  <table class="deroule">
+    <thead><tr><th>Durée</th><th>Étape</th></tr></thead>
+    <tbody>
+      <tr><td>5 min</td><td><strong>Choisir.</strong> Un objet précis vaut mieux qu'un thème : « la page pour résilier tel abonnement » plutôt que « internet ».</td></tr>
+      <tr><td>20 min</td><td><strong>Remplir le recto.</strong> Six questions sur l'objet. Pour chaque réponse, noter ce qui la justifie. Sans indice, cocher « Je ne sais pas ».</td></tr>
+      <tr><td>15 min</td><td><strong>Comparer.</strong> Deux groupes se présentent leurs réponses. Où divergent-ils ? Est-ce l'objet qui change, ou la preuve exigée ?</td></tr>
+      <tr><td>10 min</td><td><strong>Conclure au verso.</strong> Vérifier son raisonnement, puis écrire une demande : que faudrait-il changer, et qui peut le faire ?</td></tr>
+    </tbody>
+  </table>
+  <h3>Des objets à proposer</h3>
+  <table>
+    <thead><tr><th>Objet</th><th>Pour vous préparer</th></tr></thead>
+    <tbody>
+    {%- for o in [["Un fil de vidéos courtes", "/cas/tiktok/"], ["Un jeu mobile avec des coffres à ouvrir", "/cas/loot-boxes/"], ["La résiliation d'un abonnement", "/cas/dark-patterns/"], ["Un assistant d'IA", "/cas/gpt-4o/"], ["Une coupure publicitaire à la télévision", "/cas/le-lay-tf1/"]] %}
+      <tr><td>{{ o[0] | typo }}</td><td>Étude de cas <a href="{{ site.url }}{{ o[1] }}">{{ (collections.all | trouver(o[1])).data.nav }}</a>, psychopouvoir{{ o[1] }}</td></tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  <h3>Pour relancer</h3>
+  <ul>
+    <li>Question 4 : avez-vous une preuve de l'effet, ou une preuve que l'entreprise le promet ?</li>
+    <li>Question 6 : qui devrait agir en premier, l'usager, l'entreprise ou la loi ?</li>
+    <li>Votre analyse s'applique-t-elle aussi à vous, ou seulement « aux jeunes » et « aux gens » ?</li>
+  </ul>
+  <h3>Clôture de la formule complète (10 min)</h3>
+  <p>Reprenez une carte de la séance 1 sur laquelle le groupe hésitait. Qui changerait son verdict maintenant ?</p>
+</section>
+
+<section class="feuille planche">
+  {{ tete("distribuer") }}
+  <h2 class="vh">Zones de verdict</h2>
+  <div class="zones">
+  {%- for cle in ["refute", "trompeur", "conteste", "etabli"] %}
+    <div><p class="zone-nom">{{ m.badge(site.verdicts, cle) }}</p><p>{{ definitions[cle] | typo }}</p></div>
+  {%- endfor %}
+  </div>
+</section>
+{% for planche in planches %}{% set debut = loop.index0 * 8 %}
+<section class="feuille planche">
+  {{ tete("distribuer") }}
+  <h2 class="vh">Cartes, planche {{ loop.index }}</h2>
+  <ol class="cartes" start="{{ debut + 1 }}">
+  {%- for i in planche %}
+    <li><span class="numero">{{ debut + loop.index }}</span><p>{{ i.enonce }}</p></li>
+  {%- endfor %}
+  {%- for x in range(planche.length, 8) %}
+    <li class="vierge"><span class="numero">+</span><p>Une idée entendue :</p></li>
+  {%- endfor %}
+  </ol>
+</section>
+{% endfor %}
+<section class="feuille fiche-grille">
+  {{ tete("distribuer") }}
+  <h2>Passer un objet à la grille</h2>
+  <p class="ligne">Ce que j'examine :</p>
+  <ol class="questions">
+  {%- for x in grille.objet %}
+    <li><h3>{{ x.q | typo }}</h3><p>{{ x.aide | typo }}</p>{{ cases() }}<p class="ligne">Mon indice :</p><p class="ligne"></p></li>
+  {%- endfor %}
+  </ol>
+</section>
+
+<section class="feuille fiche-grille">
+  {{ tete("distribuer") }}
+  <h2>Vérifier mon raisonnement</h2>
+  <ul class="verifs">
+  {%- for x in grille.raisonnement %}
+    <li><i aria-hidden="true"></i>{{ x.q | typo }}</li>
+  {%- endfor %}
+  </ul>
+  <h2>Mon bilan</h2>
+  <h3>Le mécanisme, en une phrase</h3>
+  <p class="ligne"></p><p class="ligne"></p>
+  <div class="deux">
+    <div><h3>Ce que je peux prouver</h3><p class="ligne"></p><p class="ligne"></p><p class="ligne"></p><p class="ligne"></p></div>
+    <div><h3>Ce que je suppose</h3><p class="ligne"></p><p class="ligne"></p><p class="ligne"></p><p class="ligne"></p></div>
+  </div>
+  <h3>Ce que je demanderais de changer</h3>
+  <p class="ligne"></p><p class="ligne"></p>
+  <h3>À qui ?</h3>
+  <ul class="verifs en-ligne"><li><i aria-hidden="true"></i>L'entreprise</li><li><i aria-hidden="true"></i>La loi</li><li><i aria-hidden="true"></i>L'école ou l'employeur</li><li><i aria-hidden="true"></i>Nous</li></ul>
+  <p class="ligne">Parce que</p><p class="ligne"></p>
+  <h3>Ce qu'il me reste à chercher</h3>
+  <p class="ligne"></p><p class="ligne"></p>
+  <p class="renvoi">La grille existe aussi en ligne : {{ site.url | replace("https://", "") }}/grille/</p>
+</section>
+
+<section class="feuille exemple">
+  {{ tete("animation") }}
+  <h2>Un exemple rempli : TikTok</h2>
+  <p>Une réponse possible, pas la seule. Elle montre le niveau de précision attendu.</p>
+  <ol class="questions">
+  {%- for r in [
+    ["Oui", "Des annonceurs. L'application vit de la publicité et d'achats intégrés."],
+    ["Oui", "Défilement infini et lecture automatique. La Commission européenne les a sanctionnés le 17 décembre 2026.[@commission-fines-tiktok-1-91-billion-for]"],
+    ["Oui", "Le temps passé sur une vidéo sert à choisir la suivante. Ne rien faire suffit pour continuer."],
+    ["En partie", "Selon la Commission, 29 % des 13-17 ans restent bien plus longtemps que voulu. Mais elle juge une conception, pas un dommage médical, et l'entreprise fait appel.[@tiktok-hit-with-record-1-91bn-dsa-fine-over]"],
+    ["Je ne sais pas", "Notre dossier n'en dit rien. La réponse est honnête, et elle indique quoi chercher ensuite."],
+    ["Oui", "Des outils de limitation existent, mais la Commission les dit « faciles à écarter ».[@tiktok-hit-with-record-1-91bn-dsa-fine-over]"]
+  ] %}
+    <li><h3>{{ grille.objet[loop.index0].q | typo }}</h3>{{ cases(r[0]) }}<p>{{ r[1] | mdi | safe }}</p></li>
+  {%- endfor %}
+  </ol>
+  <div class="encadre">
+    <p><strong>Le mécanisme.</strong> La vidéo suivante part seule : le seul geste demandé est celui qui permettrait de s'arrêter.</p>
+    <p><strong>La demande.</strong> De vraies pauses par défaut, adressées à l'entreprise et au régulateur plutôt qu'à la volonté de chacun.</p>
+    <p>Étude complète : <a href="{{ site.url }}/cas/tiktok/">psychopouvoir/cas/tiktok/</a></p>
+  </div>
+</section>
+
+<section class="corrige">
+  {{ tete("animation") }}
+  <h2>Corrigé des cartes</h2>
+  <table class="cle">
+    <tbody>
+    {%- for cle in ["refute", "trompeur", "conteste", "etabli"] %}
+      <tr><th scope="row">{{ m.badge(site.verdicts, cle) }}</th><td>Cartes{% for i in cartes %}{% if i.statut == cle %} <b>{{ loop.index }}</b>{% endif %}{% endfor %}</td></tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  <p>Les cartes 1 à 8 forment la sélection courte. Les petits numéros renvoient aux sources, en fin de kit.</p>
+  <ol class="reponses">
+  {%- for i in cartes %}
+    <li><h3><span class="numero">{{ loop.index }}</span> {{ i.enonce }}</h3><p>{{ m.badge(site.verdicts, i.statut) }} {{ i.texte | mdi | safe }}{% if i.nuance %} {{ i.nuance | mdi | safe }}{% endif %}</p></li>
+  {%- endfor %}
+  </ol>
+</section>
+{% endset %}{{ corps | typo | safe }}
+<section class="corrige sources-kit">
+  <h2>Sources</h2>
+  <ol>
+  {%- for s in page | sourcesDe %}
+    <li id="source-{{ loop.index }}"><a href="{{ s.url }}">{{ s.title | typo }}</a> <span>{{ s.url | domaine }}</span></li>
+  {%- endfor %}
+  </ol>
+  <p class="renvoi">Les adresses complètes sont dans la bibliographie du site : {{ site.url | replace("https://", "") }}/bibliographie/</p>
+</section>
+</main>
+</body>
+</html>

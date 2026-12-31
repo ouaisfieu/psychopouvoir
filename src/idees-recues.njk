@@ -6,7 +6,7 @@ chapo: "Le sujet attire les chiffres trop beaux. En voici vingt-deux, avec ce qu
 section: ressources
 permalink: /idees-recues/
 sansSommaire: true
-voir: [/concept/critique/, /matieres/attention-et-cognition/, /methode/]
+voir: [/kit/, /concept/critique/, /matieres/attention-et-cognition/, /methode/]
 ---
 {% import "macros.njk" as m %}
 <form class="filtres" data-filtre="#liste-idees" hidden><label>Chercher <input type="search" name="q"></label><label>Verdict <select name="statut"><option value="">Tous</option>{% for cle, v in site.verdicts %}<option value="{{ cle }}">{{ v.nom }}</option>{% endfor %}</select></label><output></output></form>
