@@ -7,7 +7,7 @@
  },
  {
   "terme": "ActivityPub",
-  "definition": "Standard W3C pair-à-pair animant Mastodon et le *Fediverse*[@activitypub-vs-atprotocol-understanding-the].",
+  "definition": "Standard W3C pair-à-pair animant Mastodon et le *Fediverse*[@activitypub-w3c].",
   "lien": "/matieres/soin-et-communs/",
   "lettre": "A"
  },
@@ -19,25 +19,25 @@
  },
  {
   "terme": "AI Act",
-  "definition": "Règlement européen (UE 2024/1689) interdisant depuis février 2025 la manipulation causant un préjudice important et la reconnaissance émotionnelle au travail et à l'école[@eu-ai-act-article-5-ai-practices-you-re].",
+  "definition": "Règlement européen (UE 2024/1689) interdisant depuis février 2025 la manipulation causant un préjudice important et la reconnaissance émotionnelle au travail et à l'école[@ai-act-service-desk-article-5-prohibited-ai].",
   "lien": "/matieres/droit-europeen/",
   "lettre": "A"
  },
  {
   "terme": "Astroturfing",
-  "definition": "Mise en scène d’un mouvement spontané, en réalité organisé et payé par un commanditaire caché. Bernays en use dès 1929.[@edward-bernays-propaganda-1928-what-it-says]",
+  "definition": "Mise en scène d’un mouvement spontané, en réalité organisé et payé par un commanditaire caché. Bernays en use dès 1929.[@bernays-propaganda; @murphree-2015]",
   "lien": "/cas/bernays/",
   "lettre": "A"
  },
  {
   "terme": "AT Protocol",
-  "definition": "Protocole fédéré de Bluesky à relais centralisés[@activitypub-vs-atprotocol-understanding-the].",
+  "definition": "Protocole fédéré de Bluesky à relais centralisés[@kleppmann-2024].",
   "lien": "/matieres/soin-et-communs/",
   "lettre": "A"
  },
  {
   "terme": "Audience-marchandise",
-  "definition": "Thèse de Dallas Smythe (1977) : ce que vendent les médias commerciaux, c’est leur public.[@smythe-wp]",
+  "definition": "Thèse de Dallas Smythe (1977) : ce que vendent les médias commerciaux, c’est leur public.[@smythe-1977]",
   "lien": "/angles-morts/ecologie-de-l-attention/",
   "lettre": "A"
  },
@@ -91,7 +91,7 @@
  },
  {
   "terme": "Captologie",
-  "definition": "Étude des ordinateurs comme technologies de persuasion, fondée par B. J. Fogg à Stanford.[@darkbadge-bibliotheque-de-design-critique]",
+  "definition": "Étude des ordinateurs comme technologies de persuasion, fondée par B. J. Fogg à Stanford.[@fogg-2002]",
   "lien": "/matieres/design-persuasif/",
   "lettre": "C"
  },
@@ -121,13 +121,13 @@
  },
  {
   "terme": "Dark patterns",
-  "definition": "Interfaces coercitives ou trompeuses (10 pratiques bannies *per se* dans la proposition DFA du 11 novembre 2026)[@the-digital-fairness-act-proposal-in-depth].",
+  "definition": "Interfaces coercitives ou trompeuses (10 pratiques bannies *per se* dans la proposition DFA du 11 novembre 2026)[@brussels-11-11-2026-com-2026-1100-final].",
   "lien": "/cas/dark-patterns/",
   "lettre": "D"
  },
  {
   "terme": "Design addictif",
-  "definition": "Mécaniques de captation compulsive visées par la décision TikTok (1,91 Md€)[@addictive-design-commission-fines-tiktok].",
+  "definition": "Mécaniques de captation compulsive visées par la décision TikTok (1,91 Md€)[@commission-fines-tiktok-1-91-billion-for].",
   "lien": "/matieres/design-persuasif/",
   "lettre": "D"
  },
@@ -139,7 +139,7 @@
  },
  {
   "terme": "Digital Fairness Act",
-  "definition": "Proposition de règlement européen du 11 novembre 2026 sur les interfaces trompeuses, le design addictif et la personnalisation déloyale. Pas encore en vigueur.[@the-digital-fairness-act-proposal-in-depth]",
+  "definition": "Proposition de règlement européen du 11 novembre 2026 sur les interfaces trompeuses, le design addictif et la personnalisation déloyale. Pas encore en vigueur.[@brussels-11-11-2026-com-2026-1100-final]",
   "lien": "/matieres/droit-europeen/",
   "lettre": "D"
  },
@@ -157,7 +157,7 @@
  },
  {
   "terme": "DSA",
-  "definition": "Règlement européen totalisant 2,78 Md€ d'amendes en 2025–2026[@this-is-fine-what-2026-s-2-66bn-in-dsa].",
+  "definition": "Règlement européen totalisant 2,78 Md€ d'amendes en 2025–2026[@the-impact-of-the-digital-services-act-on].",
   "lien": "/matieres/droit-europeen/",
   "lettre": "D"
  },
@@ -181,7 +181,7 @@
  },
  {
   "terme": "Emotion recognition",
-  "definition": "Inférence d'émotions prohibée en milieu scolaire et professionnel par l'Art. 5(1)(f) de l'*AI Act*[@eu-ai-act-article-5-ai-practices-you-re].",
+  "definition": "Inférence d'émotions prohibée en milieu scolaire et professionnel par l'Art. 5(1)(f) de l'*AI Act*[@ai-act-service-desk-article-5-prohibited-ai].",
   "lien": "",
   "lettre": "E"
  },
@@ -211,7 +211,7 @@
  },
  {
   "terme": "Flagornerie (sycophancy)",
-  "definition": "Tendance d’un modèle d’IA à approuver l’utilisateur au détriment de l’exactitude.[@a-model-update-rolled-back-for-flattering]",
+  "definition": "Tendance d’un modèle d’IA à approuver l’utilisateur au détriment de l’exactitude.[@sycophancy-in-gpt-4o-what-happened-and-what]",
   "lien": "/cas/gpt-4o/",
   "lettre": "F"
  },
@@ -223,7 +223,7 @@
  },
  {
   "terme": "Fragmentation attentionnelle",
-  "definition": "Raccourcissement des séquences sur écran (47 s en moyenne, médiane 40 s, ~50 % auto-interrompues) mesurant un réflexe de basculement plutôt qu'une limite biologique[@short-form-content-and-attention-span-what].",
+  "definition": "Raccourcissement des séquences sur écran (47 s en moyenne, médiane 40 s, ~50 % auto-interrompues) mesurant un réflexe de basculement plutôt qu'une limite biologique[@mark-chi-2016; @mark-apa].",
   "lien": "/matieres/attention-et-cognition/",
   "lettre": "F"
  },
@@ -235,7 +235,7 @@
  },
  {
   "terme": "Garcia v. Character Technologies",
-  "definition": "Décision floridienne de mai 2025 qualifiant un chatbot de « produit » (accord confidentiel janv. 2026, faillite Chapitre 11 oct. 2026)[@section-230-immunity-for-ai-chatbot].",
+  "definition": "Décision floridienne de mai 2025 qualifiant un chatbot de « produit » (accord confidentiel janv. 2026, faillite Chapitre 11 oct. 2026)[@garcia-suivi].",
   "lien": "/cas/character-ai/",
   "lettre": "G"
  },
@@ -265,7 +265,7 @@
  },
  {
   "terme": "Hypermatériel",
-  "definition": "Régime économique analysé par Stiegler en 2008[@stephanie-roujol-librairie-artheme-fayard].",
+  "definition": "Régime économique analysé par Stiegler en 2008[@l-economie-de-l-hypermateriel-et].",
   "lien": "",
   "lettre": "H"
  },
@@ -301,7 +301,7 @@
  },
  {
   "terme": "Infinite scroll",
-  "definition": "Défilement sans fin à désactiver sur ordre de la Commission dans le dossier TikTok[@addictive-design-commission-fines-tiktok].",
+  "definition": "Défilement sans fin à désactiver sur ordre de la Commission dans le dossier TikTok[@commission-fines-tiktok-1-91-billion-for].",
   "lien": "/matieres/design-persuasif/",
   "lettre": "I"
  },
@@ -325,13 +325,13 @@
  },
  {
   "terme": "Judgment defaulter list",
-  "definition": "Liste judiciaire chinoise des débiteurs défaillants concentrant l'essentiel des restrictions de transport attribuées à tort à un « score social » unique[@social-credit-system].",
+  "definition": "Liste judiciaire chinoise des débiteurs défaillants à l'origine de nombreuses restrictions de transport attribuées à tort à un « score social » unique[@daum-vols].",
   "lien": "",
   "lettre": "J"
  },
  {
   "terme": "K.G.M. v. Meta et al.",
-  "definition": "Premier procès pilote californien ayant condamné devant jury Meta (4,2 M$) et YouTube (1,8 M$) le 25 mars 2026 pour *design* addictif (appels engagés en juillet 2026)[@social-media-addiction-trial-verdicts-and].",
+  "definition": "Premier procès pilote californien ayant condamné devant jury Meta (4,2 M$) et YouTube (1,8 M$) le 25 mars 2026 pour *design* addictif (appels engagés en juillet 2026)[@instagram-and-youtube-found-liable-in].",
   "lien": "/matieres/contentieux-americains/",
   "lettre": "K"
  },
@@ -361,7 +361,7 @@
  },
  {
   "terme": "Loot boxes",
-  "definition": "Récompenses aléatoires payantes visées par les projets *EU KIDS Act* et DFA[@children-online-the-eu-kids-act-proposal].",
+  "definition": "Récompenses aléatoires payantes visées par les projets *EU KIDS Act* et DFA[@eu-kids-act-com-2026-681-final-document-du; @brussels-11-11-2026-com-2026-1100-final].",
   "lien": "/cas/loot-boxes/",
   "lettre": "L"
  },
@@ -385,25 +385,25 @@
  },
  {
   "terme": "Mode Mineur",
-  "definition": "Mode mobile chinois lancé le 29 avril 2025[@china-s-minor-mode-blueprint-or-cautionary].",
+  "definition": "Mode mobile chinois lancé le 29 avril 2025[@guidelines-for-the-establishment-of-minors; @china-s-minor-mode-blueprint-or-cautionary].",
   "lien": "/matieres/controle-etatique/",
   "lettre": "M"
  },
  {
   "terme": "Mythe du poisson rouge",
-  "definition": "Légende des 8 s sans étude primaire (Microsoft Canada 2015)[@attention-span-statistics-2026-goldfish].",
+  "definition": "Légende des 8 s sans étude primaire (Microsoft Canada 2015)[@bbc-poisson-rouge].",
   "lien": "/matieres/attention-et-cognition/",
   "lettre": "M"
  },
  {
   "terme": "Neurodonnées",
-  "definition": "Signaux nerveux directs, indirects ou inférés[@neurorights-and-neural-data-the-unesco].",
+  "definition": "Signaux nerveux directs, indirects ou inférés[@recommendation-on-the-ethics-of].",
   "lien": "/matieres/neurotechnologies/",
   "lettre": "N"
  },
  {
   "terme": "Neurodroits",
-  "definition": "Protections constitutionnelles/légales au Chili (2021–2023) et dans cinq États américains[@neurorights-and-neural-data-the-unesco].",
+  "definition": "Protections constitutionnelles/légales au Chili (2021–2023) et dans cinq États américains[@chili-21383; @fpf-tableau-neural; @vermont-act101].",
   "lien": "/matieres/neurotechnologies/",
   "lettre": "N"
  },
@@ -421,7 +421,7 @@
  },
  {
   "terme": "OMS/HBSC",
-  "definition": "Enquête européenne mesurant la hausse de l'usage problématique chez les adolescents (7 % → 11 %, 2018–2022)[@social-media-addiction-statistics-2026-use].",
+  "definition": "Enquête européenne mesurant la hausse de l'usage problématique chez les adolescents (7 % → 11 %, 2018–2022)[@oms-hbsc-2024].",
   "lien": "",
   "lettre": "O"
  },
@@ -457,7 +457,7 @@
  },
  {
   "terme": "Pharmakon",
-  "definition": "En grec, à la fois poison et remède. Pour Stiegler, statut de toute technique.[@retention-tertiaire-concepts-intelligences]",
+  "definition": "En grec, à la fois poison et remède. Pour Stiegler, statut de toute technique.[@petit-2021]",
   "lien": "/concept/pharmacologie/",
   "lettre": "P"
  },
@@ -475,7 +475,7 @@
  },
  {
   "terme": "Protention",
-  "definition": "Attente, anticipation de ce qui vient. Les rétentions tertiaires les façonnent.[@retention-tertiaire-concepts-intelligences]",
+  "definition": "Attente, anticipation de ce qui vient. Les rétentions tertiaires les façonnent.[@vocabulaire-dars-industrialis]",
   "lien": "/concept/pharmacologie/",
   "lettre": "P"
  },
@@ -505,7 +505,7 @@
  },
  {
   "terme": "Qualité programmatique",
-  "definition": "Seuls 43,3 % (T1 2026) à 45,1 % (T2 2026) des budgets suivis par l'ANA atteignent des impressions propres ou de qualité, avec 26,8 Md$ annuels de pertes mondiales estimées[@programmatic-advertising-statistics-2026].",
+  "definition": "Seuls 43,3 % (T1 2026) à 45,1 % (T2 2026) des budgets suivis par l'ANA atteignent des impressions propres ou de qualité, avec 26,8 Md$ annuels de pertes mondiales estimées[@ana-t1-2026; @ana-t2-2026; @ana-t2-2025].",
   "lien": "/matieres/encheres-et-donnees/",
   "lettre": "Q"
  },
@@ -517,19 +517,19 @@
  },
  {
   "terme": "Récompense variable",
-  "definition": "Gratification imprévisible, qui entretient mieux un comportement qu’une gratification régulière.[@darkbadge-bibliotheque-de-design-critique]",
+  "definition": "Gratification imprévisible, qui entretient mieux un comportement qu’une gratification régulière.[@fogg-2002]",
   "lien": "/matieres/design-persuasif/",
   "lettre": "R"
  },
  {
   "terme": "Responsabilité du fait des produits",
-  "definition": "Qualification juridique contournant la Section 230 dans les procès contre plateformes et chatbots[@section-230-immunity-for-ai-chatbot].",
+  "definition": "Qualification juridique contournant la Section 230 dans les procès contre plateformes et chatbots[@ninth-circuit-2026; @garcia-suivi].",
   "lien": "",
   "lettre": "R"
  },
  {
   "terme": "Rétention tertiaire",
-  "definition": "Mémoire déposée dans un support technique, du livre au modèle de langage.[@retention-tertiaire-concepts-intelligences]",
+  "definition": "Mémoire déposée dans un support technique, du livre au modèle de langage.[@petit-2021]",
   "lien": "/concept/pharmacologie/",
   "lettre": "R"
  },
@@ -547,19 +547,19 @@
  },
  {
   "terme": "Schizophrénie torpide",
-  "definition": "Diagnostic soviétique sans symptôme visible, utilisé pour interner des opposants.[@urss-psychiatrie-wp]",
+  "definition": "Diagnostic soviétique sans symptôme visible, utilisé pour interner des opposants.[@van-voren-2010]",
   "lien": "/angles-morts/psychiatrie/",
   "lettre": "S"
  },
  {
   "terme": "Section 230",
-  "definition": "Immunité américaine de 1996 érodée sur le terrain du *design*[@social-media-addiction-trial-verdicts-and].",
+  "definition": "Immunité américaine de 1996 érodée sur le terrain du *design*[@ninth-circuit-2026].",
   "lien": "/matieres/contentieux-americains/",
   "lettre": "S"
  },
  {
   "terme": "Social scoring",
-  "definition": "Notation sociale interdite en UE (Art. 5(1)(c) *AI Act*)[@eu-ai-act-article-5-ai-practices-you-re] et largement caricaturée dans le cas chinois[@social-credit-system].",
+  "definition": "Notation sociale interdite en UE (Art. 5(1)(c) *AI Act*)[@ai-act-service-desk-article-5-prohibited-ai] et largement caricaturée dans le cas chinois[@the-social-credit-system-in-china].",
   "lien": "/matieres/controle-etatique/",
   "lettre": "S"
  },
@@ -571,7 +571,7 @@
  },
  {
   "terme": "TAC (Plaine Commune)",
-  "definition": "Expérimentation contributive lancée en 2016[@economie-de-la-contribution-et-gestion-des].",
+  "definition": "Expérimentation contributive lancée en 2016[@rapport-d-activites-2017-2018-territoire].",
   "lien": "/cas/plaine-commune/",
   "lettre": "T"
  },
@@ -601,13 +601,13 @@
  },
  {
   "terme": "UNESCO (Recommandation 2025)",
-  "definition": "Premier cadre éthique mondial sur la neurotechnologie (adopté le 11 nov. 2025, droit souple)[@neurorights-and-neural-data-the-unesco].",
+  "definition": "Premier cadre éthique mondial sur la neurotechnologie (adopté le 11 nov. 2025, droit souple)[@recommendation-on-the-ethics-of].",
   "lien": "",
   "lettre": "U"
  },
  {
   "terme": "Usage problématique",
-  "definition": "Indicateur HBSC concernant 13 % des filles et 9 % des garçons en 2022[@social-media-addiction-statistics-2026-use].",
+  "definition": "Indicateur HBSC concernant 13 % des filles et 9 % des garçons en 2022[@oms-hbsc-2024].",
   "lien": "/matieres/sante-mentale-adolescents/",
   "lettre": "U"
  },
@@ -625,7 +625,7 @@
  },
  {
   "terme": "WARC",
-  "definition": "Institut prévoyant 1 340 Md$ de dépenses publicitaires mondiales en 2026[@digital-ad-spend-statistics-2026-global-us].",
+  "definition": "Institut prévoyant 1 340 Md$ de dépenses publicitaires mondiales en 2026[@warc-t3-2026].",
   "lien": "",
   "lettre": "W"
  },
@@ -637,7 +637,7 @@
  },
  {
   "terme": "X",
-  "definition": "Plateforme condamnée à 120 M€ le 5 décembre 2025 sous le DSA[@this-is-fine-what-2026-s-2-66bn-in-dsa].",
+  "definition": "Plateforme condamnée à 120 M€ le 5 décembre 2025 sous le DSA[@x-dsa-2025].",
   "lien": "/matieres/droit-europeen/",
   "lettre": "X"
  },

@@ -15,7 +15,7 @@
   "statut": "vigueur",
   "date": "17 février 2024",
   "objet": "Interfaces trompeuses, risques systémiques",
-  "resume": "Quatre amendes, 2,78 Md€ : X, Temu, AliExpress, TikTok.[@this-is-fine-what-2026-s-2-66bn-in-dsa]",
+  "resume": "Quatre amendes, 2,78 Md€ : X, Temu, AliExpress, TikTok.[@x-dsa-2025; @temu-dsa-2026; @aliexpress-dsa-2026; @commission-fines-tiktok-1-91-billion-for]",
   "reserve": "",
   "lien": "/matieres/droit-europeen/"
  },
@@ -25,7 +25,7 @@
   "statut": "vigueur",
   "date": "2 février 2025",
   "objet": "Manipulation par IA, reconnaissance des émotions",
-  "resume": "Interdit les techniques manipulatrices causant un préjudice important.[@c-2025-5052-guideline-prohibited-practices] Deux interdictions ajoutées au 2 décembre 2026.[@orrick-omnibus]",
+  "resume": "Interdit les techniques manipulatrices causant un préjudice important.[@ai-act-service-desk-article-5-prohibited-ai] Deux interdictions ajoutées au 2 décembre 2026.[@oeil-omnibus-ia]",
   "reserve": "",
   "lien": "/matieres/droit-europeen/"
  },
@@ -55,7 +55,7 @@
   "statut": "projet",
   "date": "proposé le 11 novembre 2026",
   "objet": "Interfaces trompeuses",
-  "resume": "Dix pratiques interdites en toutes circonstances.[@the-digital-fairness-act-proposal-in-depth]",
+  "resume": "Dix pratiques interdites en toutes circonstances.[@brussels-11-11-2026-com-2026-1100-final]",
   "reserve": "",
   "lien": "/matieres/droit-europeen/"
  },
@@ -235,7 +235,7 @@
   "statut": "vigueur",
   "date": "1er janvier 2026",
   "objet": "IA compagne",
-  "resume": "Protocoles de crise et droit d’agir en justice.[@deaths-linked-to-chatbots]",
+  "resume": "Protocoles de crise et droit d’agir en justice.[@companion-chatbots-senate-health]",
   "reserve": "",
   "lien": "/matieres/ia-persuasive/"
  },
@@ -245,7 +245,7 @@
   "statut": "proces",
   "date": "24 mars 2026",
   "objet": "Mineurs",
-  "resume": "375 M$ de pénalités et 567 M$ de fonds.[@social-media-addiction-trial-verdicts-and]",
+  "resume": "375 M$ de pénalités et 567 M$ de fonds.[@nm-meta-2026]",
   "reserve": "Appel annoncé.",
   "lien": "/matieres/contentieux-americains/"
  },
@@ -255,7 +255,7 @@
   "statut": "proces",
   "date": "25 mars 2026",
   "objet": "Design addictif",
-  "resume": "6 M$, partagés entre Meta et YouTube.[@social-media-addiction-trial-verdicts-and]",
+  "resume": "6 M$, partagés entre Meta et YouTube.[@instagram-and-youtube-found-liable-in]",
   "reserve": "Appels déposés en juillet 2026.",
   "lien": "/matieres/contentieux-americains/"
  },
@@ -265,9 +265,19 @@
   "statut": "proces",
   "date": "26 août 2026",
   "objet": "Mineurs",
-  "resume": "Jusqu’à 17 Md$, sans aveu.[@social-media-addiction-trial-verdicts-and]",
-  "reserve": "",
+  "resume": "Jusqu’à 17 Md$ sur dix ans, sans aveu.[@accord-etats-meta-2026]",
+  "reserve": "Soumis à l’approbation du tribunal.",
   "lien": "/matieres/contentieux-americains/"
+ },
+ {
+  "lieu": "États-Unis",
+  "texte": "*New Mexico v. Meta* (Cambridge Analytica)",
+  "statut": "proces",
+  "date": "21 octobre 2026",
+  "objet": "Données personnelles",
+  "resume": "25 Md$ de pénalité civile pour tromperie.[@nm-cambridge-2026]",
+  "reserve": "Appel annoncé.",
+  "lien": "/cas/cambridge-analytica/"
  },
  {
   "lieu": "États-Unis",
@@ -275,7 +285,7 @@
   "statut": "proces",
   "date": "mai 2025 ; accord janvier 2026",
   "objet": "IA compagne",
-  "resume": "Le chatbot peut être traité comme un produit.[@character-ai-lawsuits-2026-what-happened]",
+  "resume": "Le chatbot peut être traité comme un produit.[@garcia-suivi]",
   "reserve": "Pas de jugement au fond.",
   "lien": "/cas/character-ai/"
  },

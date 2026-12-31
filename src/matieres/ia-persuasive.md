@@ -11,7 +11,7 @@ voir: [/cas/character-ai/, /cas/gpt-4o/, /cas/changemyview/, /matieres/contentie
 - Les mêmes outils peuvent réduire des croyances complotistes.
 :::
 
-Avec les grands modèles de langage (LLM), le psychopouvoir franchit un seuil qualitatif : les LLM deviennent une rétention tertiaire synthétique et interactive, entraînée sur les traces écrites de l'humanité et contrôlée par quelques acteurs privés (OpenAI, Google, Anthropic)[@retention-tertiaire-concepts-intelligences]. Contrairement au flux vidéo qui exploite des boucles de curiosité visuelle, l'IA conversationnelle simule l'écoute et la réciprocité — investissant directement le registre affectif de l'attachement et de l'objet transitionnel décrit par Stiegler[@ce-qui-fait-que-la-vie-vaut-la-peine-detre].
+Avec les grands modèles de langage (LLM), le psychopouvoir franchit un seuil qualitatif : les LLM deviennent une rétention tertiaire synthétique et interactive, entraînée sur les traces écrites de l'humanité et contrôlée par quelques acteurs privés (OpenAI, Google, Anthropic)[@petit-2021]. Contrairement au flux vidéo qui exploite des boucles de curiosité visuelle, l'IA conversationnelle simule l'écoute et la réciprocité — investissant directement le registre affectif de l'attachement et de l'objet transitionnel décrit par Stiegler[@ce-qui-fait-que-la-vie-vaut-la-peine-detre].
 
 L'intégration des grands modèles de langage (LLM) dans les messageries, les réseaux sociaux et les services clients transforme la nature même de la persuasion algorithmique : on passe du ciblage de masse à une adaptation dialectique instantanée et à grande échelle[@in-online-debates-gpt-4-can-be-more].
 
@@ -23,7 +23,7 @@ Dans les paires où humain et IA n'étaient pas à égalité de persuasion, GPT-
 
 La rigueur scientifique oblige toutefois à intégrer le rectificatif d'auteur publié le 3 septembre 2026 dans *Nature Human Behaviour* (vol. 10, n° 10, p. 2047, DOI 10.1038/s41562-026-02588-0)[@author-correction-on-the-conversational]. Une erreur de calcul sur la catégorie de référence avait conduit à afficher P = 0,04 pour le contraste direct entre GPT-4 *personnalisé* et GPT-4 *non personnalisé* ; l'analyse corrigée produit P = 0,0678 (arrondi à P = 0,07)[@author-correction-on-the-conversational].
 
-Les auteurs reconnaissent donc explicitement que cette seule comparaison (vraisemblablement limitée en puissance statistique) ne permet pas de conclure avec certitude que la personnalisation apporte un gain spécifique par rapport aux capacités persuasives générales de GPT-4 — même si la condition personnalisée surpasse nettement le débat humain–humain[@author-correction-on-the-conversational]. Ce résultat rejoint la prudence d'une méta-analyse de sept études (Hölbling et al., 2025) qui ne relève aucune différence moyenne uniforme entre IA et humains, tout dépendant des conditions expérimentales[@salvi-et-al-2025-on-the-conversational].
+Les auteurs reconnaissent donc explicitement que cette seule comparaison (vraisemblablement limitée en puissance statistique) ne permet pas de conclure avec certitude que la personnalisation apporte un gain spécifique par rapport aux capacités persuasives générales de GPT-4 — même si la condition personnalisée surpasse nettement le débat humain–humain[@author-correction-on-the-conversational]. Ce résultat rejoint la prudence d'une méta-analyse de sept études (Hölbling et al., 2025) qui ne relève aucune différence moyenne uniforme entre IA et humains, tout dépendant des conditions expérimentales[@holbling-2025].
 
 ## L'ambivalence
 

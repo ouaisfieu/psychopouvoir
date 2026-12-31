@@ -27,7 +27,7 @@
   "annee": 1928,
   "date": "1928",
   "titre": "Edward Bernays, *Propaganda*",
-  "texte": "Le métier s’expose à visage découvert.[@edward-bernays-propaganda-1928-what-it-says]",
+  "texte": "Le métier s’expose à visage découvert.[@bernays-propaganda]",
   "theme": "idees",
   "lien": "/cas/bernays/"
  },
@@ -35,7 +35,7 @@
   "annee": 1929,
   "date": "31 mars 1929",
   "titre": "Les « Torches de la liberté »",
-  "texte": "Un cigarettier emprunte le langage de l’émancipation.[@edward-bernays-propaganda-1928-what-it-says]",
+  "texte": "Un cigarettier emprunte le langage de l’émancipation.[@murphree-2015]",
   "theme": "cas",
   "lien": "/cas/bernays/"
  },
@@ -83,7 +83,7 @@
   "annee": 1954,
   "date": "juin 1954",
   "titre": "Coup d’État au Guatemala",
-  "texte": "Précédé par une campagne de presse de Bernays pour United Fruit.[@edward-bernays-propaganda-1928-what-it-says]",
+  "texte": "Précédé par une campagne de presse de Bernays pour United Fruit.[@wooster-guatemala]",
   "theme": "cas",
   "lien": "/cas/guatemala/"
  },
@@ -131,7 +131,7 @@
   "annee": 1977,
   "date": "1977",
   "titre": "Dallas Smythe et l’audience-marchandise",
-  "texte": "Le vrai produit des médias est leur public.[@smythe-wp]",
+  "texte": "Le vrai produit des médias est leur public.[@smythe-1977]",
   "theme": "idees",
   "lien": "/angles-morts/ecologie-de-l-attention/"
  },
@@ -171,7 +171,7 @@
   "annee": 1990,
   "date": "1990",
   "titre": "Deleuze, « Post-scriptum sur les sociétés de contrôle »",
-  "texte": "Du confinement à la modulation continue.[@le-psychopouvoir-concept-philo-page]",
+  "texte": "Du confinement à la modulation continue.[@vocabulaire-dars-industrialis; @sign-l-gouvernementalite-algorithmique-et]",
   "theme": "idees",
   "lien": "/concept/foucault-deleuze/"
  },
@@ -179,7 +179,7 @@
   "annee": 2003,
   "date": "2003",
   "titre": "B. J. Fogg, *Persuasive Technology*",
-  "texte": "La captologie devient un manuel.[@darkbadge-bibliotheque-de-design-critique]",
+  "texte": "La captologie devient un manuel.[@fogg-2002]",
   "theme": "plateformes",
   "lien": "/matieres/design-persuasif/"
  },
@@ -187,7 +187,7 @@
   "annee": 2004,
   "date": "2004",
   "titre": "Lazzarato et la noopolitique ; Le Lay et le « temps de cerveau »",
-  "texte": "La même année, un philosophe et un patron de télévision nomment la chose.[@noo-politique-spinoziste-yves-citton; @interview-realisee-par-christophe-diprima]",
+  "texte": "La même année, un philosophe et un patron de télévision nomment la chose.[@noo-politique-spinoziste-yves-citton; @le-lay-an]",
   "theme": "idees",
   "lien": "/cas/le-lay-tf1/"
  },
@@ -283,7 +283,7 @@
   "annee": 2018,
   "date": "25 avril 2018",
   "titre": "La Belgique qualifie les coffres à butin de jeux de hasard",
-  "texte": "[@enforcement-and-investigations-deceptive]",
+  "texte": "[@cjh-loot-boxes-2018; @rtbf-loot-boxes]",
   "theme": "droit",
   "lien": "/cas/loot-boxes/"
  },
@@ -299,7 +299,7 @@
   "annee": 2020,
   "date": "2 octobre 2020",
   "titre": "L’ICO clôt son enquête sur Cambridge Analytica",
-  "texte": "Des outils courants, des promesses exagérées.[@microtargeting-voters-in-the-2016-u-s]",
+  "texte": "Des outils courants, des promesses exagérées.[@ico-2020]",
   "theme": "droit",
   "lien": "/cas/cambridge-analytica/"
  },
@@ -355,7 +355,7 @@
   "annee": 2024,
   "date": "17 février 2024",
   "titre": "Le DSA s’applique à toutes les plateformes",
-  "texte": "[@eu-digital-services-act-article-25-dark]",
+  "texte": "[@dsa-texte]",
   "theme": "droit",
   "lien": "/matieres/droit-europeen/"
  },
@@ -379,7 +379,7 @@
   "annee": 2025,
   "date": "2 février 2025",
   "titre": "Les interdictions de l’AI Act s’appliquent",
-  "texte": "Dont la reconnaissance des émotions au travail et à l’école.[@eu-ai-act-article-5-ai-practices-you-re]",
+  "texte": "Dont la reconnaissance des émotions au travail et à l’école.[@ai-act-service-desk-article-5-prohibited-ai]",
   "theme": "droit",
   "lien": "/matieres/droit-europeen/"
  },
@@ -387,7 +387,7 @@
   "annee": 2025,
   "date": "avril 2025",
   "titre": "GPT-4o, retiré pour flagornerie ; l’affaire r/changemyview",
-  "texte": "Deux façons de découvrir ce que peut une IA qui parle.[@a-model-update-rolled-back-for-flattering; @nbc-reddit]",
+  "texte": "Deux façons de découvrir ce que peut une IA qui parle.[@sycophancy-in-gpt-4o-what-happened-and-what; @nbc-reddit]",
   "theme": "cas",
   "lien": "/cas/gpt-4o/"
  },
@@ -411,7 +411,7 @@
   "annee": 2025,
   "date": "11 novembre 2025",
   "titre": "L’UNESCO adopte la Recommandation sur les neurotechnologies",
-  "texte": "[@unesco-adopts-first-global-ethical-standard]",
+  "texte": "[@ethics-of-neurotechnology-unesco-adopts-the]",
   "theme": "droit",
   "lien": "/matieres/neurotechnologies/"
  },
@@ -419,7 +419,7 @@
   "annee": 2025,
   "date": "5 décembre 2025",
   "titre": "Première amende DSA : X, 120 M€",
-  "texte": "[@addictive-design-commission-fines-tiktok]",
+  "texte": "[@x-dsa-2025]",
   "theme": "droit",
   "lien": "/matieres/droit-europeen/"
  },
@@ -451,7 +451,7 @@
   "annee": 2026,
   "date": "24-25 mars 2026",
   "titre": "Premiers verdicts contre Meta et YouTube",
-  "texte": "Appels en cours.[@social-media-addiction-trial-verdicts-and]",
+  "texte": "Appels en cours.[@meta-and-youtube-designed-addictive; @instagram-and-youtube-found-liable-in]",
   "theme": "droit",
   "lien": "/matieres/contentieux-americains/"
  },
@@ -483,15 +483,23 @@
   "annee": 2026,
   "date": "17 septembre 2026",
   "titre": "Proposition du KIDS Act européen",
-  "texte": "[@proposal-for-the-eu-kids-act-keeping]",
+  "texte": "[@proposal-for-eu-kids-act-eu-keeping]",
   "theme": "droit",
   "lien": "/matieres/droit-europeen/"
  },
  {
   "annee": 2026,
+  "date": "21 octobre 2026",
+  "titre": "Cambridge Analytica : Meta condamné à 25 Md$ au Nouveau-Mexique",
+  "texte": "Un juge d’État sanctionne la tromperie sur les données. Meta annonce un appel.[@nm-cambridge-2026]",
+  "theme": "droit",
+  "lien": "/cas/cambridge-analytica/"
+ },
+ {
+  "annee": 2026,
   "date": "11 novembre 2026",
   "titre": "Proposition du *Digital Fairness Act*",
-  "texte": "[@the-digital-fairness-act-proposal-in-depth]",
+  "texte": "[@making-your-online-experience-fairer]",
   "theme": "droit",
   "lien": "/matieres/droit-europeen/"
  },
@@ -531,7 +539,7 @@
   "annee": 2027,
   "date": "2 décembre 2027",
   "titre": "AI Act : systèmes à haut risque de l’annexe III",
-  "texte": "[@orrick-omnibus]",
+  "texte": "[@oeil-omnibus-ia]",
   "theme": "avenir",
   "lien": "/matieres/droit-europeen/"
  },

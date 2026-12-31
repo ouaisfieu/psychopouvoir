@@ -23,7 +23,7 @@ La troisième condition est la plus souvent oubliée. Avant d'écrire qu'un disp
 | **Conception** : que fait l'interface ? | Observation, audit, décisions des régulateurs | Confondre une fonction gênante avec une fonction trompeuse |
 | **Effet** : que se passe-t-il chez les personnes ? | Essais randomisés, études longitudinales, méta-analyses | Prendre une corrélation, ou un discours commercial, pour une preuve |
 
-L'affaire TikTok montre l'intérêt de cette séparation. La Commission européenne sanctionne une **conception** et un défaut d'évaluation des risques, pas un effet médical démontré sur chaque personne.[@commission-fines-tiktok-1-91-billion-for] L'affaire Cambridge Analytica montre l'inverse : une **intention** affichée et une collecte illicite, sans **effet** électoral établi.[@microtargeting-voters-in-the-2016-u-s]
+L'affaire TikTok montre l'intérêt de cette séparation. La Commission européenne sanctionne une **conception** et un défaut d'évaluation des risques, pas un effet médical démontré sur chaque personne.[@commission-fines-tiktok-1-91-billion-for] L'affaire Cambridge Analytica montre l'inverse : une **intention** affichée et une collecte illicite, sans **effet** électoral établi.[@ico-2020; @microtargeting-voters-in-the-2016-u-s]
 
 La [grille de diagnostic](/grille/) applique ces conditions, pas à pas, au dispositif de votre choix.
 

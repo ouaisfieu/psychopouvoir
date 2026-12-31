@@ -17,7 +17,7 @@ Herbert Simon s'intéressait à la conception des organisations. Un système inf
 
 ## Smythe : le public comme marchandise
 
-En 1977, l'économiste canadien Dallas Smythe reproche au marxisme occidental un point aveugle, les communications. Ce que vend un média commercial n'est pas un programme : c'est un public, livré aux annonceurs. Regarder devient une forme de travail non payé.[@smythe-wp]
+En 1977, l'économiste canadien Dallas Smythe reproche au marxisme occidental un point aveugle, les communications. Ce que vend un média commercial n'est pas un programme : c'est un public, livré aux annonceurs. Regarder devient une forme de travail non payé.[@smythe-1977]
 
 Vingt-sept ans plus tard, le [PDG de TF1](/cas/le-lay-tf1/) lui donne raison sans le citer.
 

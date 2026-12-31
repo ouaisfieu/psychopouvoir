@@ -19,9 +19,9 @@ Sedgwick reste aussi un garde-fou. Il critiquait l'antipsychiatrie parce qu'à f
 
 ## Quand la dissidence devient un symptôme : l'URSS
 
-La « schizophrénie torpide », élaborée par l'école du psychiatre Andreï Snejnevski, permettait de diagnostiquer des personnes sans hallucination ni délire. Le « délire de réformisme » pouvait en être un signe.[@urss-psychiatrie-wp] Des opposants comme Vladimir Boukovski et Natalia Gorbanevskaïa ont été internés à ce titre.[@graber-2019]
+La « schizophrénie torpide », élaborée par l'école du psychiatre Andreï Snejnevski, permettait de diagnostiquer des personnes sans hallucination ni délire. Le « délire de réformisme » pouvait en être un signe.[@van-voren-2010] Des opposants comme Vladimir Boukovski et Natalia Gorbanevskaïa ont été internés à ce titre.[@graber-2019]
 
-L'ampleur exacte est discutée. Les estimations vont d'environ 2 000 personnes dans cinq hôpitaux-prisons à au moins 20 000 au total. L'Association mondiale de psychiatrie a condamné ces pratiques à plusieurs reprises à partir de 1977. En 1988 et 1989, un à deux millions de personnes ont été retirées des registres psychiatriques.[@urss-psychiatrie-wp]
+L'ampleur exacte est discutée. Une commission de 1994-1995 a retrouvé environ 2 000 cas dans cinq hôpitaux-prisons de Russie ; le psychiatre Robert van Voren parle de milliers d'internements politiques.[@van-voren-2010] D'autres estimations montent à 20 000. L'Association mondiale de psychiatrie a condamné ces pratiques à plusieurs reprises à partir de 1977. En 1988 et 1989, un à deux millions de personnes ont été retirées des registres psychiatriques.[@urss-psychiatrie-wp]
 
 ## Chine : une pratique qui dure
 

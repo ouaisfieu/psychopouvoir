@@ -2,22 +2,22 @@
  {
   "enonce": "« Notre attention est tombée à 8 secondes, moins qu’un poisson rouge. »",
   "statut": "refute",
-  "texte": "Le chiffre vient d’une diapositive marketing de Microsoft Canada (2015) qui citait un site sans étude. La BBC a remonté la piste en 2017 : rien.[@attention-span-statistics-2026-goldfish]",
-  "nuance": "Les poissons rouges servent justement de modèle en apprentissage, car ils se souviennent pendant des jours.[@attention-span-statistics-2026-90-facts-and]",
+  "texte": "Le chiffre vient d’un rapport marketing de Microsoft Canada (2015) qui citait un site sans étude. La BBC a remonté la piste en 2017 : rien.[@bbc-poisson-rouge]",
+  "nuance": "Les poissons rouges servent justement de modèle en apprentissage, car ils se souviennent pendant des jours.[@gee-1994]",
   "lien": "/matieres/attention-et-cognition/"
  },
  {
   "enonce": "« Après une interruption, il faut 23 minutes pour retrouver sa concentration. »",
   "statut": "trompeur",
-  "texte": "Le chiffre de 23 minutes et 15 secondes désigne le délai avant de **reprendre une tâche**, après en avoir fait environ deux autres. Pas le temps de se reconcentrer.[@average-human-attention-span-the-real]",
+  "texte": "Le chiffre de 23 minutes et 15 secondes désigne le délai avant de **reprendre une tâche**, après en avoir fait environ deux autres. Pas le temps de se reconcentrer.[@mark-gallup-2006]",
   "nuance": "",
   "lien": "/matieres/attention-et-cognition/"
  },
  {
   "enonce": "« Le temps passé sur un écran avant d’en changer est tombé à 47 secondes. »",
   "statut": "etabli",
-  "texte": "C’est mesuré par Gloria Mark et retrouvé par d’autres équipes, au travail sur ordinateur.[@attention-span-statistics-2026-goldfish]",
-  "nuance": "Cela décrit une habitude de bascule, à moitié spontanée, et non une capacité perdue.[@short-form-content-and-attention-span-what]",
+  "texte": "C’est mesuré par Gloria Mark et retrouvé par d’autres équipes, au travail sur ordinateur.[@mark-chi-2016; @mark-apa]",
+  "nuance": "Cela décrit une habitude de bascule, à moitié spontanée, et non une capacité perdue.[@mark-apa]",
   "lien": "/matieres/attention-et-cognition/"
  },
  {
@@ -30,7 +30,7 @@
  {
   "enonce": "« Cambridge Analytica a fait élire Trump et gagner le Brexit. »",
   "statut": "refute",
-  "texte": "Aucune preuve convaincante d’un effet décisif. L’autorité britannique décrit des outils courants et des promesses exagérées.[@microtargeting-voters-in-the-2016-u-s]",
+  "texte": "Aucune preuve convaincante d’un effet décisif. L’autorité britannique décrit des outils courants et des promesses exagérées.[@ico-2020; @microtargeting-voters-in-the-2016-u-s]",
   "nuance": "La collecte illicite des données, elle, est établie.[@cambridge-analytica-and-micro-targeting]",
   "lien": "/cas/cambridge-analytica/"
  },
@@ -45,27 +45,27 @@
   "enonce": "« Les nudges permettent de piloter les foules. »",
   "statut": "refute",
   "texte": "Après correction du biais de publication, aucune preuve d’un effet moyen ne subsiste.[@no-evidence-for-nudging-after-adjusting-for]",
-  "nuance": "Les options par défaut et les obstacles à la sortie, eux, pèsent réellement.[@a-meta-analysis-put-nudges-at-d-0-43]",
+  "nuance": "Les options par défaut et les obstacles à la sortie, eux, pèsent réellement.[@mertens-2022]",
   "lien": "/matieres/sciences-comportementales/"
  },
  {
   "enonce": "« En Chine, chaque citoyen a une note de crédit social. »",
   "statut": "refute",
-  "texte": "Il n’existe pas de score unique. Le système est fait de registres dispersés, tournés vers les entreprises autant que vers les personnes.[@social-credit-system; @the-social-credit-system-in-china]",
+  "texte": "Il n’existe pas de score unique. Le système est fait de registres dispersés, tournés vers les entreprises autant que vers les personnes.[@the-social-credit-system-in-china; @trust-the-process-evaluating-china-s-social]",
   "nuance": "Cela n’exclut ni la surveillance ni la répression.",
   "lien": "/matieres/controle-etatique/"
  },
  {
   "enonce": "« Le neuromarketing a trouvé le bouton d’achat du cerveau. »",
   "statut": "refute",
-  "texte": "Une même zone du cerveau sert à plusieurs fonctions. En déduire une envie d’acheter est un sophisme connu, l’inférence inverse.[@inferring-mental-states-from-neuroimaging; @criticism-of-neuromarketing-ethical]",
+  "texte": "Une même zone du cerveau sert à plusieurs fonctions. En déduire une envie d’acheter est un sophisme connu, l’inférence inverse.[@inferring-mental-states-from-neuroimaging; @neuromarketing-the-hope-and-hype-of]",
   "nuance": "",
   "lien": "/cas/neuromarketing/"
  },
  {
   "enonce": "« Un message subliminal peut vous faire acheter. »",
   "statut": "refute",
-  "texte": "L’expérience fondatrice de 1957 a été reconnue sans valeur par son auteur.[@vicary-wp]",
+  "texte": "L’expérience fondatrice de 1957 a été reconnue sans valeur par son auteur.[@rogers-1992; @vicary-wp]",
   "nuance": "Il existe de petits effets de laboratoire, brefs et dépendants d’un besoin déjà présent.[@subliminal-sciam]",
   "lien": "/cas/vicary/"
  },
@@ -86,7 +86,7 @@
  {
   "enonce": "« Les “Torches de la liberté” ont fait fumer les Américaines du jour au lendemain. »",
   "statut": "trompeur",
-  "texte": "La mise en scène est réelle. L’ampleur de son succès est en partie une légende entretenue par Bernays.[@edward-bernays-propaganda-1928-what-it-says]",
+  "texte": "La mise en scène est réelle. L’ampleur de son succès est en partie une légende entretenue par Bernays.[@murphree-2015]",
   "nuance": "",
   "lien": "/cas/bernays/"
  },
@@ -135,7 +135,7 @@
  {
   "enonce": "« La publicité ciblée est d’une précision redoutable. »",
   "statut": "trompeur",
-  "texte": "Moins de la moitié des dépenses programmatiques suivies aux États-Unis atteignent des impressions de qualité.[@programmatic-advertising-statistics-2026]",
+  "texte": "Moins de la moitié des dépenses programmatiques suivies aux États-Unis atteignent des impressions de qualité.[@ana-t2-2026]",
   "nuance": "La fuite de données est massive, l’efficacité beaucoup moins.",
   "lien": "/matieres/encheres-et-donnees/"
  },

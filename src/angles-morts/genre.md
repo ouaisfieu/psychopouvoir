@@ -25,8 +25,8 @@ Foucault, relu par Prozorov, y voit une **contre-manœuvre**. En fournissant au 
 
 | Domaine | Écart observé | Source |
 | --- | --- | --- |
-| Usage problématique des réseaux (HBSC 2022) | 13 % des filles, 9 % des garçons |[@social-media-addiction-statistics-2026-use] |
-| Risque de jeu vidéo problématique | 7 % des filles, 16 % des garçons |[@social-media-addiction-statistics-2026] |
+| Usage problématique des réseaux (HBSC 2022) | 13 % des filles, 9 % des garçons |[@oms-hbsc-2024] |
+| Risque de jeu vidéo problématique | 7 % des filles, 16 % des garçons |[@oms-hbsc-2024] |
 | Temps sur les réseaux et la vidéo, femmes de 16 à 24 ans | 3 h 40 par jour |[@average-time-spent-on-social-media-in-2026] |
 | Antidépresseurs en Belgique | 59,1 % de femmes |[@mc-antidep] |
 | Invalidité pour troubles mentaux en Belgique (2025) | environ 61 % de femmes |[@invalidite-2025] |
