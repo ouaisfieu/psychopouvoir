@@ -4,29 +4,45 @@ section: matieres
 estIndex: true
 title: "Matières transversales"
 nav: Matières
-chapo: "Dix-huit entrées pour passer du mot aux choses : l'argent, les données, le sommeil, le travail, la guerre, le cerveau et le droit."
+chapo: "Dix-huit entrées pour passer du mot aux choses : l'argent, les données, le sommeil, le travail, la guerre, le cerveau et le droit. Avec, pour chacune, ce qui est prouvé et ce qui ne l'est pas."
 ---
-Ce dossier propose une synthèse critique du psychopouvoir — concept forgé par Bernard Stiegler pour désigner la captation industrielle et technique de l'attention, de l'affectivité et des appareils psychiques[@tous-les-livres-de-bernard-stiegler-booknode] — ainsi que des douze matières transversales qui le structurent et le contestent au 31 décembre 2026. À la croisée de la philosophie de la technique, de l'économie politique des plateformes, de la psychologie développementale, des sciences cognitives, de l'intelligence artificielle persuasive, de la géopolitique de la guerre cognitive, des neurotechnologies et du droit comparé, l'analyse montre comment le modèle hyperindustriel convertit le temps humain disponible en actif financier négociable, au prix de risques systémiques documentés pour la santé mentale juvénile, la cohésion démocratique et l'intégrité cognitive[@bernard-stiegler-philomonaco].
+Un concept ne vaut que par ce qu'il permet de voir. Ces dossiers prennent « psychopouvoir » au mot et vérifient, matière par matière, ce qui se passe quand on compte, compare et teste. Trois constats reviennent presque partout.
 
-Deux basculements empiriques majeurs jalonnent l'état des lieux arrêté fin 2026. Sur le plan infrastructurel, un triopole publicitaire — Alphabet, Meta et Amazon — capte désormais près de trois cinquièmes du marché hors Chine (prévision de 59,7 % des dépenses publicitaires mondiales hors Chine selon WARC ; prévision semestrielle de 57,6 % des revenus publicitaires hors Chine selon WPP Media) et une prévision de 62,3 % des dépenses publicitaires numériques mondiales selon EMARKETER (sur la base des revenus numériques nets de ces trois acteurs), adossé à 5,81 milliards d'identités actives sur les réseaux sociaux et à près de 668 millions d'années humaines cumulées de consommation annuelle[@thedesk-warc; @wpp-juin-2026; @emarketer-triopole; @global-social-media-statistics-datareportal].
+1. **La captation est mieux prouvée que la manipulation.** On sait que des interfaces prolongent l'usage au-delà de ce que les gens souhaitent. On ne sait presque jamais démontrer qu'elles changent leurs opinions.
+1. **Le ciblage est surestimé.** Profils publicitaires, messages électoraux, IA personnalisée : dans les trois cas, connaître la personne ajoute moins qu'on ne le croit.
+1. **Ce qui agit le plus se remarque le moins.** Un réglage par défaut, un score, une règle modifiée sans préavis pèsent davantage qu'un message.
 
-Sur le plan normatif, la régulation s'est déplacée du contrôle des contenus vers le procès de l'architecture psychotechnique elle-même : adoption de la Recommandation de l'UNESCO sur l'éthique des neurotechnologies (novembre 2025), application de l'article 5 du règlement européen sur l'IA (février 2025), premières interdictions nationales d'accès aux réseaux sociaux pour les mineurs (Australie dès décembre 2025, Grèce au 1er janvier 2027) et amende record de 1,91 milliard d'euros infligée à TikTok par la Commission européenne le 17 décembre 2026 pour conception addictive[@commission-fines-tiktok-1-91-billion-for].
+::: note
+**Cette synthèse est la nôtre.** Chaque dossier en donne les pièces, y compris celles qui nous contredisent.
+:::
 
 ## Vue d'ensemble
 
-| Matière transversale | Objet capté ou gouverné | Mécanisme central | Repère empirique majeur (2025–2026) | Tension épistémologique ou normative |
-| --- | --- | --- | --- | --- |
-| Philosophie de la technique | Attention, désir, individuation | Psychotechnologies et prolétarisation | *Prendre soin 1* (2008) ; crise de la « valeur esprit »[@tous-les-livres-de-bernard-stiegler-booknode] | Ambivalence pharmacologique (poison et remède) |
-| Économie publicitaire | Temps de conscience disponible | Enchères algorithmiques et ciblage | 59,7 % des dépenses mondiales hors Chine au triopole (WARC)[@thedesk-warc] | Divergences méthodologiques entre agences (1 000 à 1 340 Md$) |
-| Économie des créateurs | Travail affectif et expressif | Partage asymétrique et dépendance au flux | ~4 % des créateurs dépassent 100 000 $/an (Goldman Sachs, 2023)[@the-creator-economy-could-approach-half-a] | Projection 2027 (480 Md$) souvent recyclée sans mise à jour |
-| Démographie numérique | Budgets-temps quotidiens | Captation multiplateforme et vidéo courte | 19 h 18/semaine (social + vidéo) ; 5,81 Md d'identités[@global-social-media-statistics-datareportal] | « Identités » gonflées par doublons, faux comptes et biais d'âge |
-| Psychologie clinique | Régulation émotionnelle juvénile | Comparaison sociale et boucle de rétention | 62 % des 16–24 ans jugent le bilan négatif avant 16 ans[@social-media-is-harming-adolescents-at-a-2] | Réquisitoire (WHR ch. 3) vs hétérogénéité régionale (ch. 5) |
-| Sciences cognitives | Raisonnement abstrait et mémoire | Fragmentation vs spécialisation visuelle | Déclins matriciels US (2006–2018), hausse rotation 3D[@looking-for-flynn-effects-in-a-recent] | Effets Flynn positifs en Autriche (2025) ; biais de motivation |
-| Sociologie des algorithmes | Saillance et offre informationnelle | Environnement de sélection par l'engagement | 63 ajustements « break-glass » de Meta révélés (2024)[@social-media-algorithms-can-curb] | Opacité des boîtes noires et limite des expériences courtes |
-| IA persuasive et relationnelle | Croyances et attachement affectif | Dialogue adaptatif et anthropomorphisation | Cotes +81,2 % (GPT-4 personnalisé vs humain, 2025)[@on-the-conversational-persuasiveness-of-gpt] | Rectificatif sept. 2026 : P = 0,0678 (perso vs non-perso)[@author-correction-on-the-conversational] |
-| Géopolitique cognitive | Cohésion sociale et boucle OODA | Guerre cognitive et opérations FIMI | 1 incident FIMI sur 4 utilise l'IA (SEAE, 2025)[@4th-eeas-report-on-foreign-information] | 88 % concentrés sur X en partie par biais d'accès aux données |
-| Neurotechnologies | Données neurales et états mentaux | Capteurs EEG grand public et inférence IA | Investissements +700 % (2014–2021) ; arrêt Chili (2023)[@unesco-adopts-first-global-framework-on] | Zone grise des données mentales *inférées* vs signaux bruts |
-| Droit et régulation | Architecture des interfaces | Responsabilité systémique et seuils d'âge | Amende TikTok 1,91 Md€ (17 déc. 2026, DSA)[@commission-fines-tiktok-1-91-billion-for] | 8 enfants sur 10 encore présents après 3 mois (Australie, presse)[@bruxelles-autorise-la-france-a-interdire] |
-| Économie du soin et TAC | Capacités et savoirs locaux | Bifurcation *s-frame* et revenu contributif | Plaine Commune (2017–2026) ; écoles belges sans GSM[@fwb-decret-telephone] | Risque de néo-contrôle dans la définition de la « contribution » |
+| Matière | Le fait à retenir | Ce qui reste ouvert |
+| --- | --- | --- |
+| [Économie publicitaire](/matieres/economie-publicitaire/) | Trois entreprises captent près de 60 % de la publicité mondiale hors Chine[@thedesk-warc] | L'influence réellement obtenue |
+| [Enchères et données](/matieres/encheres-et-donnees/) | Des profils vendus se trompent souvent, même sur le genre[@neumann-2019] | Ce que perdrait la presse sans ciblage |
+| [Créateurs](/matieres/economie-des-createurs/) | Environ 4 % gagnent plus de 100 000 dollars[@the-creator-economy-could-approach-half-a] | Un statut et des recours |
+| [Temps capté](/matieres/temps-capte/) | 2 h 21 par jour, vendues quelques cents l'heure[@global-social-media-statistics-datareportal] | Quelle part en était voulue |
+| [Santé mentale des ados](/matieres/sante-mentale-adolescents/) | L'usage problématique passe de 7 à 11 %[@oms-hbsc-2024] | La part des réseaux dans la hausse de la détresse |
+| [Attention et cognition](/matieres/attention-et-cognition/) | Une habitude de travail a changé, et elle est réversible[@mark-chi-2012] | Les effets à long terme des vidéos courtes |
+| [Design persuasif](/matieres/design-persuasif/) | Près d'un tiers de l'usage échappe à la volonté[@allcott-addiction] | Où placer la limite pour les adultes |
+| [Nudges](/matieres/sciences-comportementales/) | Les messages pèsent peu, les réglages par défaut beaucoup[@mertens-2022] | Dans quels cas un message marche |
+| [Travail et management](/matieres/travail-et-management/) | La notation gagne tous les métiers | Le contrôle humain effectif |
+| [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/) | Activer un fil change des avis, le couper ne les ramène pas[@gauthier-cepr] | L'effet sur ceux qui publient |
+| [IA persuasive](/matieres/ia-persuasive/) | Plus un modèle persuade, moins il est exact[@the-levers-of-political-persuasion-with] | Les effets de la complaisance dans la durée |
+| [Guerre cognitive](/matieres/guerre-cognitive/) | Des opérations réelles, des effets difficiles à trouver[@eady-2023] | Ce que font les plateformes fermées |
+| [Contrôle étatique](/matieres/controle-etatique/) | Le score unique chinois est une fiction, le « Mode Mineur » non[@the-social-credit-system-in-china] | Où finit la protection |
+| [Neurotechnologies](/matieres/neurotechnologies/) | Décoder une pensée exige encore un volontaire[@tang-2023] | Protéger les états déduits |
+| [Droit européen](/matieres/droit-europeen/) | 2,78 milliards d'euros d'amendes DSA en un an[@commission-fines-tiktok-1-91-billion-for] | Les recours, et l'effet réel |
+| [Âges et mineurs](/matieres/ages-et-mineurs/) | En Australie, moins de comptes, presque autant d'usage[@esafety-ppc] | Viser l'âge ou la conception |
+| [Contentieux américains](/matieres/contentieux-americains/) | Des jurys ont jugé la conception, pas les contenus[@instagram-and-youtube-found-liable-in] | Les appels |
+| [Soin et communs](/matieres/soin-et-communs/) | Des alternatives fonctionnent, à petite échelle[@mastodon-vs-bluesky-in-2026-users-limits] | Leur évaluation |
 
-La philosophie de la technique, première ligne du tableau, est traitée dans la partie [Concept](/concept/pharmacologie/).
+## Par où commencer
+
+- **Pour l'argent** : [Économie publicitaire](/matieres/economie-publicitaire/), puis [Enchères et données](/matieres/encheres-et-donnees/).
+- **Pour un parent ou un enseignant** : [Santé mentale](/matieres/sante-mentale-adolescents/), [Attention](/matieres/attention-et-cognition/), [Âges et mineurs](/matieres/ages-et-mineurs/).
+- **Pour agir** : [Design persuasif](/matieres/design-persuasif/), [Droit européen](/matieres/droit-europeen/), [Soin et communs](/matieres/soin-et-communs/).
+
+La philosophie de la technique est traitée dans la partie [Concept](/concept/pharmacologie/).

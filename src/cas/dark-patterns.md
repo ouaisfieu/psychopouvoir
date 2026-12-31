@@ -10,30 +10,63 @@ cible: "Consommateurs"
 modele: "Abonnements, achats"
 effet: "Accords et amendes ; aucun doute sur la pratique"
 preuve: etabli
-chapo: "S'abonner en un clic, se désabonner au bout d'un labyrinthe. Une coercition discrète, et désormais chère."
+chapo: "S'abonner en un clic, se désabonner au bout d'un labyrinthe. C'est le seul chapitre du psychopouvoir où tout est prouvé, chiffré et puni. Il vaut la peine de comprendre pourquoi."
 voir: [/matieres/design-persuasif/, /cas/loot-boxes/, /matieres/droit-europeen/]
 ---
-## Aux États-Unis
+::: essentiel
+- Huit accords américains totalisent 3,31 milliards de dollars entre 2020 et mars 2026. Amazon en représente les trois quarts.
+- La pratique est facile à prouver, parce que les entreprises **mesurent** elles-mêmes ce que rapporte une page.
+- Un piège vole une décision. La captation, elle, empêche qu'on en prenne une. Le droit sait punir le premier.
+:::
 
-Là où la propagande vise les croyances, les interfaces trompeuses (*dark patterns*) — *confirmshaming*, hôtels à cafards (*roach motels*), continuité forcée, cases pré-cochées ou faux badges de vérification — exploitent la fatigue décisionnelle et les biais cognitifs pour extorquer un consentement ou un paiement[@dark-pattern-fines-2026-3-31b-across-8-ftc]. Entre 2020 et mars 2026, huit accords conclus avec les autorités américaines (FTC et Département de la Justice) totalisent 3,31 milliards de dollars, d'après un recensement de *PrivacyTerms.io*[@dark-pattern-fines-2026-3-31b-across-8-ftc]. Le tableau renvoie aux communiqués officiels.
+## L'art de l'asymétrie
 
-La répartition est extrêmement concentrée : la moyenne atteint 413,6 millions, mais la médiane s'établit à 59,25 millions (quatre affaires sur huit restant sous les 20 millions), car Amazon et Epic Games représentent à eux seuls 91,3 % du montant cumulé, et l'accord avec Amazon pèse à lui seul 75,6 % du total.
+Presque tous ces procédés tiennent en une phrase : rendre **facile** ce qui arrange l'entreprise, et **pénible** le reste. L'abonnement demande un geste, la résiliation en demande six. Le bouton « accepter » brille, « refuser » se cache. « Non merci, je préfère payer plus cher » humilie un peu.
 
-| Entreprise | Date | Montant (M$) | Part du total | Pratiques en cause |
-| --- | --- | --- | --- | --- |
-| Amazon (programme Prime)[@ftc-amazon] | sept. 2025 | 2 500,0 | 75,6 % | Inscription et résiliation trompeuses (*Save Offers* ; accord 10 ans firme / 3 ans dirigeants) |
-| Epic Games[@ftc-epic] | déc. 2022 | 520,0 | 15,7 % | 245 M$ de remboursements (*dark patterns*) + 275 M$ (vie privée des mineurs) |
-| Adobe[@doj-adobe] | mars 2026 | 150,0 | 4,5 % | Accord avec le Département de la Justice : 75 M$ de pénalités et 75 M$ de services gratuits, pour des frais de résiliation dissimulés |
-| Vonage[@ftc-vonage] | nov. 2022 | 100,0 | 3,0 % | Résiliation entravée et frais inattendus |
-| Publishers Clearing House[@ftc-pch] | juin 2023 | 18,5 | 0,6 % | Laissait croire qu'il fallait acheter pour participer à ses loteries |
-| ABCmouse[@ftc-abcmouse] | 2020 | 10,0 | 0,3 % | Renouvellement automatique mal signalé, résiliation difficile |
-| Cerebral[@dark-pattern-fines-2026-3-31b-across-8-ftc] | 2024 | 7,0 | 0,2 % | Accord FTC (détail non précisé dans la compilation) |
-| Credit Karma[@ftc-credit-karma] | sept. 2022 | 3,0 | 0,1 % | Fausses offres de crédit « pré-approuvées » |
+Aucun n'oblige. C'est leur habileté, et leur excuse. Pris un par un, ils coûtent dix secondes. Additionnés sur des millions de clients, ils rapportent des fortunes à celui qui sait que **dix secondes suffisent** pour qu'une partie d'entre nous renonce.
+
+Un test simple les distingue d'un graphisme maladroit. Une maladresse se trompe au hasard. Un piège se trompe toujours dans le même sens.
+
+## Les accords américains
+
+| Entreprise | Date | Montant | Ce qui était reproché |
+| --- | --- | --- | --- |
+| Amazon[@ftc-amazon] | septembre 2025 | 2 500 M$ | Inscription à Prime sans accord clair, résiliation entravée |
+| Epic Games[@ftc-epic] | décembre 2022 | 520 M$ | Achats déclenchés par des boutons trompeurs ; vie privée des mineurs |
+| Adobe[@doj-adobe] | mars 2026 | 150 M$ | Frais de résiliation dissimulés |
+| Vonage[@ftc-vonage] | novembre 2022 | 100 M$ | Résiliation entravée |
+| Publishers Clearing House[@ftc-pch] | juin 2023 | 18,5 M$ | Laisser croire qu'il fallait acheter pour gagner |
+| ABCmouse[@ftc-abcmouse] | 2020 | 10 M$ | Renouvellement mal signalé |
+| Cerebral[@dark-pattern-fines-2026-3-31b-across-8-ftc] | 2024 | 7 M$ | Non détaillé dans notre source |
+| Credit Karma[@ftc-credit-karma] | septembre 2022 | 3 M$ | Fausses offres « pré-approuvées » |
+
+Le total vient d'un recensement privé.[@dark-pattern-fines-2026-3-31b-across-8-ftc] Il impressionne moins quand on l'ouvre. Amazon et Epic pèsent 91 % de la somme, et la moitié des affaires restent sous vingt millions. Hors quelques géants, le risque est **supportable**.
+
+## Pourquoi la preuve est si facile
+
+Un juge doit d'ordinaire deviner une intention. Ici, elle est souvent archivée. Une équipe compare deux versions d'une page, constate que la plus confuse retient davantage de clients, et choisit celle-là. L'outil qui optimise le piège **en conserve la trace**.
+
+On tient là une différence décisive avec le reste de ce site. Pour la propagande, on dispute sans fin des effets. Pour une case précochée, on dispose d'un tableau.
 
 ## En Europe
 
-L'Europe connaît un durcissement parallèle : en avril 2024, l'autorité italienne de la concurrence inflige 10 millions d'euros à Amazon pour une option d'« achat récurrent » présélectionnée par défaut[@agcm-amazon]. Sous le DSA, entre décembre 2025 et décembre 2026, quatre amendes cumulent 2,78 milliards d'euros : X (120 M€, 5 décembre 2025, IP/25/2934 — première amende DSA, sanctionnant le design trompeur des « coches bleues » vendues sans vérification d'identité, le manque de transparence publicitaire et le blocage de l'accès des chercheurs aux données publiques), Temu (200 M€, 28 mai 2026, IP/26/1178, produits illicites), AliExpress (550 M€, 20 juillet 2026, IP/26/1654, produits illicites) et TikTok (1,91 Md€, 17 décembre 2026, IP/26/2854) — l'amende de TikTok représentant ainsi environ 3,5 fois celle d'AliExpress et plus du double des trois précédentes réunies (870 M€)[@x-dsa-2025; @temu-dsa-2026; @aliexpress-dsa-2026; @commission-fines-tiktok-1-91-billion-for].
+- **Italie.** Dix millions d'euros contre Amazon en avril 2024, pour une option d'« achat récurrent » cochée d'avance.[@agcm-amazon]
+- **X.** 120 millions en décembre 2025, première amende du DSA, notamment pour son badge bleu : un signe qui voulait dire « identité vérifiée » se vendait désormais sans vérification.[@x-dsa-2025]
 
-Le dossier X illustre la dimension géopolitique de ce bras de fer : des responsables américains ont menacé d'imposer des droits de douane sur l'acier et l'aluminium en assimilant la sanction à de la « censure », tandis que X a supprimé le compte publicitaire de la Commission européenne, qui ne peut plus y acheter ni suivre d'annonces[@x-compte-pub].
+Le cas de X élargit la notion. Le piège n'y prend pas d'argent à celui qui regarde. Il **falsifie un repère** commun. La réaction fut politique : menaces américaines de droits de douane, et suppression par X du compte publicitaire de la Commission.[@x-compte-pub]
 
-La liste des dix pratiques que le futur *Digital Fairness Act* interdirait en toutes circonstances figure dans [Droit européen](/matieres/droit-europeen/).
+Le *Digital Fairness Act*, encore à l'état de proposition, interdirait dix pratiques en toutes circonstances. Voir [Droit européen](/matieres/droit-europeen/).
+
+## La limite du modèle
+
+Ces affaires ont un plaignant idéal : quelqu'un a perdu de l'argent sans le vouloir. Il suffit de rembourser.
+
+Rien de tel devant un fil sans fin. Personne n'a été débité. On ne regrette pas un achat, on regrette une soirée. La tentation est grande de tout appeler *dark pattern*, le défilement comme la récompense aléatoire. Le mot y gagne en indignation et y perd son tranchant.
+
+::: note
+**Notre distinction.** Le piège **fausse** une décision. La captation fait qu'**il n'y en a pas**. Le premier relève de la loyauté, la seconde de la [conception](/matieres/design-persuasif/). Il faut deux règles, pas une.
+:::
+
+## Ce que l'on peut demander
+
+Une seule exigence couvrirait l'essentiel : que **sortir demande autant de gestes qu'entrer**. Elle se vérifie avec un chronomètre, ne suppose aucune psychologie et s'applique à un journal comme à une salle de sport. C'est peut-être parce qu'elle est si simple qu'elle rencontre tant d'objections.

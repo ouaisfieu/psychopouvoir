@@ -28,7 +28,7 @@ Chaque appel de note renvoie à une liste en bas de page, puis à la [bibliograp
 | **Référence** | Encyclopédies, éditeurs, catalogues | Point d'entrée |
 | **Secondaire** | Cabinets, blogs, sites commerciaux, compilations | À recouper, surtout pour les chiffres |
 
-Parmi les sources citées dans les pages, **environ 12 % sont secondaires**, contre 31 % à la première publication. En décembre 2026, nous avons [remonté aux documents d'origine](#retour-aux-sources) : comptes des entreprises, rapports des instituts, lois, arrêts, articles scientifiques. Les sources secondaires qui restent sont signalées comme telles, surtout pour les chiffres d'usage des réseaux, le marché mondial du programmatique et quelques procès très récents. Celles que nous avons remplacées figurent encore dans la bibliographie, avec la mention « Consultée ».
+Parmi les sources citées dans les pages, **environ 9 % sont secondaires**, contre 31 % à la première publication. En décembre 2026, nous avons [remonté aux documents d'origine](#retour-aux-sources) : comptes des entreprises, rapports des instituts, lois, arrêts, articles scientifiques. Les sources secondaires qui restent sont signalées comme telles, surtout pour les chiffres d'usage des réseaux, le marché mondial du programmatique et quelques procès très récents. Celles que nous avons remplacées figurent encore dans la bibliographie, avec la mention « Consultée ».
 
 ### Niveaux de preuve des études de cas
 
@@ -82,15 +82,20 @@ Nous avons remplacé les synthèses commerciales par les documents d'origine cha
 
 ### La relecture de fond (décembre 2026) [#relecture-de-fond]
 
-Dans sa première version, le site restait superficiel : beaucoup de pages résumaient des thèses sans les discuter. Nous en avons repris vingt-sept, en remontant autant que possible aux textes et aux études dont elles parlaient. Ce travail a aussi changé des conclusions :
+Dans sa première version, le site restait superficiel : beaucoup de pages résumaient des thèses sans les discuter, et plusieurs dossiers racontaient deux ou trois fois les mêmes faits. Nous avons repris presque toutes les pages de fond, en deux temps, en remontant autant que possible aux textes et aux études dont elles parlaient. Ce travail a aussi changé des conclusions :
 
 - **Stiegler** : l'étude sur la télévision et l'attention qu'il invoque ne résiste pas à une réanalyse des mêmes données.[@mcbee-2021]
 - **Foucault** : il avait décrit dès 1979 un pouvoir qui agit sur le milieu sans passer par l'intériorité. La thèse de la « succession » [s'en trouve affaiblie](/concept/foucault-deleuze/).
 - **MK-Ultra** : le programme a duré onze ans et non vingt.
 - **Nudges pendant la pandémie** : le cas passe à « contesté ». De simples rappels ont fonctionné, mais les messages que des experts donnaient gagnants [n'ont rien ajouté](/cas/nudge-covid/).
 - **Impuissance apprise** : ses auteurs ont inversé leur propre théorie en 2016, ce que notre page sur [l'interrogatoire](/angles-morts/interrogatoire/) ignorait.
+- **Algorithmes** : nous écrivions que changer de fil ne change pas les opinions. Une expérience sur X montre un effet, [à sens unique](/matieres/algorithmes-et-polarisation/).[@gauthier-cepr]
+- **Publicité et consentement** : nous présentions l'arrêt belge de mai 2025 comme privant de base légale toute la publicité fondée sur le pistage. Il dit [moins que cela](/matieres/encheres-et-donnees/).[@apd-iab-2025]
+- **Âge et réseaux** : les chiffres australiens viennent maintenant du suivi des mêmes enfants [avant et après la loi](/matieres/ages-et-mineurs/).[@esafety-ppc]
+- **Neuromarketing** : le « bouton d'achat » reste un mythe, mais un [signal de groupe](/cas/neuromarketing/), faible, a été observé deux fois.[@genevsky-2017]
+- **Rosenhan** : la célèbre expérience des faux patients est désormais [sérieusement mise en doute](/angles-morts/psychiatrie/).[@rosenhan-nature]
 
-Les passages présentés comme « notre analyse » ou « notre interprétation » n'engagent que ce site. Certaines pages n'ont pas encore reçu ce traitement, notamment [Guatemala](/cas/guatemala/), [Coloniser les esprits](/angles-morts/coloniser-les-esprits/), [Hystérie et genre](/angles-morts/genre/), [Emprise](/angles-morts/emprise/) et la plupart des [matières transversales](/matieres/).
+Les passages présentés comme « notre analyse », « notre lecture » ou « notre calcul » n'engagent que ce site. Certaines études sont connues par un communiqué, un résumé ou un article de presse, et non par leur texte complet : c'est le cas du suivi australien, des travaux sur les dialogues avec une IA et les croyances complotistes, ou de l'étude sur le prix des annonces ciblées. Le titre de la source l'indique.
 
 ## Ce qui reste à vérifier [#points-ouverts]
 

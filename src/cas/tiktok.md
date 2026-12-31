@@ -10,29 +10,65 @@ cible: "189 millions d'utilisateurs européens, dont des mineurs"
 modele: "Publicité, achats intégrés"
 effet: "Conception sanctionnée ; appel annoncé"
 preuve: partiel
-chapo: "1,91 milliard d'euros, non pour des contenus, mais pour l'architecture de l'application."
+chapo: "1,91 milliard d'euros, non pour des contenus, mais pour l'architecture d'une application. L'Europe a décidé que l'absence de fin était un défaut. Reste à savoir ce qu'on demande à la place."
 voir: [/matieres/design-persuasif/, /matieres/droit-europeen/, /angles-morts/jeux-d-argent/]
 ---
-## Ce que disent les documents internes
-
-TikTok incarne l'un des exemples les plus aboutis de la captologie algorithmique. En octobre 2024, une procédure judiciaire américaine portée notamment par le Kentucky et examinée par *NPR* et *Kentucky Public Radio* fait état de recherches internes de l'entreprise citées dans la plainte : selon ces extraits, il suffirait de 260 vidéos — soit moins de 35 minutes — pour former une habitude et basculer vers une forme de dépendance[@inside-the-tiktok-documents-stripping-teens].
-
-D'après ces mêmes allégations judiciaires rapportées par *NPR*, la recherche interne de TikTok indique que « l'usage compulsif est corrélé à une série d'effets négatifs sur la santé mentale, tels que la perte de capacités analytiques, de formation de la mémoire, de pensée contextuelle, de profondeur conversationnelle, d'empathie et une anxiété accrue » — formule qui évoque explicitement une corrélation, et non à elle seule une preuve causale définitive[@tiktok-addiction-it-takes-all-of-35-minutes]. En France, un rapport de la commission d'enquête de l'Assemblée nationale (XVIIe législature, rapport n° 1770) mentionne également le constat selon lequel, au bout de 8 minutes, la plateforme proposait des contenus liés aux troubles alimentaires[@n-1770-assemblee-nationale].
-
-## La décision européenne du 17 décembre 2026
-
-Ces préoccupations ont abouti à la sanction réglementaire la plus lourde prononcée en Europe contre le design addictif. Après l'ouverture d'une procédure formelle le 19 février 2024 au titre du *Digital Services Act* (DSA) — un volet distinct sur la transparence publicitaire s'étant conclu en 2025 par des engagements contraignants de mise à disposition des archives publicitaires sous 24 heures[@tiktok-hit-with-record-1-91bn-dsa-fine-over] —, la Commission européenne a infligé à TikTok une amende de 1,91 milliard d'euros le 17 décembre 2026 (communiqué IP/26/2854) pour infraction aux articles 34 (évaluation des risques systémiques) et 35 (mesures d'atténuation)[@commission-fines-tiktok-1-91-billion-for].
-
-L'exécutif européen ne vise pas un contenu illicite particulier, mais l'architecture même de l'application : défilement infini, lecture automatique (*autoplay*) et flux hyper-personnalisé. La vice-présidente exécutive Henna Virkkunen résume explicitement la parenté avec les travaux sur les jeux de hasard : « L'application fonctionne comme une machine à sous, accessible même aux mineurs 24 heures sur 24 et 7 jours sur 7. »[@commission-fines-tiktok-1-91-billion-for]
-
-## Les chiffres et les injonctions
-
-Selon les éléments retenus par la Commission et rapportés par *EU Insider* (sur un total d'environ 189 millions d'utilisateurs mensuels dans l'UE), des utilisateurs peuvent visionner plus de 500 vidéos par jour, 15 % des mineurs passent plus de quatre heures quotidiennes sur l'application, et 29 % des 13–17 ans y restent nettement plus longtemps qu'ils ne l'avaient prévu[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. Les garde-fous existants (limites de temps d'écran, contrôle parental) sont jugés faciles à écarter et insuffisants[@commission-fines-tiktok-1-91-billion-for].
-
-En plus de l'amende, Bruxelles ordonne à TikTok de désactiver le défilement infini, d'introduire des pauses effectives et d'empêcher l'usage nocturne par les mineurs : l'entreprise doit présenter un plan d'action assorti d'un audit indépendant d'ici fin mai 2027, sous peine d'astreintes pouvant atteindre 5 % de son chiffre d'affaires mondial journalier[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. TikTok annonce faire appel — contestant le lien entre temps passé et préjudice et qualifiant la décision de politique —, mais ce recours n'est pas suspensif[@tiktok-hit-with-record-1-91bn-dsa-fine-over].
-
-Deux autres volets restent ouverts contre TikTok : des conclusions préliminaires de juillet 2026 sur la sécurité et la confidentialité des comptes de mineurs, et celles du 6 novembre 2026 (IP/26/2361) visant l'effet « terrier du lapin » (*rabbit hole*) du flux *For You* exposant de manière répétée des personnes vulnérables à des vidéos sur la tristesse, l'isolement ou l'image corporelle (exposant la plateforme à une amende distincte jusqu'à 6 % de son chiffre d'affaires mondial)[@tiktok-hit-with-record-1-91bn-dsa-fine-over].
-
-::: nuance
-**À suivre.** TikTok conteste la décision, et le recours n'en suspend pas les effets. Le plan d'action est attendu fin mai 2027. Les extraits de recherche interne proviennent d'une plainte : ce sont des **allégations**.
+::: essentiel
+- Le 17 décembre 2026, la Commission sanctionne le défilement infini, la lecture automatique et la recommandation personnalisée.
+- L'essentiel de l'amende punit l'absence de **remède**, pas l'ignorance du problème.
+- L'entreprise attaque le point faible : passer du temps n'est pas, en soi, un **dommage**.
 :::
+
+## Ce qui rend TikTok différent
+
+Un réseau social classique part de vos amis. TikTok n'en a pas besoin. Il montre une vidéo, observe combien de temps vous restez, et ajuste la suivante. Vous n'avez rien à choisir, ni même à chercher.
+
+Ce renversement est capital pour notre sujet. Le mot « usage » suppose un usager qui fait quelque chose. Ici, **ne rien faire** suffit : la vidéo suivante part seule. Le seul geste demandé est celui qui permettrait de s'arrêter.
+
+## Les documents internes
+
+En octobre 2024, une erreur de caviardage dans une plainte du Kentucky laisse lire des recherches de l'entreprise. Il suffirait de **260 vidéos**, moins de 35 minutes, pour qu'une habitude se forme.[@inside-the-tiktok-documents-stripping-teens] D'autres extraits associent l'usage compulsif à une perte de concentration, de mémoire et d'empathie, et à davantage d'anxiété.[@tiktok-addiction-it-takes-all-of-35-minutes]
+
+Deux précautions s'imposent. Ces phrases ont été choisies par des avocats. Et elles parlent de corrélation. Elles établissent autre chose, qui suffit à un régulateur : l'entreprise **avait étudié la question**.
+
+En France, une commission d'enquête parlementaire rapporte qu'un compte se voyait proposer des contenus liés aux troubles alimentaires au bout de huit minutes.[@n-1770-assemblee-nationale]
+
+## La décision
+
+L'enquête est ouverte en février 2024 et aboutit le 17 décembre 2026, au titre des articles 34 et 35 du DSA.[@commission-fines-tiktok-1-91-billion-for]
+
+| Point retenu | Donnée |
+| --- | --- |
+| Utilisateurs dans l'Union | environ 189 millions par mois |
+| Usage intensif | parfois plus de 500 vidéos par jour |
+| Mineurs au-delà de quatre heures par jour | 15 % |
+| 13-17 ans qui restent bien plus longtemps que voulu | 29 % |
+| Outils de limitation existants | « faciles à écarter » |
+
+Toutes ces données sont celles de la Commission, telles que la presse les rapporte.[@tiktok-hit-with-record-1-91bn-dsa-fine-over]
+
+La plus intéressante est la quatrième. Elle ne mesure pas un temps, mais un **écart** entre ce que l'on voulait faire et ce que l'on a fait. C'est le meilleur indicateur dont on dispose, car il laisse l'usager juge.
+
+La commissaire Henna Virkkunen a parlé d'une « machine à sous » ouverte aux mineurs jour et nuit.[@commission-fines-tiktok-1-91-billion-for] L'image frappe. Elle a un défaut : on ne perd pas d'argent sur TikTok, et l'on ne joue pas pour gagner. Ce que les deux ont en commun est l'[effacement de soi dans l'enchaînement](/matieres/design-persuasif/).
+
+## Ce que répond l'entreprise
+
+TikTok fera appel. Elle conteste le lien entre temps passé et préjudice, et parle de décision politique.[@tiktok-hit-with-record-1-91bn-dsa-fine-over] L'argument doit être pris au sérieux.
+
+- Un lecteur absorbé ne voit pas non plus passer les heures.
+- Beaucoup apprennent, rient, se sentent moins seuls.
+- Pourquoi TikTok et pas toutes les autres, qui ont copié son format ?
+
+À la première objection, on peut répondre par la conception : un livre a des chapitres, et ne se réécrit pas pour empêcher qu'on le referme. À la troisième, il n'y a pas de bonne réponse. [Instagram et Facebook](/cas/facebook-files/) font l'objet de constats préliminaires, pas encore d'une décision.[@meta-dsa-2026]
+
+## Et maintenant ?
+
+L'entreprise doit couper le défilement infini, introduire de vraies pauses et bloquer l'usage nocturne des mineurs. Son plan, audité, est attendu fin mai 2027. Le recours ne suspend rien, et une astreinte peut atteindre 5 % du chiffre d'affaires quotidien.[@tiktok-hit-with-record-1-91bn-dsa-fine-over] D'autres volets restent ouverts, dont celui des vidéos sombres montrées en série à des personnes fragiles.
+
+::: note
+**Comment saura-t-on si cela marche ?** Nous proposons de suivre trois chiffres : la part de 13-17 ans qui restent plus longtemps que voulu, le temps passé après minuit, et l'usage des **autres** applications. Si le premier ne bouge pas, la pause était un décor. Si le troisième monte, on a déplacé le problème.
+:::
+
+## Ce que le cas démontre
+
+Une autorité publique a dit qu'une machine pouvait nuire **sans rien montrer d'illicite**. C'est, pour le concept de psychopouvoir, une reconnaissance considérable. Il a fallu trente-quatre mois, et ne concerne qu'une entreprise.

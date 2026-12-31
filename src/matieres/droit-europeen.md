@@ -2,131 +2,109 @@
 title: "Le droit européen face au psychopouvoir"
 nav: Droit européen
 ordre: 15
-chapo: "Le mot n'est dans aucun texte. L'idée, elle, y entre par quatre portes : la manipulation, le risque systémique, la protection des mineurs et la loyauté des interfaces."
+chapo: "Le mot n'est dans aucun texte. L'idée, elle, est entrée dans le droit par une porte inattendue : non pas la défense de l'esprit, mais la gestion des risques, comme pour une usine."
 voir: [/droit/, /cas/tiktok/, /matieres/ages-et-mineurs/, /angles-morts/liberte-de-pensee/]
 graphiques: true
 ---
 ::: essentiel
-- **En vigueur** : RGPD, DSA et la plus grande partie de l'AI Act.
-- **En projet** : KIDS Act (septembre 2026) et Digital Fairness Act (novembre 2026).
-- Quatre amendes DSA totalisent 2,78 milliards d'euros en un an, dont 1,91 milliard pour TikTok, sur la **conception** du service.
+- **En vigueur** : RGPD, DSA et la plus grande partie de l'AI Act. **En projet** : KIDS Act (septembre 2026) et Digital Fairness Act (novembre 2026).
+- Interdire la **manipulation** produit des textes forts et peu utilisés. Imposer la **gestion d'un risque** a produit 2,78 milliards d'euros d'amendes en un an.
+- Le droit s'est donc rapproché du psychopouvoir le jour où il a cessé de chercher un manipulé.
 :::
 
-Le droit européen n'emploie pas le mot « psychopouvoir », mais il en saisit plusieurs aspects, sous l'angle étroit de la manipulation.
+## Deux manières de juger
 
-Les années 2025 et 2026 opèrent un changement de paradigme : le droit ne se contente plus de modérer *a posteriori* des contenus illicites, mais intervient directement dans la conception des interfaces (*Safety by Design*) et la responsabilité civile du fait des produits numériques.
+Imaginons une application que l'on n'arrive pas à quitter. Le droit peut poser deux questions.
 
-- **RGPD** (2016, applicable depuis 2018) : il encadre le profilage, protège les données sensibles et donne des droits face aux décisions entièrement automatisées ; c'est le fondement juridique des sanctions de l'affaire Cambridge Analytica.
-- **Digital Services Act**, article 25 : il interdit aux plateformes en ligne de concevoir des interfaces qui trompent, manipulent ou altèrent de manière substantielle la capacité des utilisateurs à prendre des décisions libres et éclairées (*dark patterns*). Toutes les entités régulées devaient s'y conformer au 17 février 2024.[@dsa-texte] Sa portée est limitée : l'article 25 § 2 exclut les pratiques déjà couvertes par la directive sur les pratiques commerciales déloyales et par le RGPD, et il ne vise que les plateformes, non tous les sites marchands.[@note-de-synthese-pour-la-commission-imco]
-- **AI Act**, article 5 § 1 a) : il interdit les systèmes d'IA qui déploient des techniques subliminales au-delà de la conscience d'une personne, ou des techniques délibérément manipulatrices ou trompeuses, ayant pour objectif ou pour effet d'altérer substantiellement le comportement et causant, ou étant raisonnablement susceptibles de causer, un préjudice important.[@ai-act-service-desk-article-5-prohibited-ai] Cette interdiction s'applique depuis le 2 février 2025.[@bundesnetzagentur-prohibited-practices] Les lignes directrices de la Commission (février 2025) insistent sur le caractère cumulatif de ces conditions et précisent que la publicité personnalisée par IA n'est pas en soi manipulatrice.[@guidelines-on-prohibited-artificial] Le seuil est donc élevé : la plupart des pratiques que la théorie du psychopouvoir dénonce (captation ordinaire de l'attention, design addictif modéré) y échappent.[@guidelines-on-prohibited-artificial]
-- **Digital Fairness Act** : la Commission indique sur sa page officielle avoir adopté le 11 novembre 2026, conjointement avec une directive de simplification, une proposition de règlement (COM(2026) 1100, enregistrée au « Legislative Train » du Parlement européen sous la procédure 2026/0356(COD)) qui remplacerait la directive sur les pratiques commerciales déloyales et viserait les *dark patterns* pour tous les commerçants, le design addictif, la personnalisation déloyale, le marketing d'influence et les monnaies virtuelles des jeux. Ce n'est pas encore du droit en vigueur : la proposition prévoit une application douze mois après l'entrée en vigueur, et la négociation avec le Parlement et le Conseil ne fait que commencer.[@brussels-11-11-2026-com-2026-1100-final; @making-your-online-experience-fairer; @digital-fairness-act-legislative-train]
+**« Qui a été trompé ? »** C'est la voie de la manipulation. Il faut un procédé, un effet sur la décision, souvent un dommage. Elle convient au faux compte à rebours. Elle échoue devant un fil sans fin, qui ne ment à personne.
 
-## L'AI Act
+**« Avez-vous évalué ce que votre service fait à la population ? »** C'est la voie du risque. Elle ne cherche ni victime ni intention. Elle demande des comptes à l'exploitant, comme on le fait pour une installation dangereuse.
 
-Entré en vigueur le 1er août 2024, l'*AI Act* a échelonné ses obligations : les pratiques interdites de l'Article 5 et le devoir de littératie IA (Article 4) s'appliquent depuis le 2 février 2025 ; les obligations relatives aux modèles d'IA à usage général (GPAI) depuis le 2 août 2025 ; l'application générale — incluant la transparence de l'Article 50 (qui oblige à informer les personnes lorsqu'elles interagissent avec une IA) — depuis le 2 août 2026 ; les systèmes à haut risque de l'Annexe III suivront le 2 décembre 2027, et ceux intégrés à des produits réglementés comme les dispositifs médicaux (Annexe I) le 2 août 2028[@oeil-omnibus-ia].
+| Texte | Question posée | Ce qu'il atteint | Ce qui lui échappe |
+| --- | --- | --- | --- |
+| **RGPD** (2018) | Avez-vous le droit de traiter ces données ? | Le profilage, les données sensibles | La captation sans profil |
+| **AI Act, art. 5** (février 2025) | Une IA altère-t-elle un comportement au point de nuire ? | La manipulation grave | La personnalisation ordinaire |
+| **DSA, art. 25** | L'interface trompe-t-elle ? | Les [dark patterns](/cas/dark-patterns/) des plateformes | Les sites marchands, et ce que couvrent déjà d'autres textes |
+| **DSA, art. 34 et 35** | Avez-vous évalué et réduit les risques ? | La conception même des très grandes plateformes | Les services plus petits |
+| **DFA** (proposition) | La pratique est-elle déloyale envers un consommateur ? | Tous les commerçants | Ce qui ne passe pas par un achat, en partie |
 
-L'Article 5(1)(a) prohibe les techniques subliminales, délibérément manipulatrices ou trompeuses faussant substantiellement le comportement (un site spécialisé rapporte que les lignes directrices de la Commission illustrent le risque par un chatbot thérapeutique[@the-eu-ai-act-and-mental-health-tools-what]), mais son seuil exige un « préjudice important » (*significant harm*), laissant la personnalisation marketing ordinaire hors de l'interdiction[@ai-act-service-desk-article-5-prohibited-ai]. S'y ajoutent l'exploitation des vulnérabilités (Art. 5(1)(b)), le *social scoring* (Art. 5(1)(c)), le profilage criminel prédictif (Art. 5(1)(d)), le *scraping* facial non ciblé (Art. 5(1)(e)), la catégorisation biométrique par traits protégés (Art. 5(1)(g)) et l'identification biométrique en temps réel par les forces de l'ordre hors exceptions strictes (Art. 5(1)(h))[@ai-act-service-desk-article-5-prohibited-ai].
+## L'AI Act : une interdiction spectaculaire, un seuil très haut
 
-L'Article 5(1)(f) interdit spécifiquement la reconnaissance des émotions au travail et dans l'éducation (sauf motif médical ou de sécurité, telle la détection de fatigue du conducteur), bannissant ainsi la mesure de l'attention ou de l'anxiété des élèves comme la surveillance émotionnelle des enseignants[@ai-act-service-desk-article-5-prohibited-ai]. Deux interdictions s'y ajoutent depuis le 2 décembre 2026 : la génération d'images intimes sans consentement et celle de contenus pédocriminels[@oeil-omnibus-ia].
+L'article 5 interdit les techniques subliminales, délibérément manipulatrices ou trompeuses qui altèrent substantiellement un comportement **et** causent, ou risquent de causer, un préjudice important.[@ai-act-service-desk-article-5-prohibited-ai] Il s'applique depuis le 2 février 2025.[@bundesnetzagentur-prohibited-practices]
 
-Enfin, par la communication CELEX:52026DC0234, la Commission précise les deux critères cumulatifs conditionnant toute révision législative de l'Article 5 (apparition de nouvelles pratiques portant atteinte aux valeurs de l'UE et persistance de lacunes réglementaires) et évalue la qualification à haut risque d'IA destinées à influencer les élections ou le vote[@com-2026-234-final-eur-lex-european-union].
+Les lignes directrices de la Commission rappellent que ces conditions sont cumulatives, et que la publicité personnalisée par IA n'est pas manipulatrice en soi.[@guidelines-on-prohibited-artificial] La référence au subliminal est révélatrice : le texte reprend une peur née d'une [expérience inventée en 1957](/cas/vicary/). La captation ordinaire passe dessous.
 
-L'Union européenne dispose en cette fin 2026 du dispositif juridique le plus structuré pour encadrer les psychotechnologies. Trois piliers se complètent. Premièrement, le règlement européen sur l'IA (AI Act, règlement UE 2024/1689 du 13 juin 2024) a rendu applicable dès le 2 février 2025 son article 5 sur les pratiques interdites — incluant l'article 5(1)(f) relatif aux systèmes visant à inférer les émotions d'une personne physique au travail ou dans l'enseignement[@guidelines-on-prohibited-artificial].
+D'autres interdictions du même article sont plus concrètes. Il est défendu d'exploiter des vulnérabilités, de noter socialement les personnes, et surtout de **déduire les émotions au travail et à l'école**, sauf motif médical ou de sécurité.[@ai-act-service-desk-article-5-prohibited-ai] Cette dernière règle est remarquable. Elle n'exige aucun préjudice. Elle protège un for intérieur dans deux lieux où l'on ne peut pas s'en aller. C'est sans doute le passage du droit européen le plus proche de la [liberté de pensée](/angles-morts/liberte-de-pensee/).
 
-Les obligations de transparence s'appliquent depuis le 2 août 2026 ; les systèmes de contenus synthétiques déjà sur le marché avaient jusqu'au 2 décembre 2026 pour étiqueter leurs productions[@oeil-omnibus-ia]. Deuxièmement, la Convention-cadre du Conseil de l'Europe sur l'IA, les droits de l'homme, la démocratie et l'État de droit (STCE n° 225) — adoptée le 17 mai 2024, alignée sur la définition de l'IA de l'OCDE, signée par l'UE le 5 septembre 2024 ainsi que par des États non membres tels que les États-Unis et Israël — a été ratifiée par l'Union européenne le 15 mai 2026 lors de la 135e session du Comité des ministres, à Chișinău[@coe-ue-2026].
+Le règlement de 2026 dit *Digital Omnibus* a ajouté deux interdictions depuis le 2 décembre 2026 : la génération d'images intimes sans consentement et celle de contenus pédocriminels. Il a aussi repoussé les obligations des systèmes à haut risque au 2 décembre 2027 et au 2 août 2028. L'obligation d'informer qu'on parle à une IA s'applique, elle, depuis le 2 août 2026.[@oeil-omnibus-ia]
 
-Neutre technologiquement et exigeant des organes de supervision indépendants, elle exclut toutefois la défense nationale tout en soumettant les exemptions de sécurité nationale et de recherche au respect du droit international et des principes démocratiques[@council-of-europe-framework-convention-on].
+Hors de l'Union, la Convention-cadre du Conseil de l'Europe sur l'IA, ratifiée par l'UE le 15 mai 2026, pose des principes voisins, défense nationale exclue.[@coe-ue-2026; @council-of-europe-framework-convention-on]
 
-::: note
-**Zone grise levée.** Nos dossiers signalaient deux interdictions à vérifier au 2 décembre 2026. Le règlement (UE) 2026/1744, dit *Digital Omnibus*, les ajoute à l'article 5 : la génération d'images intimes sans consentement et celle de contenus pédocriminels. Il fixe aussi au 2 décembre 2027 l'application aux systèmes à haut risque de l'annexe III, et au 2 août 2028 celle de l'annexe I.[@oeil-omnibus-ia]
-:::
-
-## Le Digital Services Act
+## Le DSA : juger la machine
 
 {% include "graphiques/dsa.njk" %}
 
-Adossée aux lignes directrices de l'Article 28 sur la protection des mineurs (juillet 2025) et à l'expertise scientifique du Centre européen pour la transparence algorithmique (ECAT)[@banning-children-why-calls-for-age-based], la Commission européenne a prononcé quatre amendes cumulant 2,78 milliards EUR entre décembre 2025 et décembre 2026 — dont 2,66 milliards EUR pour la seule année 2026, fondées sur les obligations d'évaluation (Art. 34) et d'atténuation (Art. 35) des risques systémiques[@temu-dsa-2026; @aliexpress-dsa-2026; @commission-fines-tiktok-1-91-billion-for].
-
-| Plateforme | Date de la décision | Montant de l'amende | Base juridique DSA et grief central | Suites et échéances contraignantes |
+| Plateforme | Date | Amende | Grief | Suites |
 | --- | --- | --- | --- | --- |
-| X | 5 décembre 2025 | 120 M€[@x-dsa-2025] | Transparence et *design* trompeur (art. 25(1), 39 et 40(12)) : coches bleues payantes, registre publicitaire non conforme (45 M€ pour ce seul volet[@the-impact-of-the-digital-services-act-on]), blocage d'accès aux données pour les chercheurs | Plan d'action accepté le 16 juillet 2026, six mois pour l'appliquer[@x-plan-2026] |
-| Temu | 28 mai 2026 | 200 M€[@temu-dsa-2026] | Art. 34 : évaluation insuffisante du risque lié aux produits illégaux | Plan d'action accepté le 26 octobre 2026[@temu-plan-2026] |
-| AliExpress | 20 juillet 2026 | 550 M€[@aliexpress-dsa-2026] | Art. 34 et 35 : défaut d'évaluation et d'atténuation des produits illégaux, dangereux et contrefaits | Plan d'action du 16 décembre 2026 ; mise en œuvre attendue au 4 septembre 2027, puis audit indépendant[@aliexpress-plan-2026] |
-| TikTok (IP/26/2854) | 17 décembre 2026 | 1,91 Md€[@commission-fines-tiktok-1-91-billion-for] (317 M€ Art. 34 + 1,59 Md€ Art. 35)[@this-is-fine-what-2026-s-2-66bn-in-dsa] | *Design* addictif : défilement infini, *autoplay*, vidéos courtes et personnalisation poussant à un usage compulsif (mineurs et adultes vulnérables)[@commission-fines-tiktok-1-91-billion-for] | Plan d'action audité dû fin mai 2027 ; astreintes jusqu'à 5 % du CA mondial quotidien moyen ; appel annoncé non suspensif[@tiktok-hit-with-record-1-91bn-dsa-fine-over] |
+| X | 5 décembre 2025 | 120 M€[@x-dsa-2025] | Badge bleu trompeur, registre publicitaire, accès des chercheurs (art. 25, 39, 40) | Plan accepté en juillet 2026[@x-plan-2026] ; recours |
+| Temu | 28 mai 2026 | 200 M€[@temu-dsa-2026] | Risque des produits illégaux mal évalué (art. 34) | Plan accepté en octobre 2026[@temu-plan-2026] |
+| AliExpress | 20 juillet 2026 | 550 M€[@aliexpress-dsa-2026] | Même risque, mal évalué et mal réduit (art. 34 et 35) | Plan du 16 décembre 2026, puis audit[@aliexpress-plan-2026] |
+| TikTok | 17 décembre 2026 | 1,91 Md€[@commission-fines-tiktok-1-91-billion-for] | Conception addictive (art. 34 et 35) | Plan audité dû fin mai 2027 ; recours annoncé[@tiktok-hit-with-record-1-91bn-dsa-fine-over] |
 
-La décision TikTok — ouverte le 19 février 2024 et précédée de constats préliminaires le 6 février 2026 — représente près de 3,5 fois l'amende d'AliExpress et plus du double des trois précédentes réunies, avec un volet « atténuation » (1,59 Md€) cinq fois plus lourd que le volet « évaluation » (317 M€), signe que Bruxelles sanctionne désormais l'efficacité réelle sur l'expérience utilisateur[@this-is-fine-what-2026-s-2-66bn-in-dsa].
+La décision [TikTok](/cas/tiktok/) est la première à sanctionner non un contenu, mais une **manière de le servir** : défilement infini, lecture automatique, recommandation personnalisée. La Commission s'appuie sur des durées d'usage, et sur des réglages de protection « faciles à écarter ».[@tiktok-hit-with-record-1-91bn-dsa-fine-over]
 
-La vice-présidente exécutive Henna Virkkunen décrit un service fonctionnant « comme une machine à sous » accessible aux mineurs 24 h/24 et 7 j/7[@commission-fines-tiktok-1-91-billion-for]. Sur les quelque 189 millions d'utilisateurs mensuels de TikTok dans l'UE, la Commission cite des données publiques indiquant qu'un usager peut facilement visionner plus de 500 vidéos par jour (plus de 2 heures même à 15 secondes la vidéo), que 15 % des mineurs dépassent 4 heures quotidiennes et que 29 % des 13–17 ans restent bien plus longtemps qu'ils ne le souhaitent, notamment la nuit[@tiktok-hit-with-record-1-91bn-dsa-fine-over].
+Le détail du montant est plus instructif que le total. **317 millions** punissent une mauvaise évaluation du risque, **1,59 milliard** l'absence de remède.[@this-is-fine-what-2026-s-2-66bn-in-dsa] Connaître le problème sans agir coûte cinq fois plus cher que de l'ignorer. On comprend l'incitation voulue. On devine aussi l'incitation inverse : une entreprise prudente pourrait préférer **moins chercher**.
 
-L'injonction impose la désactivation du défilement infini, des pauses d'écran efficaces et le blocage nocturne pour les mineurs, sous un plafond légal maximal fixé par l'Article 74 à 6 % du chiffre d'affaires mondial annuel[@commission-fines-tiktok-1-91-billion-for; @dsa-texte]. Meta (Instagram et Facebook) ayant reçu en juillet 2026 des constats préliminaires analogues sur ses propres mécaniques de *design* addictif, le précédent TikTok fait désormais figure de gabarit pour les flux *Reels*[@meta-dsa-2026].
+Trois limites demeurent.
 
-Troisièmement, le Digital Services Act (DSA) a connu en 2026 son passage décisif à l'exécution financière lourde. Entre décembre 2025 et décembre 2026, la Commission européenne a prononcé quatre amendes finales totalisant exactement 2,78 milliards d'euros (120 + 200 + 550 + 1 910 M€)[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. Le point d'inflexion s'est produit le 17 décembre 2026 avec la sanction record de 1,91 milliard d'euros infligée à TikTok (communiqué IP/26/2854), représentant 3,47 fois la précédente amende records d'AliExpress, 2,20 fois les trois sanctions antérieures cumulées et 68,7 % du total infligé sur la période[@commission-fines-tiktok-1-91-billion-for].
+1. **L'entreprise s'évalue elle-même.** Le régulateur juge un rapport qu'il n'a pas écrit.
+1. **Le temps.** L'enquête sur TikTok, ouverte le 19 février 2024, a duré trente-quatre mois.[@this-is-fine-what-2026-s-2-66bn-in-dsa] Un élève qui avait 13 ans au départ en a presque 16 à l'arrivée.
+1. **La preuve.** Une décision fondée sur le temps passé invite à la contestation, car des heures ne sont pas un dommage. Le recours portera sans doute là-dessus.
 
-La portée doctrinale de cette décision tient à son objet : ce n'est pas un contenu illicite qui est visé, mais la conception même du service au titre des articles 34 et 35 (évaluation et atténuation des risques systémiques pour le bien-être physique et mental, notamment des mineurs et adultes vulnérables)[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. « L'application fonctionne comme une machine à sous, à laquelle même les mineurs peuvent accéder 24 heures sur 24 », a déclaré la vice-présidente exécutive Henna Virkkunen[@commission-fines-tiktok-1-91-billion-for].
+Des constats préliminaires visent aussi [Instagram et Facebook](/cas/facebook-files/) depuis juillet 2026.[@meta-dsa-2026] La Cour de justice examine en parallèle les redevances qui financent cette surveillance.[@mlex-redevance]
 
-Sur une base européenne d'environ 189 millions d'utilisateurs mensuels, la Commission pointe le défilement infini, la lecture automatique et un fil hyperpersonnalisé conduisant certains utilisateurs à voir plus de 500 vidéos par jour, 15 % des mineurs à passer plus de quatre heures quotidiennes sur l'application et 29 % des 13–17 ans à y rester bien plus longtemps qu'ils ne le souhaitent[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. Les limites d'écran existantes ont été jugées « faciles à écarter » et inefficaces[@tiktok-hit-with-record-1-91bn-dsa-fine-over].
+## Le KIDS Act : écrire la conception dans la loi
 
-TikTok dispose de jusqu'à fin mai 2027 pour soumettre un plan d'action audité de façon indépendante (avis du Comité européen des services numériques en un mois, puis décision de la Commission en un mois) visant notamment à désactiver le défilement infini, imposer de vraies pauses et bloquer l'usage nocturne des mineurs — sous peine d'astreintes pouvant atteindre 5 % du chiffre d'affaires quotidien mondial moyen[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. L'entreprise conteste une décision qu'elle juge politique et annonce un recours sous environ deux mois (trois mois pour payer), mais ce recours n'est pas suspensif[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. En parallèle, la CJUE a examiné le 12 novembre 2026 le calcul des redevances de supervision du DSA, contesté par Meta et TikTok[@mlex-redevance].
+::: note
+**Proposition**, présentée le 17 septembre 2026. Elle peut encore changer.
+:::
 
-| Plateforme sanctionnée | Date de décision | Montant (part du total) | Base juridique DSA | Griefs principaux et suites procédurales |
-| --- | --- | --- | --- | --- |
-| X | 5 déc. 2025 | 120 M€ (4,3 %) | Art. 25(1), 39, 40(12) | Badge bleu trompeur, registre pub., accès chercheurs. Plan d'action accepté en juillet 2026[@x-plan-2026]. Recours (16 fév. 2026) ; volets contenus illicites / Community Notes ouverts[@dsa-fines-every-penalty-so-far-2-78b]. |
-| Temu | 28 mai 2026 | 200 M€ (7,2 %) | Art. 34 | Produits illicites/dangereux (chargeurs, jouets bébés). Plan d'action accepté le 26 oct. 2026[@temu-plan-2026]. Volet design addictif et recommandation encore ouverts[@dsa-fines-every-penalty-so-far-2-78b]. |
-| AliExpress | 20 juil. 2026 | 550 M€ (19,8 %) | Art. 34–35 | Produits illicites et contrefaçons ; modération insuffisante. Plan d'action du 16 déc. 2026[@aliexpress-plan-2026]. |
-| TikTok | 17 déc. 2026 | 1 910 M€ (68,7 %) | Art. 34–35 | Conception addictive (scroll infini, autoplay, flux personnalisé). Plan audité dû fin mai 2027 ; autres volets séparés ouverts[@commission-fines-tiktok-1-91-billion-for]. |
+Le texte prévoit trois [paliers d'âge](/matieres/ages-et-mineurs/), une vérification qui ne révèle pas l'identité, et la fermeture sous six mois des comptes des moins de 15 ans.[@the-kids-act-explained-shaping-europe-s] Le plus neuf est ailleurs. Il nomme les mécanismes :[@eu-kids-act-com-2026-681-final-document-du]
 
-Total des quatre décisions finales (déc. 2025 – déc. 2026) : 2 780 M€ (2,78 Md€). Dossiers encore au stade de constatations préliminaires : Meta (transparence le 24 oct. 2025[@la-commission-conclut-a-titre-preliminaire-2] ; conception addictive d'Instagram et Facebook en juil. 2026[@meta-dsa-2026]) et volets complémentaires visant TikTok (sécurité des comptes mineurs en juil. 2026 ; effet « rabbit-hole » du fil « For You » en nov. 2026[@tiktok-hit-with-record-1-91bn-dsa-fine-over]).
+- défilement et lecture automatique sans vraie pause, notifications, séries à ne pas rompre (art. 9) ;
+- recommandation fondée sur le profilage, coupée par défaut (art. 10) ;
+- fonctions de comparaison ou d'embellissement du corps (art. 11) ;
+- récompenses variables (art. 13) ;
+- compagnons d'IA et dépendance affective (art. 14 et 15).
 
-## Le KIDS Act (proposition)
+Pour la première fois, un projet de loi énumère les pièces d'une [machine persuasive](/matieres/design-persuasif/). Il fixe aussi des délais courts : 30 jours pour les constats, 90 pour la décision.[@the-kids-act-explained-shaping-europe-s] Reste une question que le texte ne pose pas. Si ces pièces sont dangereuses, l'est-ce seulement pour les enfants ?
 
-Publié le 17 septembre 2026 (procédure 2026/0286 (COD), base juridique Art. 114 TFUE ; consultation publique close le 3 décembre 2026 ; *proposition législative non encore en vigueur*), l'*EU KIDS Act* transforme les lignes directrices DSA de juillet 2025 en règlement contraignant[@eu-kids-act-com-2026-681-final-document-du]. Il instaure trois paliers d'accès aux réseaux sociaux et plateformes vidéo présentant des fonctionnalités risquées (*livestream*, contact avec inconnus, recommandation profilée, notifications d'engagement ou consommation ininterrompue) : interdiction de compte propre avant 13 ans (accès vidéo dédié uniquement via le compte parental, 1 h/jour max, Art. 7), « mini-compte » supervisé à 13–14 ans (1 h/jour max, contacts pré-approuvés, Art. 6(2)) et compte autonome dès 15 ans (paramètres protecteurs jusqu'à 18 ans)[@the-kids-act-explained-shaping-europe-s].
+## Le Digital Fairness Act : l'adulte, mais comme client
 
-La vérification d'âge exclut l'auto-déclaration et impose une solution européenne certifiée fondée sur la preuve à divulgation nulle de connaissance (*zero-knowledge proof*), incluant une application gratuite ou le Portefeuille d'identité numérique européen (eIDAS 2) ; les comptes existants des moins de 15 ans (ou d'âge non établi) devront être désactivés sous 6 mois[@the-kids-act-explained-shaping-europe-s]. Le Chapitre III impose le *Safety by Design* par défaut : interdiction du design addictif (Art. 9 : *autoplay* sans pause réelle, notifications hors activité, *streaks* punitifs, récompenses de *live*), recommandations coupées du profilage d'engagement et de données externes par défaut (Art. 10), suppression des fonctionnalités de comparaison ou d'embellissement corporel (Art. 11), blocage des récompenses variables (Art. 13) et encadrement des jeux, chatbots et compagnons IA contre la dépendance émotionnelle (Art. 14–15)[@eu-kids-act-com-2026-681-final-document-du].
+::: note
+**Proposition**, présentée le 11 novembre 2026, COM(2026) 1100.[@brussels-11-11-2026-com-2026-1100-final]
+:::
 
-Pour les très grandes plateformes, l'Article 35 accélère la procédure (constats préliminaires en 30 jours, décision finale en 90 jours, contre près de deux ans pour TikTok)[@the-kids-act-explained-shaping-europe-s], tandis que la communication d'accompagnement évoquerait un mécanisme d'approbation *ex ante* des nouvelles fonctionnalités[@proposal-for-the-eu-kids-act-keeping].
+Le règlement remplacerait la directive de 2005 sur les pratiques commerciales déloyales et viserait tous les commerçants. Les amendes pourraient atteindre 6 % du chiffre d'affaires mondial.[@making-your-online-experience-fairer; @digital-fairness-act-what-the-eu-proposal]
 
-## Le Digital Fairness Act (proposition)
+Son annexe interdit en toute circonstance **dix pratiques** (points 53 à 62). On peut les ranger en trois familles.[@brussels-11-11-2026-com-2026-1100-final]
 
-Déposé le 11 novembre 2026 (*proposition non encore en vigueur* ; abrogation de la Directive 2005/29/CE au profit d'un règlement d'effet direct applicable 12 mois après entrée en vigueur, Art. 38 et 40, accompagné d'une directive de simplification modifiant la Directive droits des consommateurs[@brussels-11-11-2026-com-2026-1100-final]), le *Digital Fairness Act* complète l'édifice en s'appliquant à toutes les entreprises B2C[@brussels-11-11-2026-com-2026-1100-final].
-
-Adossé à une consultation de 1 733 réponses (72 % favorables à des règles contraignantes sur les *dark patterns*, 70 % sur le *design* addictif et la personnalisation déloyale, 68 % sur le marketing d'influence[@brussels-11-11-2026-com-2026-1100-final]), le texte prolongerait les réformes déjà actives (fonction de rétractation en ligne depuis le 19 juin 2026[@the-digital-fairness-act-proposal-in-depth]). La Commission estime qu'il permettrait aux consommateurs d'économiser jusqu'à 13,7 milliards EUR par an, avec des amendes pouvant atteindre 6 % du chiffre d'affaires mondial[@making-your-online-experience-fairer; @digital-fairness-act-what-the-eu-proposal]. Son Annexe I (Partie III, points 53 à 62, Art. 10(2)) dresse une liste noire de dix *dark patterns* interdits en toutes circonstances[@brussels-11-11-2026-com-2026-1100-final] :
-
-| Point (Annexe I) | Pratique interface interdite per se (proposition DFA du 11 novembre 2026) |
+| Famille | Pratiques interdites |
 | --- | --- |
-| 53 | Fausses affirmations sur la disponibilité ou la popularité d'un produit, ou omission de réserves pertinentes |
-| 54 | Mentions persistantes pendant la commande sur la disponibilité ou la popularité pour créer un sentiment de rareté |
-| 55 | Options par défaut à refuser, ou consentement inféré au paiement d'un produit supplémentaire, différent ou en quantité accrue |
-| 56 | Présentation de l'option de refus d'achat ou d'arrêt d'abonnement comme le « mauvais choix » (*confirm-shaming*) |
-| 57 | Fausse impression qu'il n'existe aucune autre option que celle mise en avant |
-| 58 | Demandes persistantes invitant à effectuer ou modifier un choix déjà arrêté sans obligation légale (*nagging*) |
-| 59 | Langage trompeur ou ambigu dans les choix, incluant cadrage inversé ou doubles négations |
-| 60 | Mise en avant réduite du prix, de la durée ou du renouvellement automatique par rapport aux autres informations essentielles |
-| 61 | Notifications suggérant faussement qu'une personne a contacté le consommateur ou qu'une affaire requiert son attention |
-| 62 | Démarches pour refuser, se rétracter ou modifier un choix disproportionnellement plus nombreuses, complexes ou longues |
+| **Mentir sur la situation** | Fausse popularité ou disponibilité ; rareté martelée pendant la commande ; fausse impression qu'il n'existe pas d'autre choix ; notification feignant un contact |
+| **Peser sur le refus** | Présenter le refus comme un mauvais choix ; relancer après une décision ; imposer des démarches de sortie plus longues |
+| **Brouiller le choix** | Options payantes déjà cochées ; formulations ambiguës ou doubles négations ; prix et renouvellement peu visibles |
 
-Les articles 11 à 17 et 36 imposent la responsabilité conjointe marque/influenceur, un interrupteur désactivant les fonctions addictives, la désactivation par défaut des monnaies virtuelles et l'interdiction des *loot boxes* et du *pay-to-win* pour les mineurs, la confirmation active après essai gratuit, l'accès à un interlocuteur humain et des garanties lors d'achats via agents IA[@brussels-11-11-2026-com-2026-1100-final].
+Dans les trois cas, quelqu'un **achète** ou tente de partir. C'est la limite héritée du droit de la consommation. Un interrupteur désactivant les fonctions addictives est aussi prévu, mais il laisse à l'usager la charge d'appuyer. On sait pourtant combien pèse le [réglage par défaut](/matieres/sciences-comportementales/).
 
-Dans une analyse anticipative publiée en octobre 2026 (avant la parution du texte final), le cabinet *Taylor Wessing* soulevait toutefois des risques d'empilement normatif, de paternalisme envers les adultes (p. ex. risque d'atteindre des mécaniques de *streaks* éducatives ou sportives) et de rupture du lien historique entre droit de la consommation et décision transactionnelle[@eu-digital-fairness-act-dark-patterns-and]. Le Comité économique et social européen (CESE) plaide de son côté pour une consolidation en un corpus lisible centré sur l'impact réel des pratiques[@digital-fairness-act-should-protect].
+L'opposition existe. Le cabinet Taylor Wessing redoute l'empilement des normes et un paternalisme envers les adultes, qui toucherait jusqu'aux séries d'une application de langues ou de sport.[@eu-digital-fairness-act-dark-patterns-and] L'objection est sérieuse : le mécanisme est le même, seule la fin diffère. Le Comité économique et social européen demande plutôt un ensemble de règles lisible.[@digital-fairness-act-should-protect]
 
-## Tableau d'ensemble des instruments
+## Notre lecture
 
-Entre février 2025 et décembre 2026, l'action publique a nettement changé de nature, passant de la recommandation éthique à l'obligation portant sur la conception des systèmes (*design*) et sur la responsabilité juridique.
+Le droit ne sait pas nommer un pouvoir sans auteur, et il a trouvé mieux que de le nommer. En traitant l'attention comme un **milieu à risque**, il rejoint Foucault sans le citer : on ne juge pas une volonté, on règle une population.
 
-| Instrument juridique / Juridiction | Date clé / Statut à fin décembre 2026 | Cible principale | Mécanisme ou sanction |
-| --- | --- | --- | --- |
-| AI Act UE — article 5(1)(a)[@guidelines-on-prohibited-artificial] | Lignes directrices publiées le 4 févr. 2025 (version consolidée au 27 juil. 2026) | Pratiques IA subliminales et manipulatrices | Interdiction légale précisée par des lignes directrices non contraignantes |
-| Digital Services Act (DSA, UE)[@commission-fines-tiktok-1-91-billion-for] | 4 amendes finales (déc. 2025–déc. 2026) | Interfaces trompeuses, design addictif, risques systémiques, accès chercheurs | 2,78 Md€ cumulés (TikTok 1,91 Md€ ; AliExpress 550 M€ ; Temu 200 M€ ; X 120 M€) + injonctions de refonte |
-| EU KIDS Act (UE)[@bruxelles-autorise-la-france-a-interdire] | Proposition déposée en sept. 2026 | Accès des mineurs aux réseaux sociaux | 3 paliers : interdit <13 ans ; « mini-compte » parent 1 h/jour sans *scroll* infini à 13–14 ans ; seul dès 15 ans |
-| Digital Fairness Act (UE)[@dark-patterns-face-an-outright-ban-under] | Proposition déposée le 11 nov. 2026 | *Dark patterns* en ligne | Processus législatif engagé en vue d'une interdiction franche |
-| Directive travail de plateformes (UE)[@platform-workers-deal-on-new-rules-on] | Accord déc. 2023 (transposition 2026) + initiative EMPL nov. 2025 | Management algorithmique au travail | Supervision humaine des sanctions/licenciements ; présomption de salariat ; extension générale proposée |
-| Australie — *Social Media Minimum Age Act 2024*[@bruxelles-autorise-la-france-a-interdire] | Adoptée 29 nov. 2024 ; en vigueur 10 déc. 2025 | Interdiction <16 ans sur 10 grandes plateformes | Pas de dérogation parentale ; premiers bilans mitigés |
-| France (texte révisé <15 ans)[@bruxelles-autorise-la-france-a-interdire] | Feu vert Bruxelles 14 déc. 2026 (suite loi Miller censurée le 14 août 2026) | Réseaux à fonctionnalités risquées | Accès révocable par parents dès 13 ans ; extinction prévue au plus tard le 31 déc. 2028 (*KIDS Act*) |
-| Brésil[@bresil-eca; @tracking-efforts-to-restrict-or-ban-teens] | Loi 15.211 de septembre 2025, en vigueur le 17 mars 2026 | Mineurs (comptes des moins de 16 ans liés aux parents) | Fin pub comportementale/profilage mineurs et autodéclaration d'âge ; jusqu'à 50 M BRL ou 10 % du CA local |
-
-## Manipulation contre psychopouvoir
-
-Interprétation : le droit avance par la notion de manipulation, individualisable et prouvable, plutôt que par celle de psychopouvoir, structurelle. C'est à la fois sa force (sécurité juridique) et sa limite : un pouvoir diffus qui ne trompe personne en particulier mais reconfigure l'attention de tous reste largement hors de portée. Le futur Digital Fairness Act, s'il retient la notion de design addictif, serait le premier texte à viser frontalement l'économie de l'attention en tant que telle.
+Mais il emprunte alors les outils de ce qu'il combat. Évaluer, mesurer, atténuer, auditer sont des techniques de gestion. Une plateforme peut devenir conforme et rester captivante. Ce que le droit ne demande jamais, c'est **qui devrait décider** de ce qu'un fil optimise. Cette question-là appartient à la [politique](/angles-morts/ecologie-de-l-attention/).
 
 ::: nuance
-**Avant tout usage juridique.** - La date et la référence du Digital Fairness Act (adoption de la proposition par la Commission le 11 novembre 2026, COM(2026) 1100, procédure 2026/0356(COD)) sont confirmées par la page officielle de la Commission et par le Parlement européen, et le résumé de son contenu a été contrôlé dans le texte de la proposition. Ce n'est qu'une proposition : ses articles peuvent changer.
+**Avant tout usage juridique**, revenir aux textes officiels. Le KIDS Act et le Digital Fairness Act ne sont que des propositions. Les règles hors d'Europe figurent dans [Contentieux américains](/matieres/contentieux-americains/) et [Âges et mineurs](/matieres/ages-et-mineurs/).
 :::

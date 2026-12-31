@@ -10,19 +10,52 @@ cible: "Opinions européennes"
 modele: "Budget d'État"
 effet: "Opération avérée ; influence réelle faible ou inconnue"
 preuve: partiel
-chapo: "Des clones de grands journaux européens, et ce paradoxe : pour ses auteurs, être démasqué était une réussite."
+chapo: "De faux journaux, des millions de commentaires, un budget d'État. Le meilleur client de l'opération était son propre commanditaire, et ses meilleurs diffuseurs furent ceux qui la dénonçaient."
 voir: [/matieres/guerre-cognitive/, /cas/roumanie/, /angles-morts/belgique/]
 ---
+::: essentiel
+- Une opération russe avérée : clones de grands médias, faux comptes, publicités payées par des profils jetables.
+- Plus de 3 100 documents internes ont fuité. Ils montrent des exécutants soucieux de **prouver leur succès** à Moscou.
+- Leur preuve favorite : les articles occidentaux qui les démasquaient.
+:::
+
 ## L'opération
 
-Dévoilée en septembre 2022 par *EU DisinfoLab* puis documentée en France en juin 2023 par VIGINUM (355 noms de domaine usurpant des médias et typosquattage de quatre quotidiens, selon *cr451.fr*), l'opération russe *Doppelgänger* constitue un cas d'école d'ingérence informationnelle hybride, incluant aussi le clonage de sites gouvernementaux français[@doppelganger-l-efficacite-en-trompe-l-il]. La campagne s'appuie sur 70 à 700 sites miroirs attribués à la *Social Design Agency* (SDA), *Structura*, *Dialog* et *Dialog Regions*[@mpf-report-series-8-2025-beyond-operation].
+En septembre 2022, l'association EU DisinfoLab découvre des copies de grands journaux européens. L'adresse diffère d'une lettre, l'article est faux. En 2023, le service français VIGINUM relève 355 noms de domaine.[@doppelganger-l-efficacite-en-trompe-l-il] Derrière, des entreprises russes : Social Design Agency et Structura.[@mpf-report-series-8-2025-beyond-operation]
 
-Selon un rapport publié en mai 2025 (*Beyond Operation Doppelgänger*, diffusé par l'autorité suédoise de défense psychologique *MPF* et hébergé par l'université de Lund) et reposant sur plus de 3 100 documents internes ayant fuité, cet écosystème s'inscrit dans un réseau numérique de propagande lié au Kremlin financé à hauteur d'environ 600 millions d'euros par an[@mpf-report-series-8-2025-beyond-operation].
+Selon le FBI, l'agence aurait produit en quatre mois de 2024 près de 40 000 contenus et **33,9 millions de commentaires**.[@mpf-report-series-8-2025-beyond-operation-2] L'ensemble du réseau de propagande auquel elle appartient coûterait environ 600 millions d'euros par an.[@mpf-report-series-8-2025-beyond-operation]
 
-D'après le FBI cité par ce même rapport, la SDA aurait coordonné près de 40 000 contenus et 33,9 millions de commentaires entre janvier et avril 2024, visant notamment les élections européennes et les Jeux olympiques de 2024[@mpf-report-series-8-2025-beyond-operation-2]. L'amplification combine faux comptes commentateurs, achat de publicités Facebook via des comptes jetables (*burner accounts* — 96 % des indicateurs publiés par Meta concernant des domaines de redirection bloqués)[@doppelganger-hub-eu-disinfolab] et recours à l'IA générative documenté par OpenAI en mai 2024[@doppelganger-hub-eu-disinfolab], sur fond de mécanismes de diffusion politique fortement sensibles aux émotions morales tels que le confirme la littérature (*PubMed*, 2025)[@estimating-the-effect-size-of-moral].
+La technique est rustique. Copier l'habit d'un journal, c'est reconnaître que le journal a encore du **crédit**. Personne ne contrefait une monnaie sans valeur.
 
-## Le paradoxe du *debunking*
+## L'intérieur de la machine
 
-La découverte la plus paradoxale du rapport suédois de mai 2025 relève toutefois d'un psychopouvoir réflexif : *Doppelgänger* aurait été « sur-médiatisée et sous-analysée »[@mpf-report-series-8-2025-beyond-operation]. Selon les auteurs, pour la SDA, être vérifiée (*fact-checkée*), exposée et dénoncée constituait un succès : les plus de 350 articles de médias internationaux consacrés à la campagne lui ont offert un retour sur investissement remarquable pour démontrer sa « pénétration de marché » auprès du réseau de Sergueï Kirienko au Kremlin et obtenir davantage de budgets[@mpf-report-series-8-2025-beyond-operation].
+En mai 2025, des chercheurs de l'université de Lund publient l'analyse des documents fuités, pour l'agence suédoise de défense psychologique.[@mpf-report-series-8-2025-beyond-operation] On s'attend à une officine redoutable. On trouve une **agence de communication**, avec ses rapports d'activité, ses indicateurs et son souci du renouvellement de contrat.
 
-La réaction indignée des observateurs devient alors involontairement un levier de valorisation de l'opération. Sur le plan réglementaire, le *NATO StratCom COE* souligne que *Doppelgänger* constitue un test majeur du DSA : dès lors qu'*EU DisinfoLab* avait notifié Meta par courriel, la plateforme disposait d'une connaissance effective au sens de l'article 6.1(a), déclenchant son obligation d'agir promptement en vertu de l'article 6.1(b)[@the-doppelganger-case-nato-stratcom-coe].
+Elle doit convaincre l'entourage de Sergueï Kirienko, au Kremlin, qu'elle sert à quelque chose. Comment mesurer une influence sur l'opinion allemande ? Elle ne le peut pas plus que nous. Elle produit donc ce qui se compte : des contenus, des commentaires, des vues.
+
+Et des **coupures de presse**. Plus de 350 articles de médias internationaux l'ont décrite comme une menace majeure. Chacun devenait une pièce au dossier. Être démasqué était un succès. Les auteurs jugent l'affaire « sur-médiatisée et sous-analysée ».[@mpf-report-series-8-2025-beyond-operation]
+
+## L'influence de qui sur qui ?
+
+Le schéma habituel est renversé. Le premier public manipulé est le **donneur d'ordre**, à qui l'on présente l'indignation occidentale comme un résultat. Le même jeu unissait [Bernays](/cas/bernays/) à ses clients et [Cambridge Analytica](/cas/cambridge-analytica/) aux siens.
+
+On peut en rire, avec une réserve. Une opération sans effet sur les opinions peut en avoir sur la confiance. Le lecteur qui apprend qu'on copie son journal regarde ensuite l'original avec un doute. Aucune étude citée ici ne mesure ce dommage-là.
+
+## Les complicités ordinaires
+
+Les faux articles étaient poussés par des **publicités Facebook**, achetées avec des comptes jetables. OpenAI a repéré l'emploi de ses outils en mai 2024.[@doppelganger-hub-eu-disinfolab] L'opération achetait de l'attention au même guichet qu'un marchand de chaussures.
+
+Le centre d'excellence de l'OTAN y voit une épreuve pour le DSA : une fois prévenue par EU DisinfoLab, Meta avait connaissance des faits et devait agir vite.[@the-doppelganger-case-nato-stratcom-coe] La question la moins spectaculaire est la plus utile. Il est plus facile de fermer une caisse que de vaincre un récit.
+
+## Comment en parler sans l'aider
+
+- Dire **ce qui est mesuré** (contenus, dépenses) et ce qui ne l'est pas (effets).
+- Décrire la technique plutôt que reproduire le message.
+- Nommer les intermédiaires qui ont encaissé.
+- Éviter « menace sans précédent », que l'agence découpera pour son client.
+
+Cette page n'échappe pas au paradoxe. Elle essaie de l'atténuer.
+
+## Ce que le cas démontre
+
+Beaucoup d'opérations d'influence sont évaluées par ceux qui les vendent. Le volume se fait passer pour l'effet. Le constat vaut aussi pour nos propres bilans : 88 % des détections européennes viennent d'[une seule plateforme](/matieres/guerre-cognitive/), celle qui se laisse observer.

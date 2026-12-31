@@ -10,19 +10,56 @@ cible: "Spectateurs de vidéos politiques"
 modele: "Publicité"
 effet: "Effet moyen faible ; exposition réelle de minorités"
 preuve: conteste
-chapo: "L'algorithme radicalise-t-il ? Moins qu'on ne le dit, et pas de la façon qu'on croit."
+chapo: "L'algorithme conduirait pas à pas du tutoriel de cuisine à l'extrême droite. En observant les écrans de 1 181 personnes, des chercheurs ont trouvé une histoire moins effrayante, et plus gênante."
 voir: [/matieres/algorithmes-et-polarisation/, /idees-recues/, /cas/tiktok/]
 ---
-## Les indices à charge
+::: essentiel
+- La descente involontaire dans l'extrême existe, mais elle est **très rare**.
+- Ceux qui regardent ces chaînes les cherchent, s'y abonnent ou arrivent d'ailleurs. Une infime minorité fait presque tout le visionnage.
+- L'algorithme n'est pas innocent pour autant : il **sert** fidèlement ceux qui sont déjà là.
+:::
 
-Peu de dossiers montrent autant l'écart entre intuition publique et mesure empirique que la radicalisation par YouTube. Une revue systématique de 23 études (indexée sur *PMC*) relevait que la majorité trouvaient des résultats mixtes ou favorables à l'hypothèse d'une facilité d'accès aux contenus problématiques — 9 études documentant un effet de bulle de filtre, contre 2 réfutant ce rôle[@systematic-review-youtube-recommendations].
+## Une image trop parfaite
 
-Une expérience par comptes fictifs (*sock puppets*) publiée dans *PNAS* en 2023 observait une nuance importante : sans constater d'escalade majeure dans l'extrémisme idéologique, elle notait une part croissante de vidéos extrémistes ou conspirationnistes en profondeur dans le fil de recommandation (surtout pour les profils de droite) ; bien que plafonnant à 2,5 % des recommandations, elles étaient rencontrées par un peu plus d'un tiers des utilisateurs (et jusqu'à 40 % pour les comptes très à droite)[@auditing-youtube-s-recommendation-system].
+Vers 2018, une expression s'impose : le « terrier du lapin ». On ouvre une vidéo anodine, la suivante est un peu plus vive, la dixième est un appel à la haine. L'image a tout pour plaire. Elle a un coupable mécanique, une victime innocente et une pente continue.
 
-## Les contre-épreuves
+Beaucoup d'études semblaient la confirmer. Une revue de 23 travaux en compte 9 qui trouvent une bulle, contre 2 qui la réfutent.[@systematic-review-youtube-recommendations] La plupart envoyaient toutefois des **robots** cliquer sur les recommandations. Un robot n'a pas de goûts, ne s'ennuie pas et ne ferme jamais l'onglet.
 
-Cependant, des études longitudinales et contrefactuelles à grande échelle relativisent fortement l'idée d'un algorithme moteur autonome de radicalisation. Dès 2020–2021 (*PNAS*), Homa Hosseinmardi, Amir Ghasemian, Duncan Watts et leurs collègues ont comparé les traces réelles de navigation *sur et hors* YouTube : les consommateurs de contenus d'extrême droite consommaient déjà massivement ce type de médias ailleurs sur le web, et les sessions les plus longues basculaient vers du divertissement non politique[@examining-the-consumption-of-radical].
+## Regarder des gens plutôt que des robots
 
-Une prépublication contrefactuelle (*arXiv*, 2023, relayée par le CSSLab de l'université de Pennsylvanie en février 2024) postérieure aux modifications apportées par YouTube en 2019 — 1 304 trajectoires indépendantes de 120 vidéos cumulant plus de 640 975 minutes de visionnage — montre que s'en remettre exclusivement à la recommandation conduit à une diète moins partisane que les choix humains intrinsèques : lorsque des bots reviennent vers des contenus modérés, la barre latérale « oublie » la poussée extrémiste en environ 30 vidéos (la page d'accueil réagissant plus lentement)[@the-youtube-algorithm-isn-t-radicalizing].
+En 2020, l'équipe d'Annie Chen et Brendan Nyhan a suivi, avec leur accord, le navigateur de 1 181 Américains.[@chen-2023]
 
-De même, une étude parue dans *PNAS Nexus* (2023) relève que la catégorie extrême droite était la plus difficile à atteindre par recommandation (quatre classes politiques échouant à y basculer, l'extrême gauche nécessitant 29 vidéos en moyenne), concluant même à une orientation plutôt à gauche de l'algorithme dans le contexte politique américain[@youtube-s-recommendation-algorithm-is-left]. L'algorithme reflète et accompagne donc des préférences préexistantes au moins autant qu'il ne les façonne — plaidant pour des approches d'inoculation cognitive (exposer préalablement les ressorts fallacieux, comme dans l'expérience de Lewandowsky et Yesilada, 2020) plutôt que pour la seule suppression de contenus[@systematic-review-youtube-recommendations].
+| Constat | Mesure |
+| --- | --- |
+| Ont vu au moins une vidéo d'une chaîne extrémiste | 6,1 % |
+| Font 80 % du temps passé sur ces chaînes | **0,6 %** des participants |
+| Vues venant de personnes déjà **abonnées** à la chaîne | 54,7 % |
+| Visites venant de l'extérieur de YouTube | environ la moitié |
+| Non-abonnés conduits par une recommandation vers une chaîne extrémiste ou « alternative » | 3 % |
+| Visites correspondant à une vraie descente (critères stricts) | 0,01 % |
+
+Le profil de ces spectateurs est parlant. Ils exprimaient déjà un ressentiment fort, en particulier un **sexisme hostile**.[@chen-2023] L'algorithme n'avait pas fabriqué leur colère. Il leur gardait une place.
+
+Une étude antérieure disait la même chose par un autre chemin. Les amateurs de ces contenus en consommaient aussi ailleurs sur le web.[@examining-the-consumption-of-radical]
+
+## Pourquoi cela ne clôt pas l'affaire
+
+**Les dates.** YouTube a modifié ses recommandations en 2019. Presque toutes les études rassurantes ont été menées après. Elles ne disent rien de ce qui se passait avant, et suggèrent même que la **pression publique a servi**.
+
+**Les grands nombres.** Trois pour cent des participants, c'est peu. Rapporté aux usagers réels de la plateforme, cela ferait beaucoup de monde. Les robots, eux, trouvaient jusqu'à 2,5 % de vidéos problématiques en profondeur, rencontrées par un tiers des profils.[@auditing-youtube-s-recommendation-system]
+
+**Le service rendu.** Quand on regarde déjà une chaîne « alternative », près de la moitié des recommandations mènent à d'autres du même genre.[@chen-2023] La machine ne convertit pas, elle **approvisionne**.
+
+**Le reste du monde.** Ces études sont américaines et en anglais.
+
+Des travaux avec robots concluent même que suivre l'algorithme conduit à des contenus plus modérés que ceux que les gens choisissent, et qu'il « oublie » une phase extrême en une trentaine de vidéos.[@the-youtube-algorithm-isn-t-radicalizing] Une autre lui trouve plutôt un penchant à gauche.[@youtube-s-recommendation-algorithm-is-left] Il faut les citer, et noter qu'elles partagent le défaut des robots.
+
+## Une victime trop commode
+
+La théorie du terrier disait aux proches : il ou elle a été **entraîné**. C'était consolant. Les données disent plutôt : il ou elle cherchait quelque chose, et l'a trouvé facilement.
+
+La politique change du tout au tout. Régler la recommandation reste utile. Mais il faut aussi se demander d'où vient le ressentiment, qui finance ces chaînes, et comment on y arrive depuis d'autres sites. Aucune mise à jour ne fera ce travail.
+
+## Ce que le cas démontre
+
+Le pouvoir d'un algorithme est rarement de **convertir**. Il est d'offrir à chaque inclination un lieu, des semblables et un revenu. On retrouve la conclusion de la page [Algorithmes et polarisation](/matieres/algorithmes-et-polarisation/) : il faut regarder ce que la plateforme fait à ceux qui publient, plus encore qu'à ceux qui regardent.

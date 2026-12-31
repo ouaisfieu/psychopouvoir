@@ -2,65 +2,85 @@
 title: "Santé mentale des adolescents : un débat ouvert"
 nav: Santé mentale des ados
 ordre: 5
-chapo: "Les usages problématiques augmentent, les effets moyens restent faibles, et les spécialistes ne sont pas d'accord sur la cause. Voici les pièces du dossier, des deux côtés."
+chapo: "Les usages problématiques augmentent, les effets moyens restent faibles. Les deux camps ont raison sur leur chiffre. Ils ne répondent simplement pas à la même question."
 voir: [/matieres/ages-et-mineurs/, /matieres/attention-et-cognition/, /cas/facebook-files/, /cas/tiktok/]
 graphiques: true
 ---
 ::: essentiel
-- **Établi** : l'usage problématique des réseaux passe de 7 à 11 % des adolescents entre 2018 et 2022 dans l'enquête HBSC.[@oms-hbsc-2024]
+- **Établi** : l'usage problématique des réseaux passe de 7 à 11 % des adolescents entre 2018 et 2022.[@oms-hbsc-2024]
 - **Contesté** : que les réseaux expliquent à eux seuls la hausse de l'anxiété et de la dépression.
-- **Souvent oublié** : ne pas être sur les réseaux a aussi un coût, quand tous les autres y sont.
+- **Mal compris** : un effet moyen minuscule peut cacher des enfants gravement atteints. Et un effet réel sur l'individu peut ne rien dire de l'évolution d'un pays.
 :::
 
 {% include "graphiques/hbsc.njk" %}
 
-## Ce que mesurent les grandes enquêtes
+## Trois questions que l'on confond
 
-En octobre 2026, DataReportal compte 5,81 milliards d'identités actives sur les réseaux sociaux (69,9 % de la population mondiale, +151 millions en un an), pour une moyenne de 2 h 21 par jour[@global-social-media-statistics-datareportal]. Surtout, l'enquête HBSC 2022 du Bureau régional européen de l'OMS (publiée en septembre 2024 auprès de près de 280 000 adolescents de 11, 13 et 15 ans dans 44 pays et régions d'Europe, d'Asie centrale et du Canada) mesure une hausse de l'usage problématique des réseaux sociaux de 7 % en 2018 à 11 % en 2022 — avec un écart marqué entre filles (13 %) et garçons (9 %) —, tandis que 12 % sont exposés au risque de jeu vidéo problématique (16 % garçons, 7 % filles)[@oms-hbsc-2024].
+| Question | Ce qu'il faut pour y répondre | Où en est-on ? |
+| --- | --- | --- |
+| Ce service nuit-il à **certains** enfants ? | Des dossiers, des documents internes, des essais | Oui, c'est solidement documenté |
+| Nuit-il à l'enfant **moyen** ? | De grandes enquêtes | Un lien faible et variable |
+| Explique-t-il la dégradation **depuis 2010** ? | Comparer des pays et des époques | Personne ne l'a démontré |
 
-Aux États-Unis, le CDC (*NCHS Data Brief 513*, 2024, relevés 2021–2023) estime que 50,4 % des 12–17 ans cumulent 4 heures ou plus d'écran quotidien en semaine hors travail scolaire (45,6 % chez les 12–14 ans, 55,0 % chez les 15–17 ans ; l'écart filles/garçons rapporté à 52,5 % contre 48,3 % n'est pas statistiquement significatif) ; dans ce groupe, 27,1 % déclarent des symptômes anxieux et 25,9 % des symptômes dépressifs sur les deux dernières semaines, contre respectivement 12,3 % et 9,5 % en dessous de 4 heures — corrélation transversale qui n'établit pas de lien causal[@cdc-db513].
+Un camp cite la première réponse, l'autre la deuxième, et tous deux parlent comme s'ils avaient tranché la troisième. Une grande partie de la dispute tient là.
 
-Le Pew Research Center (enquêtes 2024 publiées en avril 2025) observe que 45 % des adolescents américains jugent leur temps excessif (contre 36 % en 2022), 44 % ont tenté de réduire et 48 % estiment que les réseaux nuisent à leur génération (contre 32 % en 2022 ; pour eux-mêmes, 14 % contre 9 %)[@pew-2025].
+## L'accusation
 
-Une revue systématique récente situe la prévalence diagnostique mondiale chez les 15–19 ans (estimation OMS) à 5,5 % pour les troubles anxieux et 3,5 % pour les troubles dépressifs, et montre que le risque numérique tient moins à la durée brute qu'aux modalités d'engagement — défilement passif, réactivité émotionnelle, comparaison d'apparence — médiées notamment par la perturbation du sommeil[@social-media-engagement-patterns-in]. Deux essais randomisés contrôlés suggèrent néanmoins un bénéfice réversible à court terme : un essai de l'Iowa State University de 2023 (*n* = 230 étudiants, plafond de 30 min/jour durant 2 semaines)[@iowa-2023] et un essai de l'Université de Pennsylvanie de 2018 (*n* = 143 étudiants, 10 min/application durant 3 semaines) font état de réductions significatives des symptômes de l'humeur[@penn-2018].
+Dans *The Anxious Generation* (2024), Jonathan Haidt attribue la montée de la détresse à un « grand recâblage » de l'enfance vers 2010 : le téléphone remplace le jeu libre. Il propose quatre normes, dont pas de réseaux avant 16 ans et une école sans téléphone.[@the-anxious-generation]
 
-## L'accusation : Jonathan Haidt
+Le *World Happiness Report 2026* lui donne un chapitre, présenté honnêtement comme un **réquisitoire** : « *We are making the case for the prosecution.* »[@social-media-is-harming-adolescents-at-a] Ses pièces les plus fortes ne sont pas des corrélations.
 
-C'est sur le passage de ces signaux au récit causal global que s'opposent Jonathan Haidt et une large partie des chercheurs en psychologie du développement. Dans *The Anxious Generation* (Penguin Press, 2024 — 111 semaines consécutives sur la liste des best-sellers du *New York Times* en juin 2026[@the-anxious-generation]), Haidt impute la montée de l'anxiété, de la dépression et des automutilations adolescentes à un « grand recâblage » (*great rewiring*) survenu vers 2010 (smartphones, réseaux sociaux et parentalité surprotectrice éliminant le jeu libre) et défend quatre normes : pas de smartphone avant le lycée, pas de réseaux sociaux avant 16 ans, écoles sans téléphone et restauration du jeu libre autonome[@the-anxious-generation].
+- **Un essai mené par Meta** elle-même montre des bénéfices quand on réduit l'usage.[@social-media-is-harming-adolescents-at-a]
+- **Des documents internes** font état d'adolescentes qui attribuent leur mal-être à Instagram. Voir [Facebook Files](/cas/facebook-files/).
+- **Le regret des usagers.** Entre un tiers et la moitié des jeunes adultes préféreraient que certaines plateformes n'aient jamais existé.[@social-media-is-harming-adolescents-at-a]
 
-## Le World Happiness Report 2026, réquisitoire et contradiction
+Deux essais extérieurs vont dans le même sens. Limiter l'usage pendant deux ou trois semaines réduit des symptômes chez des étudiants.[@iowa-2023; @penn-2018] Ils portent sur 230 et 143 personnes, plus âgées, qui savaient ce que l'on testait.
 
-La parution du *World Happiness Report 2026* le 19 mars 2026 — publié par le Wellbeing Research Centre de l'Université d'Oxford avec Gallup et le UN Sustainable Development Solutions Network — constitue un jalon majeur dans la controverse scientifique sur les plateformes sociales[@world-happiness-report-2026-shows-a-complex]. La richesse singulière de ce volume tient à sa pluralité interne : loin d'imposer une ligne univoque, il confronte un réquisitoire assumé à des analyses internationales nettement plus nuancées[@social-media-is-harming-adolescents-at-a].
+En revanche, l'argument sur les vidéos courtes qui altéreraient la formation des neurones[@social-media-is-harming-adolescents-at-a-2] reste une hypothèse. Il nous semble affaiblir le reste.
 
-Dans le chapitre 3 — auquel contribue notamment le psychologue Jonathan Haidt, auteur de *The Anxious Generation* —, les auteurs revendiquent une posture d'accusation transparente (« *We are making the case for the prosecution* ») tout en invitant les lecteurs à lire leurs contradicteurs[@social-media-is-harming-adolescents-at-a]. Le chapitre articule sept lignes de preuves pour répondre positivement à deux interrogations : la dangerosité actuelle du produit et la question des tendances historiques (la migration de la vie sociale adolescente vers les plateformes au début des années 2010 a-t-elle substantiellement contribué à la hausse de la dépression et de l'anxiété antérieure à la pandémie ?)[@social-media-is-harming-adolescents-at-a-2].
+## La défense
 
-Les enquêtes citées font ressortir un regret massif : 62 % des 16–24 ans jugent que les réseaux sociaux font plus de mal que de bien aux moins de 16 ans (66 % chez les femmes de la génération Z), et 55 % estiment que la vie serait meilleure s'ils leur étaient interdits (contre 22 % d'avis contraire)[@social-media-is-harming-adolescents-at-a-2]. Entre un tiers et la moitié des jeunes adultes souhaiteraient que certaines plateformes utilisées cinq heures ou plus par jour n'aient jamais existé ; chez les parents, 62 % expriment un regret équivalent envers TikTok et X — davantage que pour l'alcool et à égalité avec les armes à feu[@social-media-is-harming-adolescents-at-a].
+Amy Orben et Andrew Przybylski ont analysé 355 358 adolescents. L'usage du numérique explique **au plus 0,4 %** des différences de bien-être.[@technology-use-explains-at-most-0-4-of] La psychologue Candice Odgers ajoute que les jeunes déjà en difficulté utilisent davantage les réseaux, et que l'on oublie la pauvreté, les violences ou le manque de psychologues.[@odgers-2024]
 
-Du côté des enseignants, 42,2 % tiennent fermement smartphones et réseaux sociaux pour des « causes majeures de la détérioration de la santé mentale des élèves », contre seulement 1,3 % jugeant ces inquiétudes « exagérées »[@social-media-is-harming-adolescents-at-a-2]. Le chapitre mobilise en outre des documents internes divulgués par des lanceurs d'alerte ou des litiges, des études transversales sur les gros utilisateurs (≥5 h/jour, soit environ un quart des filles de 14 ans et 10 % des garçons dans l'une des études citées), ainsi que des expériences de réduction d'usage — y compris un essai contrôlé randomisé interne de Meta montrant des bénéfices multiples pour la santé mentale[@social-media-is-harming-adolescents-at-a].
+D'autres mettent en cause la courbe elle-même. Aux États-Unis, le dépistage de la dépression a été recommandé en 2011, et le codage hospitalier des automutilations a changé en 2015.[@the-anxious-generation] Une partie de la hausse pourrait être une **meilleure mesure**.
 
-Sur le plan neurodéveloppemental, les auteurs soutiennent enfin que la consommation intensive de vidéos très courtes est particulièrement susceptible d'altérer la croissance neuronale, l'élagage synaptique et la myélinisation[@social-media-is-harming-adolescents-at-a-2].
+Faut-il s'en remettre au 0,4 % ? Avec prudence. Ce chiffre mélange tous les écrans et tous les enfants. Une cause peut être rare et dévastatrice : les accidents de piscine n'expliquent presque rien de la santé moyenne des enfants, et l'on pose quand même des barrières. L'argument de la petite moyenne ne permet donc pas de conclure à l'innocence. Il permet de dire que **viser tout le monde** n'est pas forcément la bonne réponse.
 
-Pour autant, la lecture du résumé exécutif et des chapitres 5 et 7 interdit toute causalité simpliste[@executive-summary-happiness-and-social-media]. À la question de savoir si les réseaux sociaux expliquent seuls la baisse de bonheur juvénile observée depuis quinze ans en Amérique du Nord et en Europe occidentale, le rapport répond nettement par la négative (« *Of course not* ») : ces évolutions sont multifactorielles et varient entre continents[@executive-summary-happiness-and-social-media].
+## Ce que montrent les comparaisons entre pays
 
-Le chapitre 5, fondé sur les données PISA 2022 couvrant jusqu'à 270 096 élèves dans 47 pays répartis en six régions culturelles (avec les plus fortes proportions de gros utilisateurs ≥5 h/jour en Amérique latine à 24,2 % et dans la région MENA à 20,2 %), dévoile une hétérogénéité notable : chez les filles, si les non-utilisatrices sont le plus souvent les plus enclines à rapporter une satisfaction de vie totale (10/10), les *grosses* utilisatrices dépassent paradoxalement les utilisatrices modérées dans certaines régions[@executive-summary-happiness-and-social-media].
+- **Partout, l'usage problématique va avec un bien-être plus faible.** C'est vrai dans les 43 pays de l'enquête HBSC (331 240 adolescents), et le lien s'est renforcé entre 2018 et 2022.[@problematic-social-media-use-and-adolescent; @executive-summary-happiness-and-social-media]
+- **La simple durée raconte une autre histoire.** Dans certaines régions, de grosses utilisatrices se disent plus satisfaites que les utilisatrices modérées.[@executive-summary-happiness-and-social-media]
+- **Le rapport répond « *Of course not* »** quand on lui demande si les réseaux expliquent seuls la baisse de bonheur des jeunes.[@executive-summary-happiness-and-social-media]
 
-Le chapitre 7, exploitant l'enquête HBSC auprès de 331 240 adolescents dans 43 pays, établit en revanche une association négative statistiquement significative (p < 0,001) dans *tous* les pays et régions entre usage problématique des réseaux sociaux (PSMU) et bien-être (évaluation de vie moyenne : 7,59, écart-type 1,90 ; plaintes psychologiques : 1,48, écart-type 1,10)[@problematic-social-media-use-and-adolescent]. Surtout, cette association négative s'est intensifiée entre 2018 et 2022 dans tous les groupes socioéconomiques et dans la plupart des régions — seul le monde anglo-celtique présentant un gradient socioéconomique net pour les plaintes psychologiques[@executive-summary-happiness-and-social-media].
+Ce qui compte semble être la perte de contrôle, et non le nombre d'heures. Mais attention au raisonnement circulaire. Le questionnaire HBSC définit l'usage problématique par des conflits, des mensonges, une impossibilité d'arrêter. Il n'est pas étonnant que des enfants qui répondent oui aillent moins bien.
 
-## La défense : effets faibles, causes multiples
+## Les filles, les garçons et le sommeil
 
-Ses principaux contradicteurs — Candice Odgers (recension dans *Nature*, 2024)[@odgers-2024], Amy Orben et Andrew Przybylski, Christopher Ferguson et Pete Etchells (*Unlocked*) — dénoncent un déterminisme technologique excessif et rappellent que dans une analyse de 355 358 adolescents (Orben et Przybylski, 2019), l'usage numérique n'explique au plus que 0,4 % de la variance du bien-être[@technology-use-explains-at-most-0-4-of].
+L'usage problématique concerne 13 % des filles et 9 % des garçons. Pour les jeux vidéo, le risque touche 16 % des garçons et 7 % des filles.[@oms-hbsc-2024] Le débat public ne retient souvent que la première ligne.
 
-Des commentateurs pointent en outre les changements de recommandations de dépistage (2011) et de codage hospitalier de l'intentionnalité des blessures (2015) aux États-Unis (David Wallace-Wells, *New York Times*), l'effacement de facteurs globaux comme le climat ou l'instabilité politique (Sophie McBain, *The Guardian*), ou encore un schéma classique de « panique morale » (Taylor Lorenz)[@the-anxious-generation].
+Aux États-Unis, la moitié des 12-17 ans passent au moins quatre heures par jour devant un écran, hors école. Parmi eux, 27,1 % déclarent des symptômes d'anxiété, contre 12,3 % des autres.[@cdc-db513] C'est une photographie, pas une cause. Une revue récente désigne un chemin plausible entre les deux : le **sommeil perdu**.[@social-media-engagement-patterns-in] Ce serait une bonne nouvelle pour l'action publique. Une nuit se protège plus facilement qu'une génération.
 
-Les données parues en 2026 maintiennent cette tension : l'étude de Barzilay et al. (*Pediatrics*, fin 2025, plus de 10 000 enfants américains) relie la possession d'un smartphone à 12 ans à des risques accrus de dépression, d'obésité et de manque de sommeil, mais demeure observationnelle[@barzilay-2025]. L'étude de Barnes et al. (*BMJ*, 2026) mesure les premiers effets de la loi australienne sur l'usage des réseaux, avec de petits échantillons (436 et 408 jeunes) qui interdisent de conclure[@barnes-bmj-2026] ; contrairement à ce que nous écrivions, elle ne porte pas sur un « seuil d'âge » en santé mentale. Quant aux téléphones en classe, une vaste étude américaine sur les pochettes verrouillées constate nettement moins d'usage, un bien-être en baisse la première année puis en hausse, et presque aucun effet moyen sur les notes[@nber-telephone-ecole]. Sur son infolettre *After Babel*, Haidt maintient qu'attendre une preuve parfaite fait courir un risque supérieur au coût d'une action préventive[@the-anxious-generation-summary-critics-and].
+Les adolescents, eux, ne sont pas dupes. 45 % des Américains de cet âge trouvent qu'ils y passent trop de temps, et 44 % ont essayé de réduire.[@pew-2025]
 
-Leur argument de fond ne se réduit pas à la petitesse des effets. De vastes études longitudinales et méta-analyses, notent-ils, relèvent des associations nulles, faibles ou mitigées, indiquent souvent une causalité inverse (les jeunes déjà en difficulté utilisent davantage ou différemment les réseaux), mettent en avant des causes plus lourdes (pauvreté, violences, discriminations, manque de psychologues scolaires) et rappellent les cycles récurrents de « panique technologique » (radio, bandes dessinées, télévision, jeux vidéo)[@odgers-2024]. Le désaccord oppose donc moins les partisans et les adversaires d'une réforme des plateformes — que même Odgers juge nécessaire — que les défenseurs et les sceptiques des interdictions légales fondées sur l'âge[@odgers-2024].
+## Le coût de ne pas y être
 
-## Le piège collectif
+Une enfant sans réseaux n'est pas à l'abri. Elle est seule dans la cour quand on parle de la vidéo de la veille. Le rapport de 2026 parle d'une nuisance subie par les **non-utilisateurs**.[@executive-summary-happiness-and-social-media]
 
-Au-delà de la clinique individuelle, le rapport et Jan-Emmanuel De Neve (directeur du Wellbeing Research Centre à Oxford) mettent en lumière un concept d'économie publique central : l'externalité négative subie par les non-utilisateurs (*negative non-user externality*)[@executive-summary-happiness-and-social-media]. Lorsque la sociabilité d'une génération migre en ligne, ne pas adhérer inflige un coût d'exclusion ; les réseaux forment ainsi un « piège produit » et un problème classique d'action collective où beaucoup déclarent qu'ils iraient mieux collectivement si ces plateformes n'existaient pas, tout en perdant à les quitter isolément[@executive-summary-happiness-and-social-media].
+Des économistes l'ont mesurée. Des étudiants exigent une cinquantaine de dollars pour quitter TikTok ou Instagram seuls, et paieraient pour que tous partent avec eux.[@bursztyn-pieges] Dire à un adolescent « tu n'as qu'à l'éteindre », c'est lui demander de résoudre seul un problème qui se pose à toute une classe. Des parents qui s'entendent, une école ou une loi peuvent ce qu'il ne peut pas.
 
-Les synthèses équilibrées antérieures recensées par le rapport — APA (2023), HHS (2023), Lee et Žarnic (2024), NASEM (2024) et Orben et al. (2025)[@executive-summary-happiness-and-social-media] — confirment qu'une action publique rigoureuse doit cibler les vulnérabilités différenciées (genre, usage compulsif) et les effets de réseau.
+## Que disent les premières politiques ?
+
+- **L'interdiction australienne** a fait baisser le nombre de comptes, à peine l'usage, et pas la détresse psychologique après un peu plus de six mois.[@esafety-ppc] Voir [Âges et mineurs](/matieres/ages-et-mineurs/).
+- **Les pochettes à téléphone** dans les écoles américaines réduisent nettement l'usage. Le bien-être baisse la première année, puis remonte. Les notes ne bougent presque pas.[@nber-telephone-ecole]
+- **Une première étude médicale** sur la loi australienne porte sur trop peu de jeunes pour conclure.[@barnes-bmj-2026]
+
+La courbe des pochettes est instructive : une mesure peut faire souffrir avant d'aider. Une évaluation au bout de six mois aurait conclu à l'échec.
+
+## Notre lecture
+
+Haidt a une réponse à ceux qui réclament des preuves : attendre la certitude est aussi un choix, et il a un prix.[@the-anxious-generation-summary-critics-and] Il a raison sur ce point. On n'exige pas d'un fabricant de jouets que l'on démontre d'abord le nombre exact d'étouffements.
+
+Mais ce raisonnement oblige à viser juste. Le principe de précaution s'applique au **produit**, pas à l'enfant. Odgers et Haidt sont d'ailleurs moins éloignés qu'il n'y paraît, puisqu'elle aussi juge une réforme des plateformes nécessaire.[@odgers-2024] Le désaccord porte sur l'interdiction par âge. Le terrain commun est la [conception](/matieres/design-persuasif/). Il est peu fréquenté.
 
 ::: aide
 **Besoin de parler ?** En Belgique : Centre de prévention du suicide, 0800 32 123 (gratuit, jour et nuit) ; Télé-Accueil, 107 ; Écoute-Enfants, 103 ; en néerlandais, Zelfmoordlijn, 1813.[@findahelpline-be] En France : 3114. En cas de danger immédiat : 112.

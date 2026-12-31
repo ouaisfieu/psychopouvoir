@@ -2,35 +2,68 @@
 title: "Les procès américains"
 nav: Contentieux américains
 ordre: 17
-chapo: "Faute de loi fédérale, ce sont des jurys qui jugent le défilement infini. En attaquant la conception plutôt que les contenus, les plaignants contournent l'immunité des plateformes."
+chapo: "Faute de loi fédérale, ce sont des jurys qui jugent le défilement infini. En traitant l'application comme un produit défectueux, les avocats ont trouvé une porte que trente ans d'immunité tenaient fermée."
 voir: [/droit/, /cas/character-ai/, /cas/facebook-files/, /matieres/droit-europeen/]
 ---
 ::: essentiel
 - Mars 2026 : premiers verdicts contre Meta (375 M$ au Nouveau-Mexique) et contre Meta et YouTube (6 M$ à Los Angeles). **Des appels sont en cours.**
-- Août 2026 : accord entre Meta et 51 procureurs généraux, jusqu'à 17 Md$ sur dix ans, sans aveu de culpabilité. Il attend l'aval du tribunal.
-- Octobre 2026 : au Nouveau-Mexique, un juge condamne Meta à 25 Md$ dans le dossier Cambridge Analytica. Meta fait appel.
-- Novembre 2026 : une cour d'appel californienne rejette les demandes de districts scolaires. La voie a donc des limites.
+- Août 2026 : accord entre Meta et 51 procureurs généraux, jusqu'à 17 Md$ sur dix ans, sans aveu de culpabilité.
+- L'idée décisive : ne pas attaquer ce que la plateforme **montre**, mais la façon dont elle est **fabriquée**.
 :::
 
-Faute de cadre fédéral analogue au DSA, les procès civils américains ont ouvert une brèche dans l'immunité de la Section 230 (1996) en attaquant non les contenus publiés par des tiers, mais les défauts de conception des produits. En août 2026, la cour d'appel fédérale du neuvième circuit a laissé plus de 3 000 plaintes suivre leur cours : la Section 230 est un moyen de défense, pas une immunité contre le procès[@ninth-circuit-2026].
+## Une loi de 1996, un détour de 2026
 
-| Affaire / Juridiction | Date clé | Issue / Montant | Portée et limites |
+Aux États-Unis, la Section 230 protège les services en ligne pour les contenus publiés par d'autres. Elle a été écrite pour des forums. Elle couvre aujourd'hui des entreprises qui choisissent, classent et poussent ces contenus.
+
+Les plaignants ont contourné le mur. Un défilement sans fin n'est le message de personne. C'est une pièce de la machine. On peut donc demander si elle est défectueuse, comme un frein ou un jouet. En août 2026, la cour d'appel fédérale du neuvième circuit a laissé plus de 3 000 plaintes avancer : la Section 230 est un moyen de défense, pas une dispense de procès.[@ninth-circuit-2026]
+
+Le détour a un effet intellectuel. Il oblige des jurés ordinaires à répondre à la question que la théorie laisse en suspens : **qu'est-ce que cet objet fait à ceux qui s'en servent ?**
+
+## Les décisions
+
+| Affaire | Date | Résultat | Ce qu'elle apporte |
 | --- | --- | --- | --- |
-| *State of New Mexico v. Meta* (jury d'État) | 24 mars 2026 (verdict) ; août 2026 (fonds) | 375 M$ de pénalités civiles + 567 M$ de fonds de remédiation, avec cinq ans de réformes sous contrôle[@nm-meta-2026] | Première victoire d'un État US sur la sécurité des mineurs ; appel annoncé par Meta[@meta-and-youtube-designed-addictive] |
-| *State of New Mexico v. Meta*, volet Cambridge Analytica (juge Francis Mathew) | 21 octobre 2026 | 25 Md$ de pénalité civile, pour environ 43 millions d'infractions[@nm-cambridge-2026] | Sanctionne la tromperie sur les données, pas le *design* ; appel annoncé par Meta[@nm-cambridge-2026] |
-| *K.G.M. v. Meta et al.* (Los Angeles, juge Carolyn Kuhl) | 25 mars 2026 (verdict) ; 9 juin 2026 (demandes d'annulation rejetées[@kgm-post-trial]) | 6 M$ (3 M$ compensatoires + 3 M$ punitifs) : Meta 70 % (4,2 M$), YouTube 30 % (1,8 M$)[@instagram-and-youtube-found-liable-in] ; TikTok et Snap transigent avant procès[@meta-and-youtube-designed-addictive] | Premier verdict de jury imputant un préjudice au *design* (*infinite scroll*, lecture auto, notifications), sur le standard du « facteur substantiel » (sans examiner les contenus)[@instagram-and-youtube-found-liable-in] ; appels déposés en juillet 2026[@social-media-addiction-trial-verdicts-and] |
-| Accord multi-États avec Meta (tribunal fédéral de Californie du Nord) | 26 août 2026 | Jusqu'à 17 Md$ sur dix ans, avec 51 procureurs généraux[@accord-etats-meta-2026] | Clôt une large part des actions publiques d'États, sous réserve de l'approbation du tribunal[@accord-etats-meta-2026] ; sans aveu de culpabilité[@social-media-addiction-trial-verdicts-and] |
-| Quatre districts scolaires c. Meta, Google, TikTok, Snap (Cour d'appel de Californie, B340661) | 5 novembre 2026 | Rejet confirmé[@districts-b340661] | Limite jurisprudentielle : irrecevabilité des pertes purement économiques et de la nuisance publique[@districts-b340661] |
-| Procès tests *S.J. / K.D.B.* et *R.K.C.* (Los Angeles) | Juillet–novembre 2026 | Transactions confidentielles et retraits avant plaidoiries | Prochaine vague de procès tests à Los Angeles fixée au 16 mars 2027[@social-media-addiction-trial-verdicts-and] |
-| *Patterson v. Meta* (*Appellate Division*, New York, 3 voix contre 2) | 25 juillet 2025 | Maintien de la Section 230 pour l'algorithme de recommandation[@patterson-2025] | Illustre la division persistante des cours américaines sur le caractère « éditorial » des algorithmes |
-| *Garcia v. Character Technologies, Inc.* (M.D. Fla., 785 F. Supp. 3d 1157, juge Anne Conway) | 21 mai 2025 (refus partiel de rejet)[@garcia-suivi] ; 7 janv. 2026 (accord) ; 12 oct. 2026 (faillite)[@characterai-faillite] | Rejet des défenses « service ≠ produit » et Premier Amendement à ce stade[@garcia-suivi] ; Google maintenu comme fabricant de composant ; accord confidentiel puis Chapitre 11[@section-230-immunity-for-ai-chatbot] | Décision fondatrice sur les chatbots compagnons ; à fin déc. 2026, aucun tribunal n'aurait encore statué sur la Section 230 dans les actions IA générative[@when-a-chatbot-is-the-last-voice-someone] |
+| Nouveau-Mexique c. Meta (jury) | 24 mars 2026 | 375 M$, puis 567 M$ de fonds de réparation et cinq ans de réformes contrôlées[@nm-meta-2026] | Première victoire d'un État sur la sécurité des mineurs ; appel annoncé[@meta-and-youtube-designed-addictive] |
+| *K.G.M. c. Meta* et YouTube (Los Angeles, jury) | 25 mars 2026 | 6 M$, dont 70 % pour Meta et 30 % pour YouTube[@instagram-and-youtube-found-liable-in] | Premier jury à imputer un dommage à la **conception** ; appels en cours[@social-media-addiction-trial-verdicts-and] |
+| Accord entre Meta et 51 procureurs généraux | 26 août 2026 | Jusqu'à 17 Md$ sur dix ans[@accord-etats-meta-2026] | Attend l'aval du tribunal ; pas d'aveu |
+| Nouveau-Mexique c. Meta, volet [Cambridge Analytica](/cas/cambridge-analytica/) | 21 octobre 2026 | 25 Md$, pour environ 43 millions d'infractions[@nm-cambridge-2026] | Porte sur la tromperie, pas sur la conception ; appel annoncé |
+| Districts scolaires c. Meta, Google, TikTok, Snap (Californie) | 5 novembre 2026 | Demandes rejetées[@districts-b340661] | Les pertes purement économiques des écoles ne sont pas réparables par cette voie |
+| *Patterson c. Meta* (New York) | 25 juillet 2025 | Immunité maintenue, trois voix contre deux[@patterson-2025] | Une autre cour juge que recommander, c'est encore **publier** |
+
+La dernière ligne suffit à tempérer l'enthousiasme. Deux tribunaux regardent le même algorithme. L'un y voit une pièce mécanique, l'autre un choix d'éditeur. Seule la Cour suprême pourra trancher.
+
+## Ce que les jurys ont appris, et ce qu'ils ne peuvent pas dire
+
+**La force : les documents.** Un procès oblige à produire des courriels et des études internes. Une bonne partie de ce que l'on sait des plateformes, y compris les [chiffres internes de TikTok](/cas/tiktok/), vient de là. Même perdu, un procès **publie**.
+
+**La faiblesse : la cause.** Une jeune fille a souffert. Était-ce l'application, le harcèlement, la famille ? Le jury de Los Angeles devait dire si la conception était un « facteur substantiel ».[@instagram-and-youtube-found-liable-in] C'est une règle de responsabilité, pas une démonstration scientifique. On ne doit pas citer ce verdict comme preuve dans le débat sur la [santé mentale](/matieres/sante-mentale-adolescents/).
+
+**L'angle mort : le secret.** D'autres affaires se sont réglées par des accords confidentiels juste avant les plaidoiries.[@social-media-addiction-trial-verdicts-and] La victime obtient réparation, le public n'apprend rien.
+
+## Le prix d'une condamnation
+
+Six millions de dollars ne sont rien pour Meta. Dix-sept milliards sur dix ans non plus, ou presque : l'entreprise a encaissé 196,2 milliards de publicité dans la seule année 2025.[@meta-2025] Cela représente moins de 1 % de ses recettes sur la période, même à revenu constant.
+
+::: note
+**Notre calcul.** 1,7 milliard par an rapporté à 196,2 milliards donne 0,87 %.
+:::
+
+À ce prix, une amende devient une dépense d'exploitation. Ce qui compte dans ces décisions n'est pas le montant, mais les **obligations** : changer un réglage, accepter un contrôleur, publier des données. Ce sont aussi les moins commentées.
 
 ## Les chatbots devant le juge
 
-La vague contentieuse s'étend désormais à OpenAI (ChatGPT) (plaintes californiennes d'août et novembre 2025, majoritairement d'adultes invoquant suicides ou épisodes délirants qualifiés informellement de « psychose IA », et action du procureur général de Floride en juin 2026[@floride-openai-2026]) et à Google (Gemini) (plainte de mars 2026)[@chatgpt-character-ai-lawsuits-who-can-file], ainsi qu'à l'action du procureur général du Kentucky contre Character Technologies (8 janvier 2026)[@character-technologies-inc-debtor-chapter].
+La même stratégie s'étend à l'IA. Dans *Garcia c. Character Technologies*, une juge fédérale de Floride a refusé en mai 2025 d'écarter la plainte et de traiter d'emblée les réponses du chatbot comme un discours protégé.[@garcia-suivi] L'affaire s'est terminée par un accord en janvier 2026, puis l'entreprise a fait faillite en octobre.[@characterai-faillite] Voir [Character.AI](/cas/character-ai/).
 
-Sur le plan doctrinal, le doyen Erwin Chemerinsky (Berkeley Law, octobre 2026) conteste le refus de la juge Conway d'assimiler la sortie d'un chatbot à un discours protégé, tout en soutenant que la responsabilité délictuelle doit demeurer neutre quant à la source — à l'image de celle d'un thérapeute humain[@person-product-tool-or-speaker-ai-s].
+D'autres actions visent OpenAI et Google.[@floride-openai-2026; @chatgpt-character-ai-lawsuits-who-can-file] Ici, le détour par le produit n'est même plus nécessaire. La phrase nuisible n'a pas été écrite par un tiers, mais par la machine de l'entreprise. Le juriste Erwin Chemerinsky estime pourtant qu'il s'agit bien de parole, que la Constitution protège en partie, et propose de juger le chatbot comme on jugerait un thérapeute humain.[@person-product-tool-or-speaker-ai-s]
 
-::: note
-**Suite de l'affaire Character.AI.** Nos dossiers s'arrêtaient à l'enchère du 1er décembre 2026. L'application a été vendue pour 24,7 millions de dollars à Smirks and Pangs. La vente a été approuvée le 16 décembre.[@characterai-faillite] Selon un site spécialisé, l'ordonnance a été signée le 22, la clôture était attendue vers le 31, et une licence Disney de 21,5 millions de dollars a été conclue le 18.[@characterai-chronologie]
-:::
+## Deux continents, deux méthodes
+
+| | États-Unis | [Union européenne](/matieres/droit-europeen/) |
+| --- | --- | --- |
+| Qui agit | Des victimes et des États | Un régulateur |
+| Quand | Après le dommage | En principe avant |
+| Ce qu'il faut prouver | Un tort causé à quelqu'un | Un risque mal évalué |
+| Ce que le public apprend | Des documents bruts | Un communiqué |
+| Limite | Des années, des accords secrets | Des années, une décision politique |
+
+L'Europe a la meilleure règle, les États-Unis les meilleures archives. Une politique complète emprunterait aux deux : agir avant le dommage, et rendre publiques les pièces.

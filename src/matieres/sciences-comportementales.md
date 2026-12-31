@@ -2,37 +2,65 @@
 title: "Nudges et sciences comportementales"
 nav: Nudges
 ordre: 8
-chapo: "Le coup de pouce discret est censé orienter sans contraindre. Une fois corrigé le biais de publication, son effet moyen s'évanouit, mais pas celui des réglages par défaut."
+chapo: "Le coup de pouce discret devait orienter sans contraindre. Une fois écartés les résultats flatteurs, il ne reste presque rien des messages, et presque tout des réglages par défaut."
 voir: [/cas/nudge-covid/, /cas/dark-patterns/, /matieres/soin-et-communs/, /idees-recues/]
 ---
 ::: essentiel
-- Mertens et al. trouvent un effet moyen de d = 0,43. Maier et al., après correction, n'en trouvent plus de preuve.
-- Dans les services publics, l'effet moyen réel est d'environ 1,4 point de pourcentage.
-- Le vrai pouvoir est dans l'**architecture** : options par défaut, frictions, sorties supprimées.
+- Une grande synthèse trouvait un effet moyen net (d = 0,43). Une fois corrigé le biais de publication, une autre équipe n'en trouve **plus de preuve**.
+- Dans les services publics, l'effet réel tourne autour de **1,4 point de pourcentage**.
+- Ces résultats ne désarment pas la critique. Ils la déplacent : le pouvoir n'est pas dans le message, il est dans la **case déjà cochée**.
 :::
 
-L'imaginaire du psychopouvoir prête fréquemment aux sciences comportementales — et en particulier au *nudge* théorisé par Thaler et Sunstein — une capacité quasi infaillible à téléguider les masses. La controverse méthodologique publiée en 2022 dans les *Proceedings of the National Academy of Sciences* (*PNAS*) impose une révision drastique de ce récit[@no-evidence-for-nudging-after-adjusting-for-2].
+## La promesse
 
-## La controverse de 2022
+Richard Thaler et Cass Sunstein proposaient en 2008 un compromis séduisant. Entre interdire et laisser faire, on pouvait disposer les choix de façon que les gens prennent d'eux-mêmes la bonne décision. Placer les fruits à hauteur d'yeux. Rappeler une échéance. Des gouvernements ont créé des équipes entières. Pour les critiques, c'était la preuve d'un pouvoir enfin invisible.
 
-Dans sa méta-analyse initiale (mise en ligne fin décembre 2021) puis rectifiée le 4 mai 2022 après retrait de quatre observations d'un article rétracté de Shu et al. (2012) et correction d'erreurs de codage, l'équipe de Mertens et al. conclut à une efficacité large des architectures de choix[@no-evidence-for-nudging-after-adjusting-for-2]. Dans la version corrigée, l'échantillon couvre 447 tailles d'effet issues de 212 publications et 2 148 439 participants, pour une taille d'effet moyenne de *d* = 0,43 (IC 95 % : 0,38 à 0,48)[@mertens-2022].
+Partisans et adversaires partageaient une même croyance : **que cela marchait**.
 
-Mais deux signaux fragilisent d'emblée cette moyenne : une hétérogénéité extrême (*I²* = 99,52 %, intervalle de prédiction à 95 % de −0,36 à +1,22), suggérant qu'environ 15 % des interventions risquent de produire un effet inverse (*backfire*)[@the-effectiveness-of-nudging-a-meta], et de forts écarts entre familles de techniques — la structure de décision (*d* = 0,54 ; options par défaut seules : *d* = 0,62 sur 128 tailles d'effet) devançant nettement l'information (*d* = 0,34) et l'assistance (*d* = 0,28 ; rappels : 0,29 ; engagements : 0,23)[@mertens-2022].
+## 2022 : la croyance vacille
 
-Le test d'Egger décèle une asymétrie significative (*b* = 2,10) trahissant un biais de publication ; sous hypothèse de biais sévère, l'analyse de sensibilité de Mertens et al. abaisse déjà l'effet vrai possible à *d* = 0,08 (0,03 avant rectificatif), scénario que les auteurs jugent toutefois « seulement partiellement soutenu » par le graphique en entonnoir[@no-evidence-for-nudging-after-adjusting-for-2].
+L'équipe de Stephanie Mertens rassemble 212 publications et plus de deux millions de participants. Effet moyen : d = 0,43, ce qui est respectable.[@mertens-2022] Quelques mois plus tard, Maximilian Maier et ses collègues reprennent les mêmes données en tenant compte d'un fait gênant : une étude qui ne trouve rien est rarement publiée. Après correction, il ne reste **aucune preuve** d'un effet moyen.[@no-evidence-for-nudging-after-adjusting-for-2]
 
-Dans une lettre publiée le 2 août 2022 (*PNAS*, vol. 119, n° 31), Maier, Bartoš, Stanley, Shanks, Harris et Wagenmakers appliquent une méta-analyse bayésienne robuste (*RoBMA-PSMA*) et mettent en évidence un biais de publication sévère (*BFpb* > 10 dans tous les sous-domaines sauf l'alimentation, *BFpb* = 2,49)[@no-evidence-for-nudging-after-adjusting-for-2]. Leur conclusion est tranchée : après correction du biais de publication, aucune preuve ne subsiste de l'efficacité moyenne des *nudges* (avec seulement 0,11 et *BF01* = 0,31 en retenant l'estimation la plus précise par étude)[@no-evidence-for-nudging-after-adjusting-for-2].
+Les premiers auteurs admettent que l'effet réel est sans doute plus faible.[@reply-to-maier-et-al-szaszi-et-al-and] Leur propre estimation prévoyait déjà qu'environ 15 % des interventions produisent l'effet **inverse**.[@the-effectiveness-of-nudging-a-meta] Quatre de leurs résultats venaient d'un article retiré depuis, portant sur l'honnêteté.[@no-evidence-for-nudging-after-adjusting-for-2]
 
-Nuance essentielle : l'hétérogénéité persiste dans chaque catégorie et domaine (hormis la finance), laissant intacte la possibilité que *certains* dispositifs fonctionnent dans des contextes précis[@no-evidence-for-nudging-after-adjusting-for]. Dans leur réponse, Mertens et al. admettent que la taille d'effet réelle est probablement moindre en raison de la surreprésentation des résultats positifs et des « douleurs de croissance » de la discipline, rejoignant les lettres critiques de Szaszi et al. et de Bakdash et Marusich[@reply-to-maier-et-al-szaszi-et-al-and].
+Le terrain confirme. Stefano DellaVigna et Elizabeth Linos ont eu accès à tous les essais de deux grandes équipes américaines, publiés ou non. Effet moyen : 1,4 point, environ six fois moins que dans les revues.[@dellavigna-linos]
 
-Cette révision converge avec le constat de terrain de DellaVigna et Linos : dans les *Nudge Units* gouvernementales opérant à grande échelle sans filtre éditorial, l'effet moyen n'est que de 1,4 point de pourcentage (+8,0 % relatif), soit environ un sixième de l'effet des revues académiques, près de 70 % de l'écart s'expliquant par la publication sélective couplée à une faible puissance statistique[@dellavigna-linos].
+::: nuance
+**Presque rien en moyenne, ce n'est pas rien partout.** Les résultats varient énormément d'un dispositif à l'autre.[@no-evidence-for-nudging-after-adjusting-for] Et 1,4 point obtenu par une lettre qui ne coûte rien peut valoir la peine. L'erreur était de promettre une science du pilotage des foules.
+:::
 
-## La leçon
+## Ce qui résiste : le défaut
 
-L'enseignement politique et technique pour l'étude du psychopouvoir est capital : les incitations douces (bannières, rappels, messages) sont beaucoup plus fragiles que le discours technocratique ne le prétend, tandis que l'architecture structurelle contraignante — réglages par défaut, friction asymétrique, suppression des voies de sortie — concentre le pouvoir effectif de canalisation des conduites[@mertens-2022].
+Dans la synthèse initiale, toutes les techniques ne se valent pas.[@mertens-2022]
 
-## Individu ou système : *i-frame* et *s-frame*
+| Famille | Exemple | Effet (avant correction) |
+| --- | --- | --- |
+| Options par défaut | Être inscrit d'office | d = 0,62 |
+| Information | Afficher une comparaison | d = 0,34 |
+| Rappels | Message la veille | d = 0,29 |
+| Engagements | Signer une promesse | d = 0,23 |
 
-Pourquoi les appels répétés à l'« hygiène numérique », à la volonté individuelle ou aux réglages de contrôle parental échouent-ils si souvent à endiguer la capture attentionnelle ? Les travaux de Nick Chater et George Loewenstein — prépubliés en 2022 et parus dans *Behavioral and Brain Sciences* (vol. 46) —, *The i-frame and the s-frame: How focusing on individual-level solutions has led behavioral public policy astray*, en livrent l'explication structurelle[@chater-loewenstein]. Ils mettent en évidence une propension persistante à privilégier des interventions individuelles (i-frame) même lorsque des solutions systémiques (s-frame) bien comprises et plus efficaces existent[@the-i-frame-and-the-s-frame-how-focusing-on].
+Le classement est logique. Un rappel demande encore d'agir. Une option par défaut agit **à notre place**. Il n'y a même plus de persuasion, puisque l'on n'a rien demandé.
 
-Cette distinction unifie l'ensemble du diagnostic. Économiquement, demander à un individu d'opposer sa seule maîtrise de soi aux algorithmes d'un triopole générant 559,5 milliards de dollars de revenus publicitaires annuels relève de la fiction *i-frame*[@alphabet-10k-2025; @meta-2025; @amazon-2025]. Psychologiquement, l'externalité négative subie par les non-utilisateurs (*World Happiness Report 2026*) montre qu'une décision individuelle ne résout pas un piège d'action collective[@executive-summary-happiness-and-social-media]. Juridiquement, la sanction DSA infligée à TikTok (1,91 Md€, décembre 2026) consacre le basculement vers le *s-frame* en disqualifiant les minuteurs facultatifs au profit d'obligations de désactivation architecturale[@tiktok-hit-with-record-1-91bn-dsa-fine-over]. Il en va de même de la loi brésilienne entrée en vigueur en mars 2026 ou du *Kids Act* européen proposé en septembre 2026[@bruxelles-autorise-la-france-a-interdire]. Comme l'avait formulé Stiegler, le soin relève de l'économie politique et non du seul volontarisme moral[@bernard-stiegler-philomonaco].
+La conséquence est importante pour ce site. Si les messages sont faibles et les réglages puissants, alors la question « suis-je influencé ? » est mal posée. Il faut demander **qui a choisi l'état dans lequel je trouve les choses**. Des usagers très lucides, parfaitement informés, laissent la lecture automatique activée.
+
+C'est aussi ce qui sépare un coup de pouce d'un piège. La technique est identique, mais l'un simplifie la sortie, l'autre l'encombre. Voir [Dark patterns](/cas/dark-patterns/).
+
+## La critique de l'intérieur
+
+En 2022, deux figures du domaine, Nick Chater et George Loewenstein, publient une autocritique rare.[@chater-loewenstein] Ils distinguent deux cadres.
+
+- **Le cadre individuel** : aider les gens à mieux se conduire dans le système tel qu'il est.
+- **Le cadre du système** : changer les règles, les prix, les produits.
+
+Leur discipline, disent-ils, a choisi le premier et **détourné l'attention** du second.[@the-i-frame-and-the-s-frame-how-focusing-on] Ils relèvent que des industries ont activement soutenu cette approche. Une entreprise menacée par une taxe finance volontiers une campagne sur la responsabilité de chacun.
+
+L'argument éclaire notre sujet tout entier. Rapport hebdomadaire de temps d'écran, minuteur facultatif, conseils de « bien-être numérique » : ces outils viennent souvent de ceux qui profitent du temps passé. Ils ne sont pas inutiles. Ils installent l'idée que le problème, **c'est vous**.
+
+## Trois questions à poser devant un coup de pouce
+
+1. **Accepterait-on de l'expliquer ?** Un dispositif qui ne marche que s'il reste ignoré est une tromperie.
+1. **À qui profite le réglage par défaut ?** S'il sert celui qui l'a choisi, il faut un contrôle extérieur.
+1. **Que ferait-on si l'on osait une règle ?** Le coup de pouce est parfois ce que l'on propose pour ne pas décider.
+
+L'usage du *nudge* pendant la pandémie donne un bon terrain d'exercice : voir [Nudge et Covid](/cas/nudge-covid/). Sur la confusion entre conduite et comportement, voir [Behaviorisme](/angles-morts/behaviorisme/).
