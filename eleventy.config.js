@@ -1,9 +1,9 @@
 import fs from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { creerMarkdown, Registre, slug } from "./lib/markdown.js";
-import { construireCarte } from "./lib/carte.js";
 import { retroliens } from "./lib/retroliens.js";
 import { typo } from "./lib/typographie.js";
+import { construireCarte } from "./lib/carte.js";
 
 const lire = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 
